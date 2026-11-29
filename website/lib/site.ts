@@ -11,6 +11,7 @@ export const SAME_AS: string[] = [
   'https://clutch.co/profile/aperture-studios-0',
   'https://www.designrush.com/agency/profile/aperture',
   'https://www.youtube.com/@aperturecm',
+  'https://www.f6s.com/aperture-studios',
 ];
 
 /** One name, address and phone everywhere (Google Business Profile, Clutch, directories). Keep identical. */
