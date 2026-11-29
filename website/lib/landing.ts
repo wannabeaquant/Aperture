@@ -202,7 +202,7 @@ export const landings: Landing[] = [
   {
     slug: 'ai-calling-software',
     keyword: 'ai calling software in india',
-    title: 'AI Calling Software for Indian Businesses',
+    title: 'AI Calling Software in India, in Hindi and Regional Languages',
     description: 'AI calling for sales, collections, reminders and support in Hindi and regional languages, built into your CRM and dialer with transfer to a person. By Aperture.',
     h1: ['"AI', 'CALLING"'],
     lead: 'We set up AI calling that makes and takes calls for approved workflows such as lead qualification, payment reminders, confirmations and support, in Hindi and regional languages, and transfers to a person when needed. It runs inside your CRM and dialer, with outcomes logged and reported.',
@@ -228,7 +228,7 @@ export const landings: Landing[] = [
   {
     slug: 'ai-receptionist',
     keyword: 'ai receptionist india',
-    title: 'AI Receptionist for Indian Businesses (Calls, WhatsApp, Instagram)',
+    title: 'AI Receptionist in India for Calls, WhatsApp and Instagram',
     description: 'An AI front desk that answers calls, WhatsApp and Instagram any hour, captures every enquiry in one list and hands over to your team. Built by Aperture.',
     h1: ['"AI', 'RECEPTIONIST"'],
     lead: 'We build an AI front desk that answers your calls, WhatsApp and Instagram at any hour, captures every enquiry in one list, books or qualifies where it can, and hands the conversation to your team whenever a person is needed.',
