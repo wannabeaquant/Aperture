@@ -8,9 +8,9 @@ import Tape from '@/components/Tape';
 import ZipTie from '@/components/ZipTie';
 import Fit from '@/components/Fit';
 import { Lines, Rv } from '@/components/Reveal';
-import { founders, steps } from '@/lib/data';
+import { founders, services, steps } from '@/lib/data';
 
-export const metadata: Metadata = { title: 'About the Studio and Founders', description: 'Aperture is two founders, Atharva Singh and Sanidhya Shishodia, who both stay on the work from the first scope call to launch.', alternates: { canonical: '/studio', types: { 'text/markdown': '/studio.md' } } };
+export const metadata: Metadata = { title: 'White-Label AI Delivery for Agencies, and Our Founders', description: 'Aperture builds AI, software and web projects for agencies that hold the client relationship, with white-label delivery agreed on a call. Run by two founders.', alternates: { canonical: '/studio', types: { 'text/markdown': '/studio.md' } } };
 
 export default function Studio() {
   return (
@@ -51,6 +51,9 @@ export default function Studio() {
           <p className="mono" style={{ opacity: 0.6, marginBottom: 28 }}>FOR AGENCIES AND GTM PARTNERS</p>
           <Lines className="big" lines={['"BUILT FOR', 'AGENCIES"']} />
           <p style={{ marginTop: 36, maxWidth: '52ch', fontSize: 19, lineHeight: 1.45 }}>If you hold the client relationship and need a team to build the automation or software behind it, we can be that team. We cover AI, software and web together, and we agree how the engagement is packaged, including white-label delivery, on a call.</p>
+          <h2 className="mono" style={{ marginTop: 48 }}>WHITE-LABEL AI DELIVERY FOR AGENCIES</h2>
+          <p style={{ marginTop: 16, maxWidth: '62ch', lineHeight: 1.55 }}>As a white-label AI agency partner, we can build what your client needs from these services: {services.map((x) => x.t).join(', ')}.</p>
+          <p style={{ marginTop: 16, maxWidth: '62ch', lineHeight: 1.55 }}>A project starts with scoping, where we map how the work happens today and agree what a good result looks like. A working version comes early, and we stay for launch, training and fixes. Both founders work on every project. Automations typically take 2 to 3 days, multi-agent systems under a week and websites 4 to 5 days, confirmed after scoping. Pricing is quoted after scoping.</p>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginTop: 40, flexWrap: 'wrap', gap: 24 }}>
             <Link href="/contact" className="btn or" data-cur="BOOK">Talk to us <Arr d="ne" /></Link>
             <Barcode seed={3} />

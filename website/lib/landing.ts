@@ -76,7 +76,7 @@ export const landings: Landing[] = [
     description: 'Custom AI voice and calling agents in Hindi and regional languages, built into your dialer, CRM and reporting, with transfer to a person. By Aperture.',
     h1: ['"AI VOICE', 'AGENTS"'],
     lead: 'We build phone agents that call your customers or pick up for you in Hindi and regional languages, and hand over to a person when the call needs one. We wire them into your dialer, CRM, callbacks and reporting, so the agent is part of your operation, not another tool.',
-    build: ['Inbound and outbound calling agents', 'Hindi, Hinglish and regional languages', 'Transfer to a person with context', 'Dialer, CRM and callback integration', 'Call QA and reporting', 'Collections, reminders and lead qualification flows'],
+    build: ['Inbound and outbound calling agents', 'Hindi, Hinglish and regional languages', 'Transfer to a person with context', 'Dialer, CRM and callback integration', 'Call QA and reporting', 'Collections, reminders and lead qualification flows', 'Self-hosted setup on your own servers or cloud'],
     how: [
       { t: 'Script from real calls', d: 'We design the flow from your actual calls and edge cases, not a demo script.' },
       { t: 'Pilot on your numbers', d: 'A small live pilot on your own customers before scaling up.' },
@@ -91,6 +91,7 @@ export const landings: Landing[] = [
     faqs: [
       { q: 'Which languages can the voice agent speak?', a: 'Hindi, Hinglish and regional languages. In our BPO work, AI calling runs approved workflows in five languages.' },
       { q: 'Can it transfer to a human?', a: 'Yes. It passes the call to a person with the context when the call needs one.' },
+      { q: 'Can the voice agent be self-hosted?', a: 'Yes. We offer self-hosted voice AI on your own servers or cloud. Which parts run there, including the speech and language models, is agreed during scoping.' },
       { q: 'Should I use a platform or a custom build?', a: 'Platforms are cheaper per minute if you have people to design flows and integrations. We build and run it inside your operation if you do not.' },
       { q: 'How much does it cost?', a: 'It depends on volume, languages and integrations. We keep pricing affordable, and a founder quotes after a short call.' },
     ],
