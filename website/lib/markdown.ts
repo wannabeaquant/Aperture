@@ -5,6 +5,7 @@ import { landings } from './landing';
 import { landingDepth } from './landing-depth';
 import { depth } from './casedepth';
 import { ADDRESS_LINE, BOOKING_URL, CONTACT_EMAIL, SITE_DESC, abs } from './site';
+import * as PD from './projectdata';
 
 const contact = () => [
   '## Contact Aperture',
@@ -109,6 +110,24 @@ function studio(): string {
   ].join('\n');
 }
 
+function projectData(): string {
+  return [
+    ...head(PD.TITLE, PD.PATH),
+    PD.DESC, '',
+    `In short: across our ${PD.total} published projects, the most common request is an app, portal or platform (${PD.groups[0].slugs.length} projects). ${PD.aiCount} of the ${PD.total} are AI systems: calling-floor software with AI calling, lead assistants and agent systems.`, '',
+    ...PD.groups.flatMap((g) => [
+      `## ${g.t} (${g.slugs.length} of ${PD.total})`, '', g.d, '',
+      ...g.slugs.map((s) => PD.bySlug[s]).filter(Boolean).map((c) => `- [${c.name}](${abs(`/work/${c.slug}`)}): ${c.line}`), '',
+    ]),
+    '## Time back, estimated', '',
+    ...clients.filter((c) => c.footnote).map((c) => `- **${c.name}:** ${c.facts?.find((f) => /hours/.test(f))?.replace('*', '')}. ${c.footnote?.replace(/^\*/, '')}`), '',
+    'Timelines: automations typically ship in 2 to 3 days, websites in 4 to 5 days and multi-agent systems in under a week. We confirm the exact timeline after scoping.', '',
+    '## Questions', '',
+    ...PD.faqs.flatMap((f) => [`**${f.q}**`, '', f.a, '']),
+    ...contact(),
+  ].join('\n');
+}
+
 /** Path without .md (e.g. "/", "/services/ai-receptionist") to Markdown, or null if there is no Markdown version. */
 export function pageMarkdown(path: string): string | null {
   const p = path.replace(/\/$/, '') || '/';
@@ -117,6 +136,7 @@ export function pageMarkdown(path: string): string | null {
   if (p === '/work') return workIndex();
   if (p === '/studio') return studio();
   if (p === '/contact') return [...head('Contact Aperture', '/contact'), ...contact()].join('\n');
+  if (p === '/project-data') return projectData();
   let m = p.match(/^\/services\/([^/]+)$/);
   if (m) return landing(m[1]);
   m = p.match(/^\/work\/([^/]+)$/);
