@@ -162,10 +162,11 @@ export const depth: Record<string, Depth> = {
       { t: 'Brand identity', d: 'A full brand identity system, so the company looks the same on its website, documents and portal.' },
       { t: 'Marketing website', d: 'A website that explains what RSVD offers and how to apply.' },
       { t: 'Borrower portal', d: 'A loan management portal where borrowers track the progress of their application.' },
+      { t: 'AI integration and workflow automation', d: 'The work also included AI integration and workflow automation.' },
     ],
-    outcome: 'RSVD now has a consistent brand, a marketing website and a borrower-facing portal with application tracking, all from one team. Both founders worked on it from scoping to launch.',
+    outcome: 'RSVD now has a consistent brand, a marketing website and a borrower-facing portal with application tracking, with AI integration and workflow automation, all from one team. Both founders worked on it from scoping to launch.',
     faqs: [
-      { q: 'What did Aperture build for RSVD Capital?', a: 'The brand identity system, the marketing website and a borrower-facing loan management portal with application tracking.' },
+      { q: 'What did Aperture build for RSVD Capital?', a: 'The brand identity system, the marketing website, a borrower-facing loan management portal with application tracking, AI integration and workflow automation.' },
       { q: 'Do you build portals for financial services companies?', a: 'Yes. RSVD’s borrower portal is one example; we build customer portals, admin panels and the systems behind them.' },
     ],
     services: [

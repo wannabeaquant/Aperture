@@ -56,9 +56,9 @@ export const clients: Client[] = [
   },
   {
     slug: 'rsvd-capital', no: '07', name: 'RSVD Capital', sector: 'MICROFINANCE', bg: '#F4E000', fg: '#0A0A0A',
-    line: 'A brand, a website and a borrower portal for a microfinance company.',
-    body: 'We created RSVD’s brand identity, built its marketing website, and added a loan management portal where borrowers can track the progress of an application.',
-    built: ['Brand identity system', 'Marketing website', 'Borrower-facing loan management portal with application tracking'],
+    line: 'A brand, a website, a borrower portal, AI integration and workflow automation for a microfinance company.',
+    body: 'We created RSVD’s brand identity, built its marketing website, and added a loan management portal where borrowers can track the progress of an application. The work also included AI integration and workflow automation.',
+    built: ['Brand identity system', 'Marketing website', 'Borrower-facing loan management portal with application tracking', 'AI integration', 'Workflow automation'],
     logo: '/logos/rsvd.png', logoClass: 'lg-dark',
   },
   {
