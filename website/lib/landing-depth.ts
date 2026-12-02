@@ -50,6 +50,7 @@ export const landingDepth: Record<string, LandingDepth> = {
       { q: 'Should we self-host n8n?', a: 'Self-hosting is cheaper at high volume and keeps data on your infrastructure, but someone has to own updates and monitoring. n8n Cloud is faster to start. We recommend one after looking at your volume and data needs.' },
       { q: 'Can n8n run AI agents?', a: 'Yes. n8n has AI agent and LLM steps, and we use them for tasks like lead qualification, classification and drafting. For multi-agent systems that need more control, we build those as custom software and connect them to n8n.' },
       { q: 'Who maintains the workflows after launch?', a: 'You own them. We hand over documentation and stay through the early fixes, and we can keep maintaining them if you prefer.' },
+      { q: 'Can we hire you as n8n developers for a single workflow?', a: 'Yes. We scope the smallest piece of work that solves the problem, and a founder quotes after a short call.' },
     ],
   },
   'ai-voice-agent-development': {
@@ -91,6 +92,7 @@ export const landingDepth: Record<string, LandingDepth> = {
       { q: 'Do I need the WhatsApp Business API?', a: 'For automation at scale, yes: the WhatsApp Business Platform through an approved provider. We help set it up or work with the provider you already use.' },
       { q: 'Can the same assistant run on Instagram and my website?', a: 'Yes. One assistant can answer on WhatsApp, Instagram and your website, with every lead in one list.' },
       { q: 'What are the running costs?', a: 'Meta charges per message for certain message types, and your provider may charge a platform fee. AI usage is a small extra. We state these separately from the build price.' },
+      { q: 'Do you build WhatsApp AI agents?', a: 'Yes. The agent replies from facts you approve, asks the questions your team would ask, saves the lead and passes the chat to a person when needed.' },
     ],
   },
   'ai-agent-development': {
@@ -168,6 +170,7 @@ export const landingDepth: Record<string, LandingDepth> = {
       { q: 'Can AI calling replace our agents?', a: 'It takes the repetitive calls so your agents spend their time on the ones that need a person. Most teams use both.' },
       { q: 'How do you measure if it works?', a: 'By outcomes per call, such as confirmations, qualified leads and payments promised, compared with your agents on the same workflow.' },
       { q: 'Does it work with our existing dialer?', a: 'Usually, yes. We connect to your telephony and CRM, or include a dialer if you need one.' },
+      { q: 'Is this an AI telecaller?', a: 'Yes, that is a common name for it. It calls leads or customers on an approved script, logs the outcome in your CRM and transfers the call when a person is needed.' },
     ],
   },
   'ai-receptionist': {
@@ -187,6 +190,7 @@ export const landingDepth: Record<string, LandingDepth> = {
       { q: 'Can it transfer a call to a person?', a: 'Yes. It transfers live calls to your team, or takes the details and schedules a callback when nobody is free.' },
       { q: 'Does it work after office hours?', a: 'Yes. It answers at any hour and your team picks up qualified enquiries in the morning.' },
       { q: 'What does it need from us?', a: 'Your approved facts (services, areas, timings, policies), the channels you use, and who should receive which enquiries.' },
+      { q: 'Can a clinic use an AI receptionist?', a: 'Yes. It can answer questions about services, timings and location from facts the clinic approves, and take appointment requests. Medical questions go to your staff.' },
     ],
   },
   'bpo-crm-software': {
@@ -215,6 +219,9 @@ export const landingDepth: Record<string, LandingDepth> = {
       { h: 'What Gurugram businesses ask us for', p: [
         'AI calling and CRMs for calling teams, WhatsApp and website assistants for service businesses, automation of lead follow-up and reporting, AI agents for software companies, and websites and apps. Our work includes Calling 24o7, a 700-person BPO, and products like CapxAI’s ZERO and AIGTM Channel’s multi-agent outbound system.',
       ] },
+      { h: 'AI and software development in Gurgaon', p: [
+        'For companies in Gurgaon we develop AI agents, AI calling, chatbots, custom CRMs, internal tools, websites and mobile apps. One team handles the AI and the software around it, so the agent, the CRM it updates and the screens your staff use are built together.',
+      ] },
       { h: 'How fast it moves', p: [
         'Automations typically ship in 2 to 3 days, multi-agent systems in under a week and websites in 4 to 5 days. You see a working version early, while decisions are still cheap to change.',
       ] },
@@ -223,6 +230,7 @@ export const landingDepth: Record<string, LandingDepth> = {
       { q: 'Can we meet in person?', a: 'Yes. We are in Gurugram and can meet businesses in Gurugram and Delhi NCR. Most work happens on calls and WhatsApp.' },
       { q: 'Do you only work with Gurugram companies?', a: 'No. We work across India, including Pune and Hyderabad.' },
       { q: 'What size of business do you work with?', a: 'From single studios such as InterioArty to operations such as Calling 24o7, a 700-person BPO.' },
+      { q: 'Are you an AI development company or an automation agency?', a: 'Both. We build custom AI agents, apps and software, and we automate work in the tools a Gurgaon business already uses.' },
     ],
   },
 };

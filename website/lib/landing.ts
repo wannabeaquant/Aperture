@@ -279,10 +279,10 @@ export const landings: Landing[] = [
   {
     slug: 'ai-automation-agency-gurugram',
     keyword: 'ai automation agency gurugram',
-    title: 'AI Automation Agency and Software Company in Gurugram',
-    description: 'Aperture is an affordable, founder-led AI automation and software studio in Gurugram. AI agents, voice agents, WhatsApp bots, CRMs and websites, with automations typically live in 2 to 3 days.',
+    title: 'AI Automation Agency and Software Company in Gurugram (Gurgaon)',
+    description: 'Aperture is an affordable, founder-led AI automation and software studio in Gurugram (Gurgaon). AI agents, voice agents, WhatsApp bots, CRMs and websites, with automations typically live in 2 to 3 days.',
     h1: ['"GURUGRAM', 'AI STUDIO"'],
-    lead: 'Aperture is a two-founder AI automation and software studio based in Gurugram, Haryana. We build automations, AI agents, voice agents, WhatsApp bots, CRMs and websites for businesses in Gurugram, across Delhi NCR and the rest of India. You get senior people on every project, work that ships in days, and pricing kept affordable.',
+    lead: 'Aperture is a two-founder AI automation and software studio based in Gurugram (Gurgaon), Haryana. We build automations, AI agents, voice agents, WhatsApp bots, CRMs and websites for businesses in Gurugram, across Delhi NCR and the rest of India. You get senior people on every project, work that ships in days, and pricing kept affordable.',
     build: ['AI automation and workflows', 'AI agents and multi-agent systems', 'Voice agents in Hindi and regional languages', 'WhatsApp and website assistants', 'CRM and internal tools', 'Websites, web and mobile apps'],
     how: [
       { t: 'Talk to the builders', d: 'Both founders join the scoping call, so the people who hear your problem are the people who build the fix.' },
