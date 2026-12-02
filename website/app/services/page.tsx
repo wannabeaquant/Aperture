@@ -49,7 +49,9 @@ export default function Services() {
       </section>
       <section className="lp">
         <p className="mono">ALL SERVICE PAGES</p>
-        <nav className="svc-pages" aria-label="Service pages">{landings.map((l) => (<Link key={l.slug} href={`/services/${l.slug}`} className="src-chip">{l.title}</Link>))}</nav>
+        <nav className="svc-pages" aria-label="Service pages">{landings.filter((l) => !l.place).map((l) => (<Link key={l.slug} href={`/services/${l.slug}`} className="src-chip">{l.title}</Link>))}</nav>
+        <p className="mono" style={{ marginTop: 40 }}>WHERE WE WORK</p>
+        <nav className="svc-pages" aria-label="City and area pages">{landings.filter((l) => l.place).map((l) => (<Link key={l.slug} href={`/services/${l.slug}`} className="src-chip">{l.place}</Link>))}</nav>
       </section>
     </>
   );

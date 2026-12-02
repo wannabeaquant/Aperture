@@ -33,7 +33,7 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
     '@context': 'https://schema.org',
     '@graph': [
       page(path, l.title, l.description),
-      { '@type': 'Service', '@id': `${abs(path)}#service`, name: l.title, serviceType: l.keyword, description: l.description, url: abs(path), provider: { '@id': `${SITE_URL}/#organization` }, areaServed: { '@type': 'Country', name: 'India' } },
+      { '@type': 'Service', '@id': `${abs(path)}#service`, name: l.title, serviceType: l.keyword, description: l.description, url: abs(path), provider: { '@id': `${SITE_URL}/#organization` }, areaServed: l.place ? { '@type': 'Place', name: l.place } : { '@type': 'Country', name: 'India' } },
       { '@type': 'FAQPage', '@id': `${abs(path)}#faq`, mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Services', item: abs('/services') }, { '@type': 'ListItem', position: 2, name: l.title, item: abs(path) }] },
     ],

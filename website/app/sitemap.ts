@@ -37,6 +37,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...clients.map((c) => entry(`/work/${c.slug}`, WORK_DATES[c.slug] ?? WORK)),
     entry('/project-data', '2026-11-30'),
     entry('/privacy', '2026-11-27'),
-    ...landings.map((l) => entry(`/services/${l.slug}`, SERVICE_DATES[l.slug] ?? SERVICE)),
+    ...landings.map((l) => entry(`/services/${l.slug}`, SERVICE_DATES[l.slug] ?? (l.place ? '2026-12-02' : SERVICE))),
   ];
 }

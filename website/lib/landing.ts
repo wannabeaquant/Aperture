@@ -1,6 +1,8 @@
 // Service landing pages, one per buyer search. Facts must match lib/data.ts: no new clients,
 // numbers or timelines. AI calling is five languages; 14 is the BPO platform's overall regional scope.
 
+import { placeLandings } from './places';
+
 export type Landing = {
   slug: string; keyword: string; title: string; description: string;
   h1: string[];          // poster lines for the big headline
@@ -11,6 +13,7 @@ export type Landing = {
   timeline: string;
   faqs: { q: string; a: string }[];
   guide?: { href: string; label: string };
+  place?: string;        // city and area pages (lib/places.ts): listed under 'Where we work', not in the footer
 };
 
 const fast = 'Automations typically ship in 2 to 3 days, multi-agent systems in under a week and websites in 4 to 5 days. We confirm the exact timeline after a short scoping call.';
@@ -330,4 +333,5 @@ export const landings: Landing[] = [
     ],
     guide: { href: 'https://aperturebuilds.com/best-call-center-software-india', label: 'Best call center software in India, compared' },
   },
+  ...placeLandings,
 ];

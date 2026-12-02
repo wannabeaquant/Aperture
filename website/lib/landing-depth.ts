@@ -2,6 +2,8 @@
 // (AI calling: five languages; timelines: automations 2-3 days, multi-agent under a week, websites 4-5 days; no prices).
 // General background (how WhatsApp, calling or n8n work) is stated plainly and only where it is well established.
 
+import { placeDepth } from './places';
+
 export type LandingDepth = {
   sections: { h: string; p: string[] }[];
   faqs: { q: string; a: string }[];
@@ -257,4 +259,5 @@ export const landingDepth: Record<string, LandingDepth> = {
       { q: 'Can we add workforce records and incentives later?', a: 'Yes. The same platform covers attendance, shifts, incentives and a live floor view, so you can start with AI calling and the CRM and add those when you need them.' },
     ],
   },
+  ...placeDepth,
 };

@@ -39,7 +39,7 @@ export default function Footer() {
           </div>
           <nav aria-label="Services">
             <p className="mono foot-h">Services</p>
-            <ul>{landings.map((l) => <li key={l.slug}><Link href={`/services/${l.slug}`}>{l.title}</Link></li>)}</ul>
+            <ul>{landings.filter((l) => !l.place).map((l) => <li key={l.slug}><Link href={`/services/${l.slug}`}>{l.title}</Link></li>)}</ul>
           </nav>
           <nav aria-label="Buyer guides">
             <p className="mono foot-h">Guides</p>
