@@ -233,4 +233,28 @@ export const landingDepth: Record<string, LandingDepth> = {
       { q: 'Are you an AI development company or an automation agency?', a: 'Both. We build custom AI agents, apps and software, and we automate work in the tools a Gurgaon business already uses.' },
     ],
   },
+  'ai-calling-crm-for-bpo': {
+    sections: [
+      { h: 'What happens on one AI call', p: [
+        'The dialer picks a customer from the campaign list and the AI opens with the approved script. It asks the agreed questions and records the answers. If the customer asks for a person, or the conversation leaves the script, the call goes to an agent, who can see what has been said so far.',
+        'When the call ends, the CRM holds the recording, the outcome and the next step, such as a callback time. A supervisor sees AI calls and agent calls in the same campaign report.',
+      ] },
+      { h: 'Calls to start with on a 50-seat floor', p: [
+        'Start with calls your agents repeat all day: confirming an appointment or order, reminding a customer about a payment, or asking the first few qualifying questions on a new lead. Keep disputes, complaints and negotiation with your agents.',
+      ] },
+      { h: 'Ready-made platform or a built system', p: [
+        'A ready-made calling platform is usually the quicker choice if one client, one language and a standard CRM cover your work. A built system makes more sense when each client has its own script, QA form and report, or when agents copy results between a dialer and a CRM by hand.',
+        'Before choosing either, ask where recordings are stored, whether you can export your data, what happens to a call when the AI fails, and what a connected minute costs including telephony.',
+      ] },
+      { h: 'Client data and calling rules', p: [
+        'Each client sees only its own records and reports. If a client does not allow call audio on outside services, we can also build self-hosted voice AI on your own servers or cloud, and we agree during scoping which parts run there.',
+        'Promotional calls in India fall under TRAI rules and Do Not Disturb preferences. Confirm consent, calling hours and registration with your telephony provider and your client before a campaign starts.',
+      ] },
+    ],
+    faqs: [
+      { q: 'Do agents need a separate screen for AI calls?', a: 'No. The AI works in the same system as your agents, and the answers it collects are saved to the customer record.' },
+      { q: 'How do we check the quality of AI calls?', a: 'The same way as agent calls. QA scores link to the part of the recording they refer to, and a person reviews them.' },
+      { q: 'Can we add workforce records and incentives later?', a: 'Yes. The same platform covers attendance, shifts, incentives and a live floor view, so you can start with AI calling and the CRM and add those when you need them.' },
+    ],
+  },
 };

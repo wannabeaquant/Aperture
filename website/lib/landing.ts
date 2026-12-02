@@ -304,4 +304,30 @@ export const landings: Landing[] = [
     ],
     guide: { href: 'https://apertureautomates.com', label: 'Best AI automation agencies in India, compared' },
   },
+  {
+    slug: 'ai-calling-crm-for-bpo',
+    keyword: 'ai calling and crm for bpo',
+    title: 'AI Calling and CRM for BPOs in India',
+    description: 'AI calling and a CRM built together for BPO floors in India. The AI takes approved calls, transfers to your agents and logs each outcome in the CRM.',
+    h1: ['"BPO AI CALLS', 'AND CRM"'],
+    lead: 'If you run a BPO with around 50 agents and want AI calling and a CRM, Aperture can build both as one system. The AI handles the call types you approve, transfers to an agent when a person is needed, and writes the outcome to the same customer record your agents use. We have built this for Calling 24o7, a 700-person BPO, and set up the same platform for Persuaders.',
+    build: ['AI calling on approved scripts', 'Transfer to an agent on the same call', 'CRM with call history and callbacks', 'Campaign dialer for your agents', 'QA linked to the call recording', 'Separate reporting for each client'],
+    how: [
+      { t: 'Pick one campaign', d: 'Choose a campaign with short, repeatable calls and agree what counts as a good result.' },
+      { t: 'Connect the records', d: 'The AI and your agents read and update the same customer record from the first test call.' },
+      { t: 'Compare, then expand', d: 'Check the AI’s outcomes against your agents on the same campaign before adding another one.' },
+    ],
+    work: [
+      { slug: 'calling-24o7', name: 'Calling 24o7', why: 'Calling, CRM, QA, incentives and client reporting in one product for 700 people, with AI calling in five languages.' },
+      { slug: 'persuaders', name: 'Persuaders', why: 'The same platform for a 24/7 floor, with reporting for each enterprise partner.' },
+    ],
+    timeline: 'It depends on your campaigns, your telephony and how much of your current CRM you keep. A founder confirms the plan after a scoping call.',
+    faqs: [
+      { q: 'We have about 50 agents. Is that too small?', a: 'No. We scope the parts a 50-seat floor needs and leave out the rest. The two floors already on this platform are larger: 700 people at Calling 24o7 and 300 to 400 at Persuaders.' },
+      { q: 'Can we keep our current CRM?', a: 'Usually, if it has an API we can connect to. We then build the AI calling around it, and you can decide about the CRM later.' },
+      { q: 'Which languages can the AI call in?', a: 'The BPO deployment runs approved workflows in five languages, including Hindi. We test each language you need on real calls before it goes live.' },
+      { q: 'What does it cost?', a: 'It depends on the number of seats, call minutes and modules. Pricing is affordable and quoted after scoping, with the build and the running costs listed separately.' },
+    ],
+    guide: { href: 'https://aperturebuilds.com/best-call-center-software-india', label: 'Best call center software in India, compared' },
+  },
 ];

@@ -27,6 +27,7 @@ export const depth: Record<string, Depth> = {
     ],
     services: [
       { slug: 'bpo-crm-software', label: 'BPO CRM software' },
+      { slug: 'ai-calling-crm-for-bpo', label: 'AI calling and CRM for BPOs' },
       { slug: 'ai-calling-software', label: 'AI calling software' },
       { slug: 'ai-voice-agent-development', label: 'AI voice agent development' },
     ],
@@ -46,6 +47,7 @@ export const depth: Record<string, Depth> = {
     ],
     services: [
       { slug: 'bpo-crm-software', label: 'BPO CRM software' },
+      { slug: 'ai-calling-crm-for-bpo', label: 'AI calling and CRM for BPOs' },
       { slug: 'ai-calling-software', label: 'AI calling software' },
     ],
   },

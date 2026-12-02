@@ -22,6 +22,7 @@ const SERVICE_DATES: Record<string, string> = {
   'whatsapp-chatbot-development': '2026-12-02',
   'n8n-automation-services': '2026-12-02',
   'ai-automation-agency-gurugram': '2026-12-02',
+  'ai-calling-crm-for-bpo': '2026-12-02',
 };
 
 const entry = (path: string, date: string) => ({ url: abs(path), lastModified: new Date(date) });
@@ -30,7 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     entry('/', '2026-11-30'),
     entry('/work', '2026-10-17'),
-    entry('/services', '2026-11-30'),
+    entry('/services', '2026-12-02'),
     entry('/studio', '2026-11-30'),
     entry('/contact', '2026-11-22'),
     ...clients.map((c) => entry(`/work/${c.slug}`, WORK_DATES[c.slug] ?? WORK)),
