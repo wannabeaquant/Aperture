@@ -6,10 +6,11 @@ import Fit from '@/components/Fit';
 import Tape from '@/components/Tape';
 import JsonLd from '@/components/JsonLd';
 import ChatButton from '@/components/ChatButton';
+import Author, { FROZEN } from '@/components/Author';
 import { landings } from '@/lib/landing';
 import { landingDepth } from '@/lib/landing-depth';
 import { page } from '@/lib/schema';
-import { abs, SITE_URL, BOOKING_URL } from '@/lib/site';
+import { abs, SITE_URL, BOOKING_URL, AUTHOR } from '@/lib/site';
 
 export const dynamicParams = false;
 export function generateStaticParams() { return landings.map((l) => ({ slug: l.slug })); }
@@ -32,7 +33,7 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
   const graph = {
     '@context': 'https://schema.org',
     '@graph': [
-      page(path, l.title, l.description),
+      page(path, l.title, l.description, 'WebPage', FROZEN.has(l.slug) ? {} : { author: { '@id': AUTHOR.id } }),
       { '@type': 'Service', '@id': `${abs(path)}#service`, name: l.title, serviceType: l.keyword, description: l.description, url: abs(path), provider: { '@id': `${SITE_URL}/#organization` }, areaServed: l.place ? { '@type': 'Place', name: l.place } : { '@type': 'Country', name: 'India' } },
       { '@type': 'FAQPage', '@id': `${abs(path)}#faq`, mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Services', item: abs('/services') }, { '@type': 'ListItem', position: 2, name: l.title, item: abs(path) }] },
@@ -84,6 +85,7 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
         {l.guide && <p className="lp-time">Comparing options? Read our guide: <a className="ulink" href={l.guide.href}>{l.guide.label}</a>.</p>}
         <div className="cta-row" style={{ marginTop: 28 }}><a href={BOOKING_URL} target="_blank" rel="noreferrer" className="btn k">Book a 30-min call</a><ChatButton className="btn">Chat with a founder</ChatButton></div>
       </section>
+      {!FROZEN.has(l.slug) && <Author />}
     </>
   );
 }

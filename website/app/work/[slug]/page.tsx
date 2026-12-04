@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Author from '@/components/Author';
 import Arr from '@/components/Arr';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
@@ -72,6 +73,8 @@ export default async function Client({ params }: { params: Promise<{ slug: strin
           </section>
         </>
       )}
+
+      <Author />
 
       <section>
         <div className="fig mono"><span>NEXT CLIENT</span><span>{next.no} / {next.sector}</span></div>

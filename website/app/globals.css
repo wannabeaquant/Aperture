@@ -504,3 +504,10 @@ html:has(dialog[open]) { overflow: hidden; }
 @media (max-width: 1000px) { .foot-cols { grid-template-columns: 1fr 1fr; } }
 .foot { padding-bottom: 64px; }
 @media (max-width: 600px) { .foot-cols { grid-template-columns: 1fr; } .ask-fab { height: 42px; padding: 0 14px; font-size: 12px; } }
+
+/* Named author strip */
+.lp.author { display: flex; align-items: center; gap: 18px; }
+.lp.author img { width: 72px; height: 72px; border-radius: 50%; border: 2px solid var(--k); object-fit: cover; flex: none; }
+.lp.author p { font-size: 17px; line-height: 1.5; max-width: 64ch; }
+.team-head { display: flex; align-items: center; gap: clamp(18px, 3vw, 36px); flex-wrap: wrap; }
+.team-head img { width: clamp(120px, 16vw, 200px); height: clamp(120px, 16vw, 200px); border-radius: 50%; border: 2px solid var(--k); object-fit: cover; }

@@ -136,7 +136,7 @@ export const steps = [
 ];
 
 export const founders = [
-  { name: 'ATHARVA SINGH', email: 'atharvasingh0405@gmail.com', phone: '919990052074', phoneShow: '+91 99900 52074' },
+  { name: 'ATHARVA SINGH', email: 'atharvasingh0405@gmail.com', phone: '919990052074', phoneShow: '+91 99900 52074', slug: 'atharva-singh', photo: '/img/team/atharva-singh.jpg', linkedin: 'https://www.linkedin.com/in/atharva-singh-/' },
   { name: 'SANIDHYA SHISHODIA', email: 'shishodiasanidhya@gmail.com', phone: '919368322072', phoneShow: '+91 93683 22072' },
 ];
 

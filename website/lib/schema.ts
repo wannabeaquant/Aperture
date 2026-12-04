@@ -59,7 +59,9 @@ const person = (p: (typeof people)[number]): Node => ({
   telephone: p.phone,
   worksFor: { '@id': ORG },
   knowsAbout: topics,
-  url: abs('/studio'),
+  url: abs(p.page),
+  ...(p.photo ? { image: abs(p.photo) } : {}),
+  ...(p.linkedin ? { sameAs: [p.linkedin] } : {}),
 });
 
 const website = (): Node => ({
@@ -132,7 +134,7 @@ export const caseGraph = (slug: string) => {
   if (!c) return wrap([]);
   const path = `/work/${slug}`;
   return wrap([
-    page(path, `${c.name}: ${c.line}`, c.line, 'WebPage', { breadcrumb: { '@id': `${abs(path)}#breadcrumb` }, mainEntity: { '@id': `${abs(path)}#project` } }),
+    page(path, `${c.name}: ${c.line}`, c.line, 'WebPage', { breadcrumb: { '@id': `${abs(path)}#breadcrumb` }, mainEntity: { '@id': `${abs(path)}#project` }, author: { '@id': people[0].id } }),
     { ...crumbs([['Home', '/'], ['Work', '/work'], [c.name, path]]), '@id': `${abs(path)}#breadcrumb` },
     {
       '@type': 'CreativeWork',

@@ -30,7 +30,8 @@ export default function Studio() {
               <span className="mono">FOUNDER 0{i + 1}</span>
               {i === 0 && <ZipTie style={{ position: 'absolute', right: 20, top: 52, transform: 'rotate(12deg)' }} />}
               <div>
-                <p className="big" style={{ fontSize: 'clamp(40px,6.4vw,104px)' }}>{f.name.split(' ')[0]}<br />{f.name.split(' ')[1]}</p>
+                {'photo' in f && <img src={f.photo} alt={f.name} width={96} height={96} style={{ width: 96, height: 96, borderRadius: '50%', border: '2px solid var(--k)', objectFit: 'cover', marginBottom: 20 }} />}
+                <p className="big" style={{ fontSize: 'clamp(40px,6.4vw,104px)' }}>{'slug' in f ? <Link href={`/team/${f.slug}`}>{f.name.split(' ')[0]}<br />{f.name.split(' ')[1]}</Link> : <>{f.name.split(' ')[0]}<br />{f.name.split(' ')[1]}</>}</p>
                 <a href={`mailto:${f.email}`} className="sm" style={{ textTransform: 'none', display: 'inline-block', marginTop: 28, borderBottom: '3px solid var(--k)' }} data-cur="EMAIL">{f.email}</a>
               </div>
             </div>

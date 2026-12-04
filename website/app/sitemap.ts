@@ -33,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry('/work', '2026-10-17'),
     entry('/services', '2026-12-02'),
     entry('/studio', '2026-11-30'),
+    entry('/team/atharva-singh', '2026-12-04'),
     entry('/contact', '2026-11-22'),
     ...clients.map((c) => entry(`/work/${c.slug}`, WORK_DATES[c.slug] ?? WORK)),
     entry('/project-data', '2026-11-30'),

@@ -4,7 +4,8 @@ import { clients, services, steps, founders, stack, chunks } from './data';
 import { landings } from './landing';
 import { landingDepth } from './landing-depth';
 import { depth } from './casedepth';
-import { ADDRESS_LINE, BOOKING_URL, CONTACT_EMAIL, SITE_DESC, abs } from './site';
+import { ADDRESS_LINE, AUTHOR, BOOKING_URL, CONTACT_EMAIL, SITE_DESC, abs } from './site';
+import { FROZEN } from './frozen';
 import * as PD from './projectdata';
 
 const contact = () => [
@@ -17,6 +18,19 @@ const contact = () => [
   '- Pricing: affordable for Indian businesses, quoted after a short scoping call (no published rate card).',
   '',
 ];
+const authorLine = () => [`Written by [${AUTHOR.name}](${abs(AUTHOR.page)}), co-founder of Aperture${AUTHOR.linkedin ? ` ([LinkedIn](${AUTHOR.linkedin}))` : ''}.`, ''];
+
+function team(): string {
+  return [
+    ...head('Atharva Singh, Co-founder of Aperture', '/team/atharva-singh'),
+    'Atharva Singh co-founded Aperture in 2025 with Sanidhya Shishodia. Both founders work on every Aperture project, from the first scoping call to launch. The work covers AI agents, voice agents, WhatsApp automation and n8n workflows.', '',
+    "He writes Aperture's buyer's guides to AI agencies, voice AI and automation in India, published on aperturebuilds.com and apertureautomates.com. The guides compare providers using details taken from each company's own website.", '',
+    'His other work includes an agentic AI framework at Himitsu Lab and co-authored research on predicting stock movements from market sentiment with NLP.', '',
+    ...(AUTHOR.linkedin ? [`LinkedIn: ${AUTHOR.linkedin}`, ''] : []),
+    ...contact(),
+  ].join('\n');
+}
+
 const KEEP = new Set(['AI', 'BPO', 'QA', 'CRM', 'PG']);
 const title = (s: string) => s.split(/(\s+|\/)/).map((w) => (KEEP.has(w.toUpperCase()) ? w.toUpperCase() : w.toLowerCase().replace(/^\w/, (c) => c.toUpperCase()))).join('');
 const head = (h1: string, path: string) => [`# ${h1}`, '', `Source: ${abs(path)}`, ''];
@@ -65,6 +79,7 @@ function landing(slug: string): string | null {
     '## Timeline', '', l.timeline, '',
     '## Frequently asked questions', '', ...[...l.faqs, ...(landingDepth[l.slug]?.faqs || [])].flatMap((f) => [`### ${f.q}`, '', f.a, '']),
     ...(l.guide ? [`Related guide: [${l.guide.label}](${l.guide.href})`, ''] : []),
+    ...(FROZEN.has(slug) ? [] : authorLine()),
     ...contact(),
   ].join('\n');
 }
@@ -94,6 +109,7 @@ function work(slug: string): string | null {
       '## Frequently asked questions', '', ...depth[slug].faqs.flatMap((f) => [`### ${f.q}`, '', f.a, '']),
       'Related services: ' + depth[slug].services.map((s) => `[${s.label}](${abs(`/services/${s.slug}`)})`).join(', '), '',
     ] : []),
+    ...authorLine(),
     ...contact(),
   ].join('\n');
 }
@@ -135,6 +151,7 @@ export function pageMarkdown(path: string): string | null {
   if (p === '/services') return servicesPage();
   if (p === '/work') return workIndex();
   if (p === '/studio') return studio();
+  if (p === '/team/atharva-singh') return team();
   if (p === '/contact') return [...head('Contact Aperture', '/contact'), ...contact()].join('\n');
   if (p === '/project-data') return projectData();
   let m = p.match(/^\/services\/([^/]+)$/);
