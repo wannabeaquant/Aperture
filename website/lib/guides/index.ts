@@ -70,7 +70,7 @@ const apertureProof = [
   'Built the full mainnet product behind CapxAI’s ZERO, a zero-person company run by AI agents.',
   'Built Arty for InterioArty, a website assistant that qualifies leads and hands them to the team on WhatsApp.',
   'Built a multi-agent system that runs AIGTM Channel’s outbound email campaigns and qualifies replies.',
-  '26+ clients across 6 industries, with both founders on every project.',
+  '30+ clients across 6 industries, with both founders on every project.',
 ];
 
 const baseGuides: Guide[] = [

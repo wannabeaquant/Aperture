@@ -75,7 +75,7 @@ export default function Home() {
           <div className="nums">
             <Rv><p className="big" style={{ color: 'var(--or)' }}>1,200+</p><p className="mono">HOURS SAVED EVERY MONTH</p></Rv>
             <Rv delay={120}><p className="big" style={{ color: 'var(--yl)' }}>{'₹'}5CR+</p><p className="mono">SAVED FOR OUR CLIENTS</p></Rv>
-            <Rv delay={240}><p className="big" style={{ color: 'var(--w)' }}>26+</p><p className="mono">CLIENTS ACROSS 6 INDUSTRIES</p></Rv>
+            <Rv delay={240}><p className="big" style={{ color: 'var(--w)' }}>30+</p><p className="mono">CLIENTS ACROSS 6 INDUSTRIES</p></Rv>
           </div>
         </div>
       </section>

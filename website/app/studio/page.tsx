@@ -16,7 +16,7 @@ export default function Studio() {
   return (
     <>
       <JsonLd data={studioGraph()} />
-      <div className="fig mono"><span>(04) STUDIO</span><span>26+ CLIENTS, 6+ INDUSTRIES</span></div>
+      <div className="fig mono"><span>(04) STUDIO</span><span>30+ CLIENTS, 6+ INDUSTRIES</span></div>
       <div style={{ padding: 'clamp(28px,5vw,72px) var(--pad) clamp(28px,4vw,56px)' }}>
         <Fit as="h1" now className="mega" max={230} lines={['"TWO', 'FOUNDERS"']} />
         <Rv delay={300}><p className="lead2">Atharva and Sanidhya both work on every project, from the first scoping call through to launch, so the people you talk to are the people building your system.</p></Rv>

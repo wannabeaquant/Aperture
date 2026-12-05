@@ -23,7 +23,7 @@ export default function TalkCard({ topic }: { topic?: string }) {
         <div>
           <ul>
             <li>Two founders in Gurugram, both on every project.</li>
-            <li>More than 25 clients across six industries.</li>
+            <li>More than 30 clients across six industries.</li>
             <li>Built one operating system with AI calling for <Link className="ulink" href="/work/calling-24o7">Calling 24o7</Link>, a 700-person BPO.</li>
           </ul>
         </div>

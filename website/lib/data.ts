@@ -45,7 +45,7 @@ export const clients: Client[] = [
     line: 'A PG platform where owners and students manage listings, enquiries, KYC and rewards in one app.',
     body: 'PG listings and enquiries were being handled in separate spreadsheets and chats. We built a mobile app for both sides, an admin panel for approvals and operations, and the Supabase backend underneath: listings, bed availability, onboarding, KYC, rewards and owner analytics in one product.',
     built: ['Mobile app for owners and students', 'Admin panel for approvals and operations', 'Listings, bed availability and enquiries', 'KYC, rewards and owner analytics'],
-    facts: ['15 mobile screens', '2 user roles'], logo: '/logos/pribhum.png', logoClass: 'lg-dark',
+    facts: ['15 mobile screens', '2 user roles'], logo: '/logos/pribhum-colour.png', logoClass: 'lg-dark',
   },
   {
     slug: 'firstqa', no: '06', name: 'FirstQA', sector: 'QA SOFTWARE', bg: '#FF5A00', fg: '#0A0A0A',
@@ -59,21 +59,21 @@ export const clients: Client[] = [
     line: 'A brand, a website, a borrower portal, AI integration and workflow automation for a microfinance company.',
     body: 'We created RSVD’s brand identity, built its marketing website, and added a loan management portal where borrowers can track the progress of an application. The work also included AI integration and workflow automation.',
     built: ['Brand identity system', 'Marketing website', 'Borrower-facing loan management portal with application tracking', 'AI integration', 'Workflow automation'],
-    logo: '/logos/rsvd.png', logoClass: 'lg-dark',
+    logo: '/logos/rsvd-colour.png', logoClass: 'lg-dark',
   },
   {
     slug: 'luminar-fintech', no: '08', name: 'Luminar Fintech', sector: 'TRADING PLATFORM', bg: '#1C3DFF', fg: '#FFFFFF',
     line: 'The interface for a retail trading platform, from live market data to placing the trade.',
     body: 'For Luminar we designed and built the screens a retail trader works in: a real-time market data dashboard, a portfolio tracker and the interface for executing trades.',
     built: ['Retail trading platform UI', 'Real-time market data dashboard', 'Portfolio tracker', 'Trade execution interface'],
-    logo: '/logos/luminar.png', logoClass: 'lg-dark',
+    logo: '/logos/luminar-colour.png', logoClass: 'lg-dark',
   },
   {
     slug: 'roccs-academy', no: '09', name: 'ROCCS’ Academy', sector: 'EDUCATION', bg: '#0A0A0A', fg: '#FFFFFF',
     line: 'A brand, a website and the student systems behind a coaching institute.',
     body: 'We gave the academy a full brand identity and a website, then built the systems behind it: a portal where students enrol and a course management system the staff use day to day.',
     built: ['Full brand identity', 'Coaching institute website', 'Student enrolment portal', 'Course management system'],
-    logo: '/logos/roccs.png', logoClass: 'lg-dark',
+    logo: '/logos/roccs-colour.png', logoClass: 'lg-dark',
   },
   {
     slug: 'owasp', no: '10', name: 'OWASP', sector: 'CYBERSECURITY', bg: '#E9E9E9', fg: '#0A0A0A',
@@ -108,6 +108,7 @@ export const clients: Client[] = [
     line: 'The complete website for a clothing brand, with the payment gateway built in.',
     body: 'Vellar is a clothing brand, and we built its entire website, from the brand storefront to the way customers pay. The payment gateway is integrated, so a visitor can go from browsing to buying without leaving the site.',
     built: ['Complete clothing-brand website', 'Payment gateway integration'],
+    logo: '/logos/vellar.png', logoClass: 'lg-vellar',
   },
 ];
 
@@ -148,7 +149,7 @@ export const tape = ['AI AUTOMATION', 'VOICE AGENTS', 'OPERATING SOFTWARE', 'MUL
 /** Knowledge the "Ask Aperture Studio" concierge quotes from. It never answers outside this. */
 export type Chunk = { id: string; title: string; href: string; text: string; keys: string };
 export const chunks: Chunk[] = [
-  { id: 'who', title: 'Who we are', href: '/studio', keys: 'who about team founders studio aperture company small', text: 'Aperture Studio is two founders, Atharva Singh and Sanidhya Shishodia, who both stay on every project from the first scope call through launch. We have worked with more than twenty-five clients across six industries.' },
+  { id: 'who', title: 'Who we are', href: '/studio', keys: 'who about team founders studio aperture company small', text: 'Aperture Studio is two founders, Atharva Singh and Sanidhya Shishodia, who both stay on every project from the first scope call through launch. We have worked with more than thirty clients across six industries.' },
   { id: 'what', title: 'What we build', href: '/services', keys: 'build services offer do what ai automation apps websites', text: 'Voice agents, AI automation and workflows, agents and multi-agent systems, chat and WhatsApp bots, websites, web and mobile apps, CRM and internal tools, integrations and dashboards. If it is a workflow or a product, we can scope it.' },
   { id: 'voice', title: 'Voice agents', href: '/services', keys: 'voice calling hindi regional language call transfer phone self hosted selfhosted on premise own servers private cloud data', text: 'Our voice agents handle inbound and outbound calls in Hindi and regional languages and transfer to a person when needed. In the BPO work, AI calling covers approved workflows in five languages. We also offer self-hosted voice AI on your own servers or cloud; which parts run there is agreed during scoping.' },
   { id: 'bpo', title: 'Calling 24o7', href: '/work/calling-24o7', keys: 'bpo calling 24o7 700 call center operations qa incentives', text: 'For the 700-person BPO Calling 24o7 we built one system for calling, CRM, workforce operations, QA, incentives and client reporting, serving 14 regional languages. Our planning model puts it at 2,917 hours returned a month, worth INR 52.5L to 87.5L a year. That is an estimate, not a measured result.' },
