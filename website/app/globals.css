@@ -667,3 +667,6 @@ html:has(dialog[open]) { overflow: hidden; }
 .lp:has(.lp-grid) > p.mono:first-child { margin-bottom: 32px !important; }
 
 .lp > .lp-h2:first-child { max-width: 18ch; text-wrap: balance; }
+.logos img.lg-rasen { max-height: 40px; } .logos img.lg-guc { max-width: 100%; }
+/* Light-on-dark logos keep their own colours on a dark plate. */
+.logos img.lg-owra { max-height: 84px; mix-blend-mode: normal; } .logos img.lg-dezinepro { mix-blend-mode: normal; background: #140f0d; padding: 10px 14px; max-height: 66px; max-width: 90%; }
