@@ -85,7 +85,34 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
         {l.guide && <p className="lp-time">Comparing options? Read our guide: <a className="ulink" href={l.guide.href}>{l.guide.label}</a>.</p>}
         <div className="cta-row" style={{ marginTop: 28 }}><a href={BOOKING_URL} target="_blank" rel="noreferrer" className="btn k">Book a 30-min call</a><ChatButton className="btn">Chat with a founder</ChatButton></div>
       </section>
+      {l.place && !FROZEN.has(l.slug) && <WhereWeWork slug={l.slug} place={l.place} />}
       {!FROZEN.has(l.slug) && <Author />}
     </>
+  );
+}
+
+// City pages, and the words a buyer searches for each one. Area pages link to their city; every place page links to the cities.
+const CITIES = [
+  { slug: 'ai-automation-agency-gurugram', match: /Gurugram|Gurgaon/, label: 'AI company in Gurgaon (Gurugram)' },
+  { slug: 'ai-automation-agency-mumbai', match: /Mumbai/, label: 'AI automation agency in Mumbai' },
+  { slug: 'ai-automation-agency-bangalore', match: /Bengaluru|Bangalore/, label: 'AI automation agency in Bangalore' },
+  { slug: 'ai-automation-agency-delhi', match: /Delhi/, label: 'AI automation agency in Delhi' },
+  { slug: 'ai-automation-company-noida', match: /Noida/, label: 'AI automation company in Noida' },
+];
+
+function WhereWeWork({ slug, place }: { slug: string; place: string }) {
+  const city = CITIES.find((c) => c.slug !== slug && c.match.test(place));
+  const others = landings.filter((o) => o.place && o.slug !== slug && !CITIES.some((c) => c.slug === o.slug));
+  return (
+    <section className="lp">
+      <p className="mono">WHERE WE WORK</p>
+      {city && <p className="lp-time">For the rest of the city, see <Link className="ulink" href={`/services/${city.slug}`}>{city.label}</Link>.</p>}
+      <nav className="svc-pages" aria-label="Cities we work with" style={{ marginTop: 16 }}>
+        {CITIES.filter((c) => c.slug !== slug).map((c) => (<Link key={c.slug} href={`/services/${c.slug}`} className="src-chip">{c.label}</Link>))}
+      </nav>
+      <nav className="svc-pages" aria-label="Areas we work with" style={{ marginTop: 16 }}>
+        {others.map((o) => (<Link key={o.slug} href={`/services/${o.slug}`} className="src-chip">{o.place}</Link>))}
+      </nav>
+    </section>
   );
 }
