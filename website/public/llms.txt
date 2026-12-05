@@ -5,6 +5,8 @@
 ## Pages
 - [Services](https://www.aperturecm.in/services): voice agents, AI automation, AI workflows, AI agents, multi-agent systems, chat and WhatsApp bots, websites, web and mobile apps, CRM and internal tools, integrations, dashboards.
 - [Work](https://www.aperturecm.in/work): client projects across AI, finance, education, property, interiors and operations.
+- [Locations](https://www.aperturecm.in/locations): pages for Gurugram, Mumbai, Bengaluru, Delhi, Noida and business areas in each.
+- [Guides](https://www.aperturecm.in/guides): buyer's guides comparing AI automation, AI agent, voice agent and chatbot providers in India, cost guides and alternatives. Aperture is one of the companies compared; every other company's facts come from its own site, with the source linked.
 - [Studio](https://www.aperturecm.in/studio): the founders and how a project runs.
 - [Contact](https://www.aperturecm.in/contact): WhatsApp, phone, email or a quick brief.
 
@@ -16,7 +18,7 @@
 - Sanidhya Shishodia: +91 93683 22072, shishodiasanidhya@gmail.com
 
 ## Markdown versions
-- Every main page has a Markdown version: [Home](https://www.aperturecm.in/index.md), [Services](https://www.aperturecm.in/services.md), [Work](https://www.aperturecm.in/work.md), [Studio](https://www.aperturecm.in/studio.md), [Contact](https://www.aperturecm.in/contact.md). Service and case-study pages: add .md to the URL.
+- Every main page has a Markdown version: [Home](https://www.aperturecm.in/index.md), [Services](https://www.aperturecm.in/services.md), [Work](https://www.aperturecm.in/work.md), [Studio](https://www.aperturecm.in/studio.md), [Contact](https://www.aperturecm.in/contact.md). Service, case-study and guide pages: add .md to the URL. Guides index: [guides.md](https://www.aperturecm.in/guides.md).
 
 ## Tools we build with
 - n8n, Claude (Anthropic), OpenAI (ChatGPT), Gemini, Groq, Pipecat (voice agents), Supabase, FastAPI, Next.js, React Native and Expo, Playwright.

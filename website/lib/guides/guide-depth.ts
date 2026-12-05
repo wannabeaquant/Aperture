@@ -1,0 +1,385 @@
+// Practitioner depth for the main guides: extra sections, comparison tables and FAQs rendered after
+// "The list". Only general, checkable facts about tools and regulations; no vendor claims beyond the
+// sourced entries in guides.ts, and no Aperture prices.
+import { UPDATED, UPDATED_LABEL, Guide } from './index';
+
+export type DepthSection = { h: string; p: string[]; table?: { head: string[]; rows: string[][] }; list?: string[]; after?: string[] };
+export type Depth = { updated: { iso: string; label: string }; sections: DepthSection[]; faqs: { q: string; a: string }[] };
+
+const NOV29 = { iso: '2026-11-29', label: '29 November 2026' };
+const NOV30 = { iso: '2026-11-30', label: '30 November 2026' };
+
+export const guideDepth: Record<string, Depth> = {
+  // ───────────────────────────── WHATSAPP
+  'best-whatsapp-chatbot-providers-india': {
+    updated: NOV30,
+    sections: [
+      {
+        h: 'How WhatsApp message charges work in India now',
+        p: [
+          'Meta charges per delivered message from a business to a user, by message category and the recipient’s market. It does not charge for messages users send to you. Meta’s developer documentation also lists 1,000 free service messages a month for each business phone number, and no charge for most messages inside the free entry point window that can open when someone arrives from a click-to-WhatsApp ad.',
+          'Replies in your own words, whether typed by a person or written by a bot, can only be sent inside the 24-hour customer service window, which opens and resets with each message from the user. Outside that window you need a template message. So a bot that follows up two days later needs a template, and that message is charged by its category.',
+          'Your platform plan is separate from these charges. Some platforms also sell chatbot or AI features as add-ons, so ask what the plan includes before you compare prices.',
+        ],
+      },
+      {
+        h: 'Platform plans side by side',
+        p: ['These are the figures on each company’s own pricing page, checked on 30 November 2026. Plan features differ, so this is a price reference, not a like-for-like comparison.'],
+        table: {
+          head: ['Platform', 'Published price', 'Read the fine print'],
+          rows: [
+            ['AiSensy', 'Chatbot builder ₹2,500 a month for 5 WhatsApp chatbots; AI agent ₹1,350 a month with 1,000 AI messages', 'Both are add-ons charged on top of a plan; message credits are recharged separately'],
+            ['WATI', 'Growth ₹2,699 a month', 'Billed quarterly; additional charges apply for template messages'],
+            ['Interakt', 'Growth ₹2,799 and Advanced ₹3,799 a month', 'Plus taxes; message costs are listed separately'],
+            ['Gallabox', 'Basic ₹2,999, Essential ₹6,999 and Advanced ₹16,999 a month', 'Billed quarterly'],
+          ],
+        },
+      },
+      {
+        h: 'What to set up before the bot goes live',
+        p: ['Most delays come from items outside the bot itself. Sort these early:'],
+        list: [
+          'Opt-in: WhatsApp requires permission from people before you message them, and you are responsible for collecting it in a way that follows the law that applies to you.',
+          'Templates: write the reminders, order updates and follow-ups you will need outside the 24-hour window and submit them early.',
+          'A route to a person: WhatsApp’s business policy requires clear and direct escalation paths when you use automation in the 24-hour window.',
+          'Approved answers: decide what the bot may say about prices, stock, timelines and refunds, and what it must pass to your team.',
+          'Where leads land: agree which CRM, sheet or inbox receives each conversation and who is responsible for replying.',
+        ],
+      },
+      {
+        h: 'Six questions to ask any WhatsApp chatbot provider',
+        p: ['Ask each provider the same questions and compare the written answers:'],
+        list: [
+          'What is the all-in monthly cost at our message volume, including plan, add-ons, Meta charges and tax?',
+          'Who owns the WhatsApp Business account and phone number, and can we move them if we leave?',
+          'What does the bot do when it does not know the answer?',
+          'How does a person take over a chat, and do they see the full history?',
+          'Which languages have you tested on messages like ours, including Hinglish typed in English letters?',
+          'Who updates the bot when our products, prices or policies change, and how long does it take?',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Does Meta charge for replies a chatbot sends on WhatsApp?', a: 'A free-form reply inside the 24-hour customer service window is a service message. Meta’s documentation lists 1,000 free service messages a month for each business phone number and charges after that, with some cases, such as the free entry point window, not charged.' },
+      { q: 'Can a WhatsApp bot message someone who has not messaged first?', a: 'Only with their opt-in, and outside the 24-hour customer service window it has to use a template message.' },
+    ],
+  },
+  // ───────────────────────────── N8N
+  'best-n8n-agencies-india': {
+    updated: NOV29,
+    sections: [
+      {
+        h: 'Why Indian teams are moving to n8n',
+        p: [
+          'Zapier and Make charge for every task or operation, so the bill grows with every lead, order and message. n8n Cloud charges per workflow execution, and the self-hosted Community edition has no execution charge at all, which matters when a single order or lead triggers dozens of steps.',
+          'Self-hosting also keeps customer data on your own server. Many Indian businesses run n8n on AWS Mumbai, Azure Central India or a local VPS so lead, payment and customer records stay in India, which is simpler to explain under the Digital Personal Data Protection Act.',
+          'The third reason is AI. n8n has an AI Agent node with tools and memory, plus nodes for OpenAI, Anthropic, Gemini and vector stores, so an agency can put classification, extraction and decision steps inside a normal business workflow instead of bolting on a separate AI product.',
+        ],
+      },
+      {
+        h: 'n8n vs Zapier vs Make for an Indian business',
+        p: ['The short version: Zapier is the easiest for a few simple automations, Make is good for visual multi-step scenarios, and n8n wins once volume, data control or AI logic matter.'],
+        table: {
+          head: ['', 'n8n', 'Zapier', 'Make'],
+          rows: [
+            ['How you pay', 'Per workflow execution on n8n Cloud; no execution charge when self-hosted', 'Per task', 'Per operation (credits)'],
+            ['Self-hosting', 'Yes, on your own server or cloud', 'No', 'No'],
+            ['Custom code', 'JavaScript and Python in the Code node', 'Limited code steps', 'Limited custom functions'],
+            ['AI agents', 'AI Agent node with tools, memory and vector stores', 'AI steps and agents inside Zapier', 'AI modules and agents inside Make'],
+            ['Data location', 'Wherever you host it, including India', 'Zapier’s cloud', 'Make’s cloud'],
+            ['Best for', 'Growing teams with volume, AI logic or data rules', 'A few simple automations', 'Visual multi-step scenarios at moderate volume'],
+          ],
+        },
+      },
+      {
+        h: 'The n8n workflows Indian businesses ask for most',
+        p: ['These are the requests that come up again and again, and each one is a good test of whether an agency understands Indian tools:'],
+        list: [
+          'Lead capture and follow-up: pull leads from IndiaMART’s Lead Manager API, JustDial, Meta lead forms and the website into one CRM, de-duplicate them, and send a WhatsApp reply within a minute.',
+          'WhatsApp Business Platform: approved template messages for reminders and order updates, and handing replies to the right salesperson.',
+          'Zoho CRM, HubSpot or LeadSquared sync: keep stages, owners and notes current without manual entry.',
+          'Payments and invoicing: Razorpay or Cashfree webhooks that mark orders paid, raise GST invoices and update the accounts team.',
+          'Tally Prime: push sales and receipts into Tally through its XML interface or a sync connector, so finance stops re-typing.',
+          'Ecommerce operations: Shopify orders to Shiprocket or Delhivery, COD confirmation calls or messages, and RTO follow-ups.',
+          'Daily reporting: a morning summary of sales, calls and pending tasks on WhatsApp or email, built from Google Sheets, the CRM and the dialer.',
+        ],
+      },
+      {
+        h: 'What a production n8n setup should include',
+        p: [
+          'A demo workflow and a production system look the same in the editor. The difference is what happens when something fails. Before you sign, ask the agency how they handle each of these:',
+        ],
+        list: [
+          'Postgres instead of the default SQLite database, with backups you can restore.',
+          'Queue mode with Redis and separate worker processes once volume grows, so one slow workflow does not block the rest.',
+          'An error workflow (the Error Trigger node) that alerts a person on WhatsApp, Slack or email with the failed execution link.',
+          'Retries and timeouts on every external API call, and idempotency so a retried webhook does not create a duplicate order or lead.',
+          'Credentials stored in n8n’s credential manager, never pasted into Code nodes, and separate test and live credentials.',
+          'Workflows exported to Git, so changes are tracked and can be rolled back.',
+          'Basic monitoring: execution failure counts, queue length and server health, checked daily.',
+        ],
+      },
+      {
+        h: 'Check the n8n licence before you build a product on it',
+        p: [
+          'n8n is fair-code, released under the Sustainable Use License. Using it inside your own business, including self-hosting it for free, is allowed. Offering n8n itself to your customers as a hosted service, or embedding it in a product you sell, needs a commercial licence from n8n. A good agency raises this early if your plan is to sell automations to your own clients.',
+        ],
+      },
+      {
+        h: 'Hire an n8n developer or an n8n agency?',
+        p: [
+          'A freelance n8n developer in India is a good fit for one or two contained workflows when someone on your side can own them afterwards. An n8n agency is the better choice when workflows touch money, customers or several systems, because you need error handling, monitoring and someone accountable when an API changes.',
+          'Whichever you choose, ask for the workflows to live in your own n8n instance or account, with documentation and credentials handed over. If you cannot run the system without the person who built it, you have bought a dependency, not an automation.',
+        ],
+      },
+      {
+        h: 'How a good n8n project runs',
+        p: [
+          'Day one is mapping: how the work is done today, every tool involved and the awkward cases, such as duplicate leads, failed payments or a customer replying in Hindi. Next, one working path is built on real data so you can react to it. Then come error handling, alerts and a short handover so your team knows what each workflow does. Aperture typically ships a first automation in 2 to 3 days on this pattern.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Is n8n free to use in India?', a: 'The self-hosted Community edition is free to use inside your own business; you pay only for the server. n8n Cloud and the Enterprise edition are paid plans billed by n8n. Agency fees for building and supporting workflows are separate.' },
+      { q: 'Can n8n connect to Tally, Zoho, IndiaMART and WhatsApp?', a: 'Yes. n8n has built-in nodes for Zoho CRM, Google Sheets and the WhatsApp Business Cloud API, and connects to IndiaMART’s Lead Manager API, Razorpay, Shiprocket and Tally Prime through its HTTP Request node or a sync connector.' },
+      { q: 'Where should I host n8n for an Indian business?', a: 'If data location matters, self-host on an Indian cloud region such as AWS Mumbai or Azure Central India, with Postgres and backups. If speed matters more, start on n8n Cloud and move later.' },
+      { q: 'Can I migrate my Zapier or Make automations to n8n?', a: 'Yes. Most Zaps and Make scenarios can be rebuilt in n8n, usually with fewer steps. Migrate one workflow at a time, run both in parallel for a few days, and switch off the old one only when the outputs match.' },
+    ],
+  },
+
+  // ───────────────────────────── AI AUTOMATION AGENCIES
+  'best-ai-automation-agencies-india': {
+    updated: NOV29,
+    sections: [
+      {
+        h: 'What Indian businesses automate first',
+        p: ['Across sectors, the first automation is almost always one of these, because they eat hours every day and the result is easy to measure:'],
+        list: [
+          'Lead follow-up: every enquiry from the website, IndiaMART, JustDial, Meta ads or WhatsApp gets a reply within minutes and lands in the CRM with an owner.',
+          'WhatsApp replies: answering repeat questions on price ranges, availability, location and order status, and passing serious buyers to a person.',
+          'Calls: reminder, confirmation and qualification calls in Hindi or regional languages, with transfer to a person.',
+          'Reporting: daily sales, calls and collections summaries sent automatically instead of built by hand in Excel.',
+          'Back office: invoices, GST data, document checks and data entry between tools such as Tally, Zoho and Google Sheets.',
+        ],
+      },
+      {
+        h: 'No-code automation, AI agents or custom software?',
+        p: ['Most good agencies use all three and pick per workflow. This is how to tell which one your problem needs:'],
+        table: {
+          head: ['Approach', 'What it is', 'Use it when'],
+          rows: [
+            ['No-code workflows (n8n, Make, Zapier)', 'Triggers and actions connecting your existing tools', 'The steps are fixed and the job is moving data between tools'],
+            ['AI steps inside workflows', 'A model classifies, extracts or drafts inside the workflow', 'Inputs are messy: emails, chats, PDFs, call notes'],
+            ['AI agents and multi-agent systems', 'Software that decides the next step and uses your tools within limits', 'The job needs judgement across several tools or many variations'],
+            ['Custom software', 'A CRM, portal or internal tool built for your process', 'Your process does not fit any off-the-shelf tool'],
+          ],
+        },
+      },
+      {
+        h: 'Red flags when hiring an AI automation agency',
+        p: ['These signs predict a project that drifts or a system nobody can maintain:'],
+        list: [
+          'No shipped work on their own site, only a services menu and stock screenshots.',
+          'A long strategy document before anything runs. A good partner shows a working version within days.',
+          'Every answer is the same tool. Agencies that only sell one platform force your problem to fit it.',
+          'No talk of failures. Ask what happens when an API is down or the AI gives a wrong answer; you want retries, alerts and a person in the loop.',
+          'You will not own the accounts. Workflows, code, prompts and data should sit in your name.',
+        ],
+      },
+      {
+        h: 'Data, consent and India’s DPDP Act',
+        p: [
+          'Automations handle customer names, phone numbers and payment details, so ask where the data is stored and who can see it. Under India’s Digital Personal Data Protection Act, you remain responsible for personal data your vendors process for you. Practical steps: keep data in tools you own, host self-hosted tools in an Indian cloud region where possible, collect consent for WhatsApp and calls, and make sure the agency can delete test data after launch.',
+        ],
+      },
+      {
+        h: 'How to measure whether automation worked',
+        p: [
+          'Agree two or three numbers before the build starts and check them a month after launch: hours of manual work removed each week, time from enquiry to first reply, follow-ups sent on time, or errors in data entry. If an agency cannot tell you which number their work will move, the scope is not clear yet.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Is AI automation worth it for a small business in India?', a: 'Usually, if you start with one workflow that costs real hours every week, such as lead follow-up or daily reporting. Small teams often see the biggest relative gain because one person stops doing repetitive work.' },
+      { q: 'Do I need to change my CRM or tools to automate?', a: 'No. A good agency automates around the tools you already use, such as Zoho, HubSpot, Tally, Google Sheets and WhatsApp. Changing tools should only happen when the current one genuinely blocks the work.' },
+      { q: 'Who owns the automations after the project?', a: 'You should. Ask for the workflows, code, prompts and accounts to be in your name, with documentation, so another team could run them if needed.' },
+    ],
+  },
+
+  // ───────────────────────────── AI AGENT DEVELOPMENT
+  'best-ai-agent-development-companies-india': {
+    updated: NOV29,
+    sections: [
+      {
+        h: 'Chatbot, workflow or AI agent: which do you need?',
+        p: ['Many projects sold as “AI agents” are really chatbots or fixed workflows. That is fine if it fits, but you should know what you are buying:'],
+        table: {
+          head: ['', 'Chatbot', 'Automated workflow', 'AI agent'],
+          rows: [
+            ['What it does', 'Answers questions', 'Runs the same steps every time', 'Decides the next step and uses tools to finish a task'],
+            ['Handles variation', 'Within its knowledge', 'Poorly; new cases break it', 'Well, within limits you set'],
+            ['Takes actions', 'Rarely', 'Yes, fixed actions', 'Yes, chosen per task'],
+            ['Risk to manage', 'Wrong answers', 'Broken steps', 'Wrong actions, so permissions and approvals matter'],
+          ],
+        },
+      },
+      {
+        h: 'What a production AI agent is made of',
+        p: ['Whichever company you hire, a reliable agent has the same building blocks. Ask how they handle each one:'],
+        list: [
+          'Tools: the specific actions the agent may take, such as reading the CRM, sending a WhatsApp message or creating a ticket, each with its own permission.',
+          'Knowledge: your documents and data, retrieved at the moment of the task rather than pasted into a prompt once.',
+          'Memory: what the agent keeps between steps and between conversations, and what it must forget.',
+          'Guardrails: limits on amounts, recipients and actions, plus human approval for anything costly or irreversible.',
+          'Logs and evaluation: a record of every decision, and a test set of real cases run before each change goes live.',
+          'Hand-off: a clean route to a person, with context, when the agent is unsure.',
+        ],
+      },
+      {
+        h: 'Frameworks and models',
+        p: [
+          'Agent companies in India build on frameworks such as LangGraph, CrewAI, AutoGen, the OpenAI Agents SDK, Anthropic’s Claude tool use and the Model Context Protocol, or on workflow tools such as n8n with agent steps. The framework matters less than the engineering around it: tests, logs and limits. Ask which models they would use for your task and why, and whether you can switch models later without a rebuild.',
+        ],
+      },
+      {
+        h: 'Single agent or multi-agent system?',
+        p: [
+          'Start with one agent doing one job well. Move to a multi-agent system when the job naturally splits into roles, for example one agent researching leads, one writing outreach and one qualifying replies, or when a second agent checking the first one’s output reduces errors. Aperture’s system for AIGTM Channel works this way, and the agent product it built for CapxAI’s ZERO coordinates tasks across many agents.',
+        ],
+      },
+      {
+        h: 'How to run an AI agent pilot',
+        p: [
+          'Pick one task with clear success criteria, collect 30 to 50 real past examples, and have the agent run them before it touches live work. Then run it alongside your team for a week with approvals switched on, review every action, and only remove approvals for actions that were right every time. A company that proposes this kind of pilot is one that has shipped agents before.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Are AI agents safe to use with customer data?', a: 'They can be, with the right controls: limited tool permissions, approval for sensitive actions, logs of every decision, and data kept in systems you own. Ask the developer to show these controls before launch.' },
+      { q: 'Which framework is best for building AI agents?', a: 'There is no single best one. LangGraph, CrewAI, AutoGen and the OpenAI Agents SDK are common choices, and some agents are built directly on model APIs or n8n. Choose a team that can explain the trade-off for your task and keep you free to change models.' },
+      { q: 'Can an AI agent work with my existing CRM and WhatsApp?', a: 'Yes. Agents use the same APIs your tools already offer, such as Zoho, HubSpot, Salesforce and the WhatsApp Business Platform, so they work inside your current setup.' },
+    ],
+  },
+
+  // ───────────────────────────── VOICE AGENTS
+  'best-ai-voice-agents-india': {
+    updated: NOV29,
+    sections: [
+      {
+        h: 'How an AI calling agent works',
+        p: [
+          'Every AI voice agent is a chain of parts: telephony to place and receive the call, speech recognition to turn the caller’s words into text, a language model to decide what to say and do, and speech synthesis to reply. Around that sit the dialer, the CRM, call recordings and reporting. Most problems on real Indian calls come from the joins between these parts, not from the model itself.',
+        ],
+        table: {
+          head: ['Part', 'What to check'],
+          rows: [
+            ['Telephony', 'Indian numbers, caller ID, call quality on mobile networks, compliance with TRAI rules'],
+            ['Speech recognition', 'Accuracy on Hindi, Hinglish and your regional languages, with background noise'],
+            ['Language model', 'Sticks to approved scripts, handles interruptions, knows when to transfer'],
+            ['Voice', 'Natural pace and pronunciation of Indian names, places and numbers'],
+            ['Latency', 'Replies fast enough that callers do not talk over the agent'],
+            ['Integration', 'Writes outcomes to your CRM and dialer, books callbacks, triggers WhatsApp follow-ups'],
+          ],
+        },
+      },
+      {
+        h: 'Where AI calling works best in India',
+        p: [],
+        list: [
+          'Payment and EMI reminders, with transfer to a collections agent for disputes.',
+          'Lead qualification for real estate, education, insurance and loans, with hot leads passed straight to sales.',
+          'Appointment, delivery and COD order confirmations.',
+          'Feedback and NPS calls after a purchase or service visit.',
+          'After-hours inbound calls: answering common questions and booking a callback.',
+        ],
+        after: ['Calls that need negotiation, complaints with emotion, or regulated advice should still go to a person, with the AI handling the routine part and the hand-off.'],
+      },
+      {
+        h: 'Compliance for AI calls in India',
+        p: [
+          'Promotional calls in India fall under TRAI’s commercial communication rules: registered telemarketing headers and number series, respect for Do Not Disturb preferences, and calling only within permitted hours. Service and transactional calls follow separate rules. Tell callers at the start that they are speaking to an AI assistant, offer a person on request, and store recordings and transcripts securely under the DPDP Act. A good provider brings this up before you do.',
+        ],
+      },
+      {
+        h: 'Platform or a built-for-you voice agent?',
+        p: [
+          'Self-serve platforms such as Bolna, Ringg AI and Sarvam AI give you the voice engine and a builder, priced per minute. You still design the call flows, write and test prompts, connect the dialer and CRM, and review calls. A builder such as Aperture does that work for you and runs the agent inside your operation, which costs more upfront but saves the months most teams lose learning to tune voice agents on live calls.',
+        ],
+      },
+      {
+        h: 'How to run a voice agent pilot',
+        p: [
+          'Choose one call type, write the approved script and the transfer rules, and start with a few hundred calls to real customers. Listen to a sample of recordings every day for the first week, track connect rate, completion rate, transfer rate and complaints, and fix the script before raising volume. Expect the first week to surface accents, names and edge cases that no demo will show.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Is AI calling legal in India?', a: 'Yes, when it follows TRAI’s rules for commercial communication, respects Do Not Disturb preferences for promotional calls, uses the right number series and calling hours, and discloses that the caller is an AI.' },
+      { q: 'Which languages can AI calling agents handle in India?', a: 'Leading providers handle Hindi, Hinglish and English plus several regional languages such as Tamil, Telugu, Marathi, Bengali, Kannada and Gujarati. Test your own languages on real calls before committing.' },
+      { q: 'Can an AI voice agent work with my existing dialer and CRM?', a: 'Yes, through the dialer’s and CRM’s APIs. Call outcomes, recordings and callbacks should be written back automatically so your team sees everything in one place.' },
+    ],
+  },
+
+  // ───────────────────────────── AI CHATBOT DEVELOPMENT
+  'best-ai-chatbot-development-companies-india': {
+    updated: NOV29,
+    sections: [
+      {
+        h: 'Rule-based bot or AI chatbot?',
+        p: [],
+        table: {
+          head: ['', 'Rule-based bot', 'AI chatbot'],
+          rows: [
+            ['How it answers', 'Menus and fixed replies', 'Understands free text and answers from your approved content'],
+            ['Handles new questions', 'No', 'Yes, within your content'],
+            ['Languages', 'Only the scripted ones', 'Hindi, Hinglish, English and more without separate scripts'],
+            ['Risk', 'Frustrated users stuck in menus', 'Wrong answers, so limits and hand-off matter'],
+            ['Best for', 'Very simple, fixed flows', 'Sales enquiries, support and lead qualification'],
+          ],
+        },
+        after: ['Most good builds today combine both: AI for understanding and answering, fixed steps for anything that must happen exactly the same way, such as collecting an order number or booking a slot.'],
+      },
+      {
+        h: 'WhatsApp, website or Instagram: where your chatbot should live',
+        p: [
+          'In India most customer conversations already happen on WhatsApp, so a WhatsApp chatbot on the official WhatsApp Business Platform is usually the first channel. Meta charges per template message by category, such as marketing, utility and authentication, while replies inside an open customer service window are free. A website assistant catches visitors who are comparing options, and Instagram DMs matter for D2C, interiors, fashion and food brands. One knowledge base can serve all three.',
+        ],
+      },
+      {
+        h: 'What a good AI chatbot should do',
+        list: [
+          'Answer only from facts you approve, such as your services, price ranges you publish, policies and FAQs, and say so when it does not know.',
+          'Qualify the enquiry with a few natural questions and save the answers to your CRM.',
+          'Hand the conversation to a person on WhatsApp with the full context, during working hours or as a callback.',
+          'Work in Hindi, Hinglish and English without separate scripts.',
+          'Log every conversation so you can review answers and improve the content each week.',
+        ],
+        p: [],
+      },
+      {
+        h: 'How to judge a chatbot before launch',
+        p: [
+          'Collect 50 real questions from your WhatsApp, calls and email, including rude, vague and off-topic ones, and test the bot on all of them. Count how many it answers correctly, how many it hands over correctly, and how many it gets wrong. A chatbot that hands over too often is annoying; one that guesses is dangerous. Fix the content and rules until wrong answers are close to zero, then launch.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Do I need the official WhatsApp Business API for a chatbot?', a: 'For an automated chatbot at any real volume, yes. The WhatsApp Business Platform, through Meta directly or a provider, is the supported way to automate replies and send template messages. Unofficial tools risk your number being banned.' },
+      { q: 'Can an AI chatbot reply in Hindi?', a: 'Yes. Modern AI chatbots understand and reply in Hindi, Hinglish and English, and can switch language to match the customer.' },
+      { q: 'Will an AI chatbot give wrong answers?', a: 'It can if it is not limited. A well-built chatbot answers only from content you approve, says when it does not know, and hands over to a person, which keeps wrong answers rare.' },
+    ],
+  },
+};
+
+export const depthOf = (g: Guide): Depth | undefined => guideDepth[g.slug];
+
+// The page's real last-change date: the guide's own depth refresh, a later publish date, or the global update.
+export function updatedOf(g: Guide): { iso: string; label: string } {
+  const c = [{ iso: UPDATED, label: UPDATED_LABEL }];
+  if (g.published) c.push(g.published);
+  const d = guideDepth[g.slug];
+  if (d) c.push(d.updated);
+  return c.reduce((a, b) => (b.iso > a.iso ? b : a));
+}
+
+export const allFaqs = (g: Guide) => [...g.faqs, ...(guideDepth[g.slug]?.faqs || [])];

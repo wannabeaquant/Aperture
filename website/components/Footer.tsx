@@ -4,7 +4,11 @@ import Fit from './Fit';
 import Tape from './Tape';
 import { founders, stack } from '@/lib/data';
 import { landings } from '@/lib/landing';
+import { CITIES, isLocation } from '@/lib/locations';
+import { guideBySlug, canonical } from '@/lib/guides';
 import { ADDRESS_LINE, BOOKING_URL, CONTACT_EMAIL } from '@/lib/site';
+
+const FOOT_GUIDES = ['best-ai-automation-agencies-india', 'best-n8n-agencies-india', 'best-ai-agent-development-companies-india', 'best-ai-voice-agents-india', 'ai-voice-agent-cost-india'];
 
 export default function Footer() {
   return (
@@ -26,7 +30,7 @@ export default function Footer() {
         </div>
         <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 20, marginTop: 72, paddingTop: 20, borderTop: '2px solid rgba(255,255,255,.2)' }}>
           <span className="brand"><span className="markimg" style={{ width: 24, height: 24 }} />Aperture</span>
-          <nav className="mono" style={{ display: 'flex', gap: 24, flexWrap: 'wrap' }}><Link href="/work">Work</Link><Link href="/services">Services</Link><Link href="/studio">Studio</Link><Link href="/contact">Contact</Link><Link href="/project-data">Project data</Link><Link href="/privacy">Privacy</Link><Link href="/services/ai-automation-agency-gurugram">Gurugram</Link></nav>
+          <nav className="mono" style={{ display: 'flex', gap: 24, flexWrap: 'wrap' }}><Link href="/work">Work</Link><Link href="/services">Services</Link><Link href="/locations">Locations</Link><Link href="/guides">Guides</Link><Link href="/studio">Studio</Link><Link href="/contact">Contact</Link><Link href="/project-data">Project data</Link><Link href="/privacy">Privacy</Link></nav>
           <span className="mono" style={{ opacity: 0.55 }}>aperturecm.in</span>
         </div>
         <div className="foot-cols">
@@ -39,16 +43,17 @@ export default function Footer() {
           </div>
           <nav aria-label="Services">
             <p className="mono foot-h">Services</p>
-            <ul>{landings.filter((l) => !l.place).map((l) => <li key={l.slug}><Link href={`/services/${l.slug}`}>{l.title}</Link></li>)}</ul>
+            <ul>{landings.filter((l) => !isLocation(l)).map((l) => <li key={l.slug}><Link href={`/services/${l.slug}`}>{l.title}</Link></li>)}</ul>
+          </nav>
+          <nav aria-label="Locations">
+            <p className="mono foot-h">Locations</p>
+            <ul>{CITIES.map((c) => <li key={c.slug}><Link href={`/services/${c.slug}`}>{c.label}</Link></li>)}<li><Link href="/locations">All locations</Link></li></ul>
           </nav>
           <nav aria-label="Buyer guides">
             <p className="mono foot-h">Guides</p>
             <ul>
-              <li><a href="https://apertureautomates.com">Best AI automation agencies in India</a></li>
-              <li><a href="https://apertureautomates.com/best-n8n-agencies-india">Best n8n agencies in India</a></li>
-              <li><a href="https://aperturebuilds.com">Best AI agent development companies in India</a></li>
-              <li><a href="https://aperturebuilds.com/best-ai-voice-agents-india">Best AI voice agents in India</a></li>
-              <li><a href="https://aperturebuilds.com/methodology">All guides</a></li>
+              {FOOT_GUIDES.map((slug) => guideBySlug(slug)).filter((g) => g !== undefined).map((g) => <li key={g.slug}><a href={canonical(g)}>{g.h1}</a></li>)}
+              <li><Link href="/guides">All guides</Link></li>
             </ul>
           </nav>
           <div>

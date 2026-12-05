@@ -2,6 +2,8 @@ import type { MetadataRoute } from 'next';
 import { clients } from '@/lib/data';
 import { landings } from '@/lib/landing';
 import { abs } from '@/lib/site';
+import { guides, moved } from '@/lib/guides';
+import { updatedOf } from '@/lib/guides/guide-depth';
 
 // Date each page's visible content last changed (from git, not styling or schema edits). Change a date only when that
 // page's content changes: Google and Bing ignore lastmod once it proves unreliable.
@@ -39,6 +41,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...clients.map((c) => entry(`/work/${c.slug}`, WORK_DATES[c.slug] ?? WORK)),
     entry('/project-data', '2026-11-30'),
     entry('/privacy', '2026-11-27'),
+    entry('/locations', '2026-12-05'),
+    entry('/guides', '2026-12-05'),
+    entry('/guides/methodology', '2026-12-05'),
+    ...guides.filter(moved).map((g) => entry(`/guides/${g.slug}`, updatedOf(g).iso)),
     ...landings.map((l) => entry(`/services/${l.slug}`, SERVICE_DATES[l.slug] ?? (l.place ? '2026-12-02' : SERVICE))),
   ];
 }

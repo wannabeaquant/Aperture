@@ -7,6 +7,7 @@ import Tape from '@/components/Tape';
 import Fit from '@/components/Fit';
 import { services } from '@/lib/data';
 import { landings } from '@/lib/landing';
+import { CITIES, isLocation } from '@/lib/locations';
 
 export const metadata: Metadata = { title: 'AI Automation, Voice Agent and Multi-Agent System Services in India', description: 'Voice agents, AI automation, multi-agent systems, chatbots, websites, web and mobile apps, CRM and integrations from one team in Gurugram, India.', alternates: { canonical: '/services', types: { 'text/markdown': '/services.md' } } };
 
@@ -49,9 +50,9 @@ export default function Services() {
       </section>
       <section className="lp">
         <p className="mono">ALL SERVICE PAGES</p>
-        <nav className="svc-pages" aria-label="Service pages">{landings.filter((l) => !l.place).map((l) => (<Link key={l.slug} href={`/services/${l.slug}`} className="src-chip">{l.title}</Link>))}</nav>
+        <nav className="svc-pages" aria-label="Service pages">{landings.filter((l) => !isLocation(l)).map((l) => (<Link key={l.slug} href={`/services/${l.slug}`} className="src-chip">{l.title}</Link>))}</nav>
         <p className="mono" style={{ marginTop: 40 }}>WHERE WE WORK</p>
-        <nav className="svc-pages" aria-label="City and area pages">{landings.filter((l) => l.place).map((l) => (<Link key={l.slug} href={`/services/${l.slug}`} className="src-chip">{l.place}</Link>))}</nav>
+        <nav className="svc-pages" aria-label="City pages">{CITIES.map((c) => (<Link key={c.slug} href={`/services/${c.slug}`} className="src-chip">{c.name}</Link>))}<Link href="/locations" className="src-chip">All locations</Link></nav>
       </section>
     </>
   );

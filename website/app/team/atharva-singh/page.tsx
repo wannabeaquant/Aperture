@@ -33,7 +33,7 @@ export default function AtharvaSingh() {
       </section>
       <section className="lp">
         <p className="lp-time" style={{ marginTop: 0 }}>Atharva Singh co-founded Aperture in 2025 with Sanidhya Shishodia. Both founders work on every Aperture project, from the first scoping call to launch. The work covers AI agents, voice agents, WhatsApp automation and n8n workflows, built with tools such as n8n, Claude, Pipecat, Supabase and FastAPI.</p>
-        <p className="lp-time">He writes Aperture&apos;s buyer&apos;s guides to AI agencies, voice AI and automation in India, published on <a className="ulink" href="https://aperturebuilds.com">aperturebuilds.com</a> and <a className="ulink" href="https://apertureautomates.com">apertureautomates.com</a>. The guides compare providers using details taken from each company&apos;s own website.</p>
+        <p className="lp-time">He writes Aperture&apos;s buyer&apos;s guides to AI agencies, voice AI and automation in India, published in <Link className="ulink" href="/guides">Guides</Link>. The guides compare providers using details taken from each company&apos;s own website.</p>
         <p className="lp-time">His other work includes an agentic AI framework at Himitsu Lab and co-authored research on predicting stock movements from market sentiment with NLP.</p>
         <p className="lp-time">
           {AUTHOR.linkedin && <><a className="ulink" href={AUTHOR.linkedin} target="_blank" rel="noopener me">LinkedIn</a> · </>}

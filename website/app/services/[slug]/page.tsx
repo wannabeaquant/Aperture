@@ -7,6 +7,9 @@ import Tape from '@/components/Tape';
 import JsonLd from '@/components/JsonLd';
 import ChatButton from '@/components/ChatButton';
 import Author, { FROZEN } from '@/components/Author';
+import Crumbs, { crumbSchema, type Crumb } from '@/components/Crumbs';
+import { CITIES, areasOf, cityOf, isLocation } from '@/lib/locations';
+import { guideHref } from '@/lib/guides';
 import { landings } from '@/lib/landing';
 import { landingDepth } from '@/lib/landing-depth';
 import { page } from '@/lib/schema';
@@ -30,19 +33,23 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
   const path = `/services/${l.slug}`;
   const d = landingDepth[l.slug];
   const faqs = [...l.faqs, ...(d?.faqs || [])];
+  const city = cityOf(l);
+  const trail: Crumb[] = isLocation(l)
+    ? [{ name: 'Locations', href: '/locations' }, ...(city && city.slug !== l.slug ? [{ name: city.name, href: `/services/${city.slug}` }] : []), { name: l.place || city?.name || l.keyword, href: path }]
+    : [{ name: 'Services', href: '/services' }, { name: l.title, href: path }];
   const graph = {
     '@context': 'https://schema.org',
     '@graph': [
       page(path, l.title, l.description, 'WebPage', FROZEN.has(l.slug) ? {} : { author: { '@id': AUTHOR.id } }),
       { '@type': 'Service', '@id': `${abs(path)}#service`, name: l.title, serviceType: l.keyword, description: l.description, url: abs(path), provider: { '@id': `${SITE_URL}/#organization` }, areaServed: l.place ? { '@type': 'Place', name: l.place } : { '@type': 'Country', name: 'India' } },
       { '@type': 'FAQPage', '@id': `${abs(path)}#faq`, mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
-      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Services', item: abs('/services') }, { '@type': 'ListItem', position: 2, name: l.title, item: abs(path) }] },
+      crumbSchema(trail),
     ],
   };
   return (
     <>
       <JsonLd data={graph} />
-      <div className="fig mono"><Link href="/services"><Arr d="l" /> ALL SERVICES</Link><span>{l.keyword.toUpperCase()}</span></div>
+      <Crumbs items={trail} right={l.keyword} />
       <div style={{ padding: 'clamp(28px,5vw,72px) var(--pad) clamp(20px,3vw,40px)' }}>
         <Fit as="h1" now className="mega" max={200} lines={l.h1} />
         <p className="mono" style={{ marginTop: 18, opacity: 0.7 }}>{l.title}</p>
@@ -82,7 +89,7 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
       <section className="lp">
         <p className="mono">QUESTIONS</p>
         <div className="lp-faq">{faqs.map((f) => (<details key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>))}</div>
-        {l.guide && <p className="lp-time">Comparing options? Read our guide: <a className="ulink" href={l.guide.href}>{l.guide.label}</a>.</p>}
+        {l.guide && <p className="lp-time">Comparing options? Read our guide: <a className="ulink" href={guideHref(l.guide.href)}>{l.guide.label}</a>.</p>}
         <div className="cta-row" style={{ marginTop: 28 }}><a href={BOOKING_URL} target="_blank" rel="noreferrer" className="btn k">Book a 30-min call</a><ChatButton className="btn">Chat with a founder</ChatButton></div>
       </section>
       {l.place && !FROZEN.has(l.slug) && <WhereWeWork slug={l.slug} place={l.place} />}
@@ -91,18 +98,9 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
   );
 }
 
-// City pages, and the words a buyer searches for each one. Area pages link to their city; every place page links to the cities.
-const CITIES = [
-  { slug: 'ai-automation-agency-gurugram', match: /Gurugram|Gurgaon/, label: 'AI company in Gurgaon (Gurugram)' },
-  { slug: 'ai-automation-agency-mumbai', match: /Mumbai/, label: 'AI automation agency in Mumbai' },
-  { slug: 'ai-automation-agency-bangalore', match: /Bengaluru|Bangalore/, label: 'AI automation agency in Bangalore' },
-  { slug: 'ai-automation-agency-delhi', match: /Delhi/, label: 'AI automation agency in Delhi' },
-  { slug: 'ai-automation-company-noida', match: /Noida/, label: 'AI automation company in Noida' },
-];
-
 function WhereWeWork({ slug, place }: { slug: string; place: string }) {
   const city = CITIES.find((c) => c.slug !== slug && c.match.test(place));
-  const others = landings.filter((o) => o.place && o.slug !== slug && !CITIES.some((c) => c.slug === o.slug));
+  const others = CITIES.flatMap(areasOf).filter((o) => o.slug !== slug);
   return (
     <section className="lp">
       <p className="mono">WHERE WE WORK</p>

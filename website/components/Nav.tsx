@@ -4,7 +4,12 @@ import Arr from '@/components/Arr';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 
-const links = [['Work', '/work'], ['Services', '/services'], ['Studio', '/studio'], ['Contact', '/contact']];
+const links = [['Work', '/work'], ['Services', '/services'], ['Locations', '/locations'], ['Guides', '/guides'], ['Studio', '/studio'], ['Contact', '/contact']];
+
+// City and area pages live under /services/<slug>, but belong to Locations in the menu.
+const PLACE = /^\/services\/[^/]*(gurugram|gurgaon|mumbai|bangalore|delhi|noida)/;
+const current = (path: string, h: string) =>
+  h === '/' ? path === '/' : h === '/services' ? path.startsWith(h) && !PLACE.test(path) : h === '/locations' ? path.startsWith(h) || PLACE.test(path) : path.startsWith(h);
 
 export default function Nav() {
   const path = usePathname();
@@ -24,7 +29,7 @@ export default function Nav() {
       <div className="nav-in">
         <Link href="/" className="brand" aria-label="Aperture home"><span className="markimg" style={{ width: 26, height: 26 }} />Aperture</Link>
         <nav className="nav-links" aria-label="Primary">
-          {links.map(([l, h]) => (<Link key={h} href={h} aria-current={path.startsWith(h) ? 'page' : undefined}>{l}</Link>))}
+          {links.map(([l, h]) => (<Link key={h} href={h} aria-current={current(path, h) ? 'page' : undefined}>{l}</Link>))}
         </nav>
         <div className="nav-r">
           <button className="kbd" onClick={() => window.dispatchEvent(new Event('aperture:palette'))} aria-label="Open search">CTRL K</button>
@@ -35,7 +40,7 @@ export default function Nav() {
       {menu && (
         <nav className="sheet" aria-label="Mobile" data-lenis-prevent>
           {[['Home', '/'], ...links].map(([l, h], i) => (
-            <Link key={h} href={h} aria-current={(h === '/' ? path === '/' : path.startsWith(h)) ? 'page' : undefined}><span className="mono">0{i + 1}</span>{l}</Link>
+            <Link key={h} href={h} aria-current={current(path, h) ? 'page' : undefined}><span className="mono">0{i + 1}</span>{l}</Link>
           ))}
         </nav>
       )}

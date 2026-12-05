@@ -1,7 +1,7 @@
 import { NextFetchEvent, NextRequest, NextResponse } from 'next/server';
 import { classify, logHit, wantsMarkdown } from '@/lib/aibots';
 
-const HAS_MD = /^\/(?:services|work|studio|team\/atharva-singh|contact|project-data|services\/[^/]+|work\/[^/]+)?$/;
+const HAS_MD = /^\/(?:services|work|studio|team\/atharva-singh|contact|project-data|guides|services\/[^/]+|work\/[^/]+|guides\/[^/]+)?$/;
 const mdTarget = (p: string) => `/md${p === '/' ? '' : p}`;
 
 export function middleware(req: NextRequest, event: NextFetchEvent) {
