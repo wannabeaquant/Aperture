@@ -259,5 +259,24 @@ export const landingDepth: Record<string, LandingDepth> = {
       { q: 'Can we add workforce records and incentives later?', a: 'Yes. The same platform covers attendance, shifts, incentives and a live floor view, so you can start with AI calling and the CRM and add those when you need them.' },
     ],
   },
+  'multi-agent-system-development': {
+    sections: [
+      { h: 'What the architecture has to cover', p: [
+        'Scale and concurrency. How many people use the platform at once, how many agent runs are active at once, how long each run takes and how quickly a user needs a reply. These numbers decide the queues, the databases, the caching and the cloud setup.',
+        'Failure recovery. Model providers time out, tools return errors and servers restart. The design says which steps are retried, which are safe to repeat, where a run resumes from and when a person is asked to step in. Where an outage would stop the product, we plan a second model provider.',
+        'Security and data isolation. Each customer’s data is kept separate, agents get only the access their job needs, and actions are logged. Spending limits and approval steps apply to anything that costs money or cannot be undone.',
+        'Monitoring and cost. Every run is traceable, so you can see which agent did what, how long it took and what it cost. Cheaper models take the simpler steps where testing shows the result holds up.',
+      ] },
+      { h: 'What load testing measures', p: [
+        'Before the build we agree a target for each of these: concurrent users, concurrent agent runs, response time, recovery after a failure, behaviour when a model provider is down, database performance, cost per completed task and separation of customer data. The production phase is checked against those targets, and you can have your own engineers or an outside reviewer verify the results.',
+      ] },
+      { h: 'Questions to ask any team before signing', p: [
+        'What is the largest system you have run, and what was measured? How will agent runs recover when something fails? Which parts are custom and which are frameworks or no-code tools? Who exactly will write the code? What do we own at the end of each phase? We are glad to answer each of these about your project on a call.',
+      ] },
+    ],
+    faqs: [
+      { q: 'Which models and tools do you build with?', a: 'Claude, OpenAI, Gemini and Groq for models, with FastAPI, Supabase, Next.js, n8n and React Native among the tools we use. The cloud, database and queue choices for a large platform are made in the architecture phase.' },
+    ],
+  },
   ...placeDepth,
 };

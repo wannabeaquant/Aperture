@@ -21,6 +21,7 @@ const SERVICE_DATES: Record<string, string> = {
   'ai-receptionist': '2026-12-02',
   'whatsapp-chatbot-development': '2026-12-02',
   'n8n-automation-services': '2026-12-02',
+  'multi-agent-system-development': '2026-12-05',
   'ai-automation-agency-gurugram': '2026-12-02',
   'ai-calling-crm-for-bpo': '2026-12-02',
 };

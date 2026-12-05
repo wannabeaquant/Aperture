@@ -65,6 +65,7 @@ export const depth: Record<string, Depth> = {
       { q: 'How do the agents stay within limits?', a: 'Every action runs under access rules, and spending goes through a request, approve, execute and reconcile flow with records a person can audit.' },
     ],
     services: [
+      { slug: 'multi-agent-system-development', label: 'Multi-agent system development' },
       { slug: 'ai-agent-development', label: 'AI agent development' },
       { slug: 'ai-automation-agency-india', label: 'AI automation agency in India' },
     ],
@@ -83,6 +84,7 @@ export const depth: Record<string, Depth> = {
       { q: 'Does a person still see the leads?', a: 'Yes. The system qualifies replies and hands qualified leads to the team with context.' },
     ],
     services: [
+      { slug: 'multi-agent-system-development', label: 'Multi-agent system development' },
       { slug: 'ai-agent-development', label: 'AI agent development' },
       { slug: 'n8n-automation-services', label: 'n8n automation services' },
     ],
