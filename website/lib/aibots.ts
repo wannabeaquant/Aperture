@@ -43,8 +43,12 @@ export function classify(ua: string): Hit | null {
   return null;
 }
 
-/** AI assistants and AI crawlers get the Markdown version; search indexers never do. */
-export const wantsMarkdown = (h: Hit | null) => !!h && (h.kind === 'assistant' || h.kind === 'ai-crawler');
+/** AI search indexers get HTML like any other indexer. Until 6 Dec 2026 they were served the Markdown copy, which then
+ *  carried X-Robots-Tag: noindex, so ChatGPT, Perplexity and Claude search were told not to index the page. */
+const AI_INDEXERS = new Set(['OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'DuckAssistBot', 'YouBot']);
+
+/** AI assistants fetching for a person, and AI crawlers, get the Markdown version; search indexers never do. */
+export const wantsMarkdown = (h: Hit | null) => !!h && (h.kind === 'assistant' || h.kind === 'ai-crawler') && !AI_INDEXERS.has(h.bot);
 
 export function logHit(env: { account?: string; token?: string; db?: string }, row: { host: string; path: string; ua: string; country: string; hit: Hit }) {
   if (!env.account || !env.token || !env.db) return Promise.resolve();

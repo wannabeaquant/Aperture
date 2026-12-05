@@ -10,7 +10,8 @@ export default {
     return [{ source: '/about', destination: '/studio', permanent: true }, { source: '/about-us', destination: '/studio', permanent: true }, { source: '/process', destination: '/studio', permanent: true }];
   },
   async headers() {
-    const rules = [{ source: '/api/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] }];
+    // Only the direct .md addresses stay out of the index; the same text served at the page's own URL must not.
+    const rules = [{ source: '/api/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] }, { source: '/(.*)\.md', headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }] }];
     // Preview and branch deployments must never be indexed.
     if (process.env.VERCEL_ENV && process.env.VERCEL_ENV !== 'production') rules.push({ source: '/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] });
     return rules;

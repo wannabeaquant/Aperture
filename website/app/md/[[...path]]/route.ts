@@ -10,7 +10,6 @@ export async function GET(_req: Request, { params }: { params: Promise<{ path?: 
     headers: {
       'Content-Type': 'text/markdown; charset=utf-8',
       Link: `<${abs(p === '/index' ? '/' : p)}>; rel="canonical"`,
-      'X-Robots-Tag': 'noindex, follow',
       'Cache-Control': 'public, max-age=0, s-maxage=3600',
     },
   });
