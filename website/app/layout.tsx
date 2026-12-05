@@ -10,6 +10,7 @@ import Concierge from '@/components/Concierge';
 import Attribution from '@/components/Attribution';
 import JsonLd from '@/components/JsonLd';
 import { siteGraph } from '@/lib/schema';
+import { navMenus } from '@/lib/nav';
 import { SITE_DESC } from '@/lib/site';
 
 const sans = Archivo({ subsets: ['latin'], variable: '--font-sans', weight: ['400', '500', '600', '700', '800', '900'] });
@@ -44,7 +45,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <JsonLd data={siteGraph()} />
         <Smooth />
         <Cursor />
-        <Nav />
+        <Nav menus={navMenus()} />
         <main style={{ paddingTop: 56 }}>{children}</main>
         <Footer />
         <Palette />

@@ -60,7 +60,8 @@ export default function Footer() {
             <p className="mono foot-h">Studio</p>
             <p>Founded 2025 by Atharva Singh and Sanidhya Shishodia · Team of 2</p>
             <p>Built with {stack.join(' · ')}</p>
-            <p>© {new Date().getFullYear()} Aperture Studio</p>
+            <p>Reviews and profiles: <a href="https://clutch.co/profile/aperture-studios-0" target="_blank" rel="noreferrer">Clutch</a> · <a href="https://www.goodfirms.co/company/aperture" target="_blank" rel="noreferrer">GoodFirms</a> · <a href="https://www.designrush.com/agency/profile/aperture" target="_blank" rel="noreferrer">DesignRush</a> · <a href="https://www.youtube.com/@aperturecm" target="_blank" rel="noreferrer">YouTube</a> · <a href="https://www.linkedin.com/company/aprtr-ai/" target="_blank" rel="noreferrer">LinkedIn</a></p>
+            <p>{`© ${new Date().getFullYear()} Aperture Studio`}</p>
           </div>
         </div>
       </div>
