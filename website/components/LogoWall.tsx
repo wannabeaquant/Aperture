@@ -4,7 +4,7 @@ import { clients } from '@/lib/data';
 // Brands on the wall that have no case study page. Each links to the brand's own site.
 const more = [
   { name: 'Rasen AI', href: 'https://rasen.ai', logo: '/logos/rasen.webp', cls: 'lg-rasen' },
-  { name: 'OWRA M&C', href: 'https://owra-site.vercel.app', logo: '/logos/owra.webp', cls: 'lg-owra' },
+  { name: 'OWRA M&C', href: 'https://owramnc.com', logo: '/logos/owra.webp', cls: 'lg-owra' },
   { name: 'DezinePro', href: 'https://dezinepro.com', logo: '/logos/dezinepro.png', cls: 'lg-dezinepro' },
   { name: 'Glad U Came', href: 'https://www.gladucame.in', logo: '/logos/gladucame.png', cls: 'lg-guc' },
 ];
