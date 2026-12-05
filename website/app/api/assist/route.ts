@@ -12,7 +12,7 @@ function limited(ip: string, max = 12, windowMs = 10 * 60 * 1000) {
   return arr.length > max;
 }
 
-const SYSTEM = `You help a visitor to the Aperture website describe what they want built. Aperture is a two-founder studio that builds: ${serviceNames.join(', ')}.
+const SYSTEM = `You help a visitor to the Aperture Studio website describe what they want built. Aperture Studio is a two-founder studio that builds: ${serviceNames.join(', ')}.
 Return ONLY JSON: {"summary": string, "services": string[], "question": string}.
 - summary: one plain sentence restating what the visitor wants, in their own terms, written without "I" or "you" (for example "Wants a WhatsApp bot to answer repeated customer questions."). No marketing language.
 - services: up to 3 items chosen ONLY from the list above, most relevant first. Empty array if unclear.

@@ -10,7 +10,7 @@ const WANTS_HUMAN = /price|pricing|cost|quote|budget|hire|talk|call me|whatsapp|
 
 type Msg = { from: 'you' | 'bot'; text: string; pending?: boolean };
 const starters = ['I want to automate something', 'I need an AI agent or chatbot', 'I need a voice / calling agent', 'What does it cost?'];
-const GREETING = 'Hi, I am Aperture’s assistant. Tell me what you want built or automated and I will tell you how we would do it. A founder can pick it up today.';
+const GREETING = 'Hi, I am Aperture Studio’s assistant. Tell me what you want built or automated and I will tell you how we would do it. A founder can pick it up today.';
 
 export default function Concierge() {
   const [open, setOpen] = useState(false);
@@ -77,10 +77,10 @@ export default function Concierge() {
 
   return (
     <>
-      <button className={`ask-fab ${open ? 'hide' : ''}`} onClick={() => setOpen(true)} aria-label="Chat with Aperture"><span className="dot" />Chat with us</button>
-      <section className={`ask ${open ? 'open' : ''}`} aria-label="Chat with Aperture" aria-hidden={!open} data-lenis-prevent>
+      <button className={`ask-fab ${open ? 'hide' : ''}`} onClick={() => setOpen(true)} aria-label="Chat with Aperture Studio"><span className="dot" />Chat with us</button>
+      <section className={`ask ${open ? 'open' : ''}`} aria-label="Chat with Aperture Studio" aria-hidden={!open} data-lenis-prevent>
         <header>
-          <div><p className="mono">Aperture</p><p className="mono ask-sub">Usually replies instantly. Founders reply the same day.</p></div>
+          <div><p className="mono">Aperture Studio</p><p className="mono ask-sub">Usually replies instantly. Founders reply the same day.</p></div>
           <button onClick={() => setOpen(false)} aria-label="Close"><Arr d="x" /></button>
         </header>
         <div className="ask-body" aria-live="polite">

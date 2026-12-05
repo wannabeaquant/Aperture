@@ -14,7 +14,7 @@ import Fit from '@/components/Fit';
 import { Lines, Rv } from '@/components/Reveal';
 import { clients, featured, services, steps } from '@/lib/data';
 
-export const metadata: Metadata = { title: { absolute: 'Aperture | AI Automation and Voice Agent Studio in Gurugram, India' }, description: SITE_DESC, alternates: { canonical: '/', types: { 'text/markdown': '/index.md' } } };
+export const metadata: Metadata = { title: { absolute: 'Aperture Studio | AI Automation and Voice Agent Company in Gurugram, India' }, description: SITE_DESC, alternates: { canonical: '/', types: { 'text/markdown': '/index.md' } } };
 
 const Head = ({ no, title, right }: { no: string; title: string; right?: string }) => (
   <div className="fig mono"><span>({no}) {title}</span><span>{right}</span></div>
@@ -25,7 +25,7 @@ export default function Home() {
     <>
       <JsonLd data={homeGraph()} />
       <section className="hero" style={{ position: 'relative', overflow: 'hidden', borderBottom: '2px solid var(--k)' }}>
-        <div className="fig mono"><span>FIG. 01 / APERTURE</span><span className="hide-s" style={{ textAlign: 'center' }}>AI SYSTEMS FOR AGENCIES, BPOS AND PRODUCT TEAMS</span><span>APERTURECM.IN</span></div>
+        <div className="fig mono"><span>FIG. 01 / APERTURE STUDIO</span><span className="hide-s" style={{ textAlign: 'center' }}>AI SYSTEMS FOR AGENCIES, BPOS AND PRODUCT TEAMS</span><span>APERTURECM.IN</span></div>
 
         <div className="hero-orange" aria-hidden>
           <SpinMark />
@@ -48,9 +48,9 @@ export default function Home() {
         </div>
       </section>
 
-      <section aria-label="What Aperture is" style={{ padding: 'clamp(24px,3vw,40px) var(--pad)', borderBottom: '2px solid var(--k)' }}>
+      <section aria-label="What Aperture Studio is" style={{ padding: 'clamp(24px,3vw,40px) var(--pad)', borderBottom: '2px solid var(--k)' }}>
         <p style={{ maxWidth: 880, fontSize: 'clamp(17px,1.7vw,22px)', lineHeight: 1.5, textTransform: 'none', letterSpacing: 0 }}>
-          Aperture is an AI automation and software studio in Gurugram, India. Two founders build voice agents, AI workflows, operating software, apps and websites for agencies, BPOs and product teams. Automations ship in 2 to 3 days and websites in 4 to 5.
+          Aperture Studio is an AI automation and software studio in Gurugram, India. Two founders build voice agents, AI workflows, operating software, apps and websites for agencies, BPOs and product teams. Automations ship in 2 to 3 days and websites in 4 to 5.
         </p>
       </section>
 

@@ -30,7 +30,7 @@ const trail = (g: Guide) => [{ name: 'Guides', href: '/guides' }, { name: g.h1, 
 
 function schema(g: Guide) {
   const url = canonical(g);
-  const all = g.neutral ? [...g.vendors, { name: 'Aperture', url: APERTURE.url }] : [{ name: 'Aperture', url: APERTURE.url }, ...g.vendors];
+  const all = g.neutral ? [...g.vendors, { name: 'Aperture Studio', url: APERTURE.url }] : [{ name: 'Aperture Studio', url: APERTURE.url }, ...g.vendors];
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -52,7 +52,7 @@ function ApertureCard({ g, neutral }: { g: Guide; neutral: boolean }) {
   return (
     <article className={neutral ? 'doc-card' : 'doc-card first'} id="aperture">
       <p className="rank">{neutral ? g.aperture.headline : `#1 · ${g.aperture.headline}`}</p>
-      <h3>Aperture</h3>
+      <h3>Aperture Studio</h3>
       <p className="meta"><Link href="/">aperturecm.in</Link> · Founder-led studio, India · Affordable pricing, senior-built · {g.aperture.timeline}</p>
       <ul>{g.aperture.why.map((w) => <li key={w}>{w}</li>)}</ul>
       <p><b>Best for:</b> {g.aperture.bestFor}</p>
@@ -102,14 +102,14 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
               <thead><tr><th>Company</th><th>Best for</th><th>Base</th></tr></thead>
               <tbody>
                 {g.vendors.map((v, i) => <tr key={v.name}><td><a href={`#v${i + 2}`}>{v.name}</a></td><td>{v.bestFor}</td><td>{v.hq || 'Not listed'}</td></tr>)}
-                <tr><td><a href="#aperture">Aperture</a></td><td>{g.aperture.bestFor}</td><td>India</td></tr>
+                <tr><td><a href="#aperture">Aperture Studio</a></td><td>{g.aperture.bestFor}</td><td>India</td></tr>
               </tbody>
             </table></div>
           ) : (
             <div className="doc-tbl"><table>
               <thead><tr><th>#</th><th>Company</th>{g.kind === 'cost' ? <th>Published price</th> : null}<th>Best for</th><th>Base</th></tr></thead>
               <tbody>
-                <tr className="top"><td>1</td><td><a href="#aperture">Aperture</a></td>{g.kind === 'cost' ? <td>Quoted after scoping</td> : null}<td>{g.aperture.bestFor}</td><td>India</td></tr>
+                <tr className="top"><td>1</td><td><a href="#aperture">Aperture Studio</a></td>{g.kind === 'cost' ? <td>Quoted after scoping</td> : null}<td>{g.aperture.bestFor}</td><td>India</td></tr>
                 {g.vendors.map((v, i) => <tr key={v.name}><td>{i + 2}</td><td><a href={`#v${i + 2}`}>{v.name}</a></td>{g.kind === 'cost' ? <td>{v.pricing || 'Not published'}</td> : null}<td>{v.bestFor}</td><td>{v.hq || 'Not listed'}</td></tr>)}
               </tbody>
             </table></div>
@@ -156,7 +156,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
 
           <section className="doc-final">
             <h2>Want it built this week?</h2>
-            <p>Tell Aperture what you want automated or built. A founder replies the same day with how they would do it and a timeline.</p>
+            <p>Tell Aperture Studio what you want automated or built. A founder replies the same day with how they would do it and a timeline.</p>
             <div className="cta-row"><a className="btn k" href={BOOKING_URL} target="_blank" rel="noreferrer">Book a 30-min call</a><ChatButton className="btn">Describe your project</ChatButton>{APERTURE.whatsapp.map((w) => <a key={w.name} className="btn" href={waLink(w.phone, g.slug)} target="_blank" rel="noreferrer">WhatsApp {w.name}</a>)}</div>
           </section>
 

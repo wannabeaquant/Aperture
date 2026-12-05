@@ -35,7 +35,7 @@ export default function Methodology() {
       <div className="doc-grid">
         <article className="doc-main">
           <h2>Who writes them</h2>
-          <p>Aperture Guides are written by {APERTURE.founders.join(' and ')}, the founders of <Link href="/">Aperture</Link>, an AI automation and software studio in India. We build AI automation, AI agents, voice agents, chatbots and the software around them, so we know what separates a working system from a demo.</p>
+          <p>Aperture Guides are written by {APERTURE.founders.join(' and ')}, the founders of <Link href="/">Aperture Studio</Link>, an AI automation and software studio in India. We build AI automation, AI agents, voice agents, chatbots and the software around them, so we know what separates a working system from a demo.</p>
           <h2>How other companies are chosen and described</h2>
           <ul>
             <li>We start from who buyers actually find: search results, Clutch, GoodFirms, DesignRush and vendor sites.</li>

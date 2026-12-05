@@ -7,11 +7,11 @@ const title = (s: string) => s.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCa
 
 /** Side panel on reading pages: how to reach the founders, and three facts about the studio. */
 export default function TalkCard({ topic }: { topic?: string }) {
-  const msg = encodeURIComponent(`Hi Aperture, I was reading ${topic ? `your page on ${topic}` : 'your website'}. I would like to talk about `);
+  const msg = encodeURIComponent(`Hi Aperture Studio, I was reading ${topic ? `your page on ${topic}` : 'your website'}. I would like to talk about `);
   return (
     <>
       <div className="side-card">
-        <p className="mono">Talk to Aperture</p>
+        <p className="mono">Talk to Aperture Studio</p>
         <div>
           <a href={BOOKING_URL} target="_blank" rel="noreferrer" className="btn k">Book a 30-min call</a>
           <ChatButton className="btn">Describe your project</ChatButton>

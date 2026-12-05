@@ -14,7 +14,7 @@ export function waLink(phone: string, text: string) {
   return `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
 }
 
-export const starter = 'Hi Aperture, I came across your site. I would like to talk about ';
+export const starter = 'Hi Aperture Studio, I came across your site. I would like to talk about ';
 
 export const founderLinks = founders.map((f) => ({ ...f, first: f.name.split(' ')[0][0] + f.name.split(' ')[0].slice(1).toLowerCase() }));
 

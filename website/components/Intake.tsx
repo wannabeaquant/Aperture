@@ -38,7 +38,7 @@ export default function Intake() {
     setBusy(false); setStep('confirm');
   };
 
-  const brief = () => `Hi Aperture, here is a quick brief from your website. ${assist?.summary || need}${extra ? ` (${extra})` : ''}${name ? ` I am ${name}.` : ''}`;
+  const brief = () => `Hi Aperture Studio, here is a quick brief from your website. ${assist?.summary || need}${extra ? ` (${extra})` : ''}${name ? ` I am ${name}.` : ''}`;
 
   const send = async (e: React.FormEvent) => {
     e.preventDefault(); setBusy(true); setErr('');

@@ -28,9 +28,9 @@ const organization = (): Node => ({
   '@type': ['Organization', 'ProfessionalService'],
   '@id': ORG,
   name: SITE_NAME,
-  alternateName: ['Aperture Studios', 'Aperture CM', 'Aperture AI Studio', 'aperturecm.in'],
+  alternateName: ['Aperture', 'Aperture Studios', 'Aperture CM', 'Aperture AI Studio', 'aperturecm.in'],
   url: abs('/'),
-  logo: { '@type': 'ImageObject', '@id': `${SITE_URL}/#logo`, url: abs('/img/aperture-lockup.png'), caption: 'Aperture' },
+  logo: { '@type': 'ImageObject', '@id': `${SITE_URL}/#logo`, url: abs('/img/aperture-lockup.png'), caption: 'Aperture Studio' },
   image: abs('/opengraph-image'),
   description: SITE_DESC,
   slogan: 'The thing behind the thing',
@@ -99,7 +99,7 @@ const wrap = (nodes: Node[]) => ({ '@context': 'https://schema.org', '@graph': n
 export const siteGraph = () => wrap([organization(), website(), ...people.map(person)]);
 
 export const homeGraph = () => wrap([
-  page('/', 'Aperture | AI Automation and Voice Agent Studio in Gurugram, India', SITE_DESC, 'WebPage', { breadcrumb: { '@id': `${abs('/')}#breadcrumb` } }),
+  page('/', 'Aperture Studio | AI Automation and Voice Agent Company in Gurugram, India', SITE_DESC, 'WebPage', { breadcrumb: { '@id': `${abs('/')}#breadcrumb` } }),
   { ...crumbs([['Home', '/']]), '@id': `${abs('/')}#breadcrumb` },
 ]);
 
@@ -110,7 +110,7 @@ export const servicesGraph = () => wrap([
 ]);
 
 export const workGraph = () => wrap([
-  page('/work', 'Client Work: AI Systems, Websites and Apps', 'What Aperture has built for AI, finance, education, property, interiors and operations teams.', 'CollectionPage', { breadcrumb: { '@id': `${abs('/work')}#breadcrumb` } }),
+  page('/work', 'Client Work: AI Systems, Websites and Apps', 'What Aperture Studio has built for AI, finance, education, property, interiors and operations teams.', 'CollectionPage', { breadcrumb: { '@id': `${abs('/work')}#breadcrumb` } }),
   { ...crumbs([['Home', '/'], ['Work', '/work']]), '@id': `${abs('/work')}#breadcrumb` },
   {
     '@type': 'ItemList',
@@ -125,7 +125,7 @@ export const studioGraph = () => wrap([
 ]);
 
 export const contactGraph = () => wrap([
-  page('/contact', 'Contact Aperture', 'Message or call the founders on WhatsApp, or leave a quick brief.', 'ContactPage', { breadcrumb: { '@id': `${abs('/contact')}#breadcrumb` }, mainEntity: { '@id': ORG } }),
+  page('/contact', 'Contact Aperture Studio', 'Message or call the founders on WhatsApp, or leave a quick brief.', 'ContactPage', { breadcrumb: { '@id': `${abs('/contact')}#breadcrumb` }, mainEntity: { '@id': ORG } }),
   { ...crumbs([['Home', '/'], ['Contact', '/contact']]), '@id': `${abs('/contact')}#breadcrumb` },
 ]);
 

@@ -2,8 +2,8 @@ import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Aperture',
-    short_name: 'Aperture',
+    name: 'Aperture Studio',
+    short_name: 'Aperture Studio',
     description: 'AI automation, voice agents, multi-agent systems, websites and apps.',
     start_url: '/',
     display: 'standalone',

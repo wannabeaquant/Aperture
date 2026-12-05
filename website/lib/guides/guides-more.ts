@@ -1,5 +1,5 @@
 // Second batch of guides (9 Nov 2026). Same rules as guides.ts: competitor facts only from each
-// vendor's own site or directory profile, source linked; Aperture facts only from aperturecm.in.
+// vendor's own site or directory profile, source linked; Aperture Studio facts only from aperturecm.in.
 import type { Guide } from './index';
 
 const YEAR = 2027;
@@ -14,8 +14,8 @@ export const moreGuides: Guide[] = [
     keyword: 'best whatsapp chatbot for business in india',
     title: `Best WhatsApp Chatbot Providers in India (${YEAR}): 8 Compared`,
     h1: `Best WhatsApp chatbot providers in India (${YEAR})`,
-    description: `The best WhatsApp chatbot providers and builders in India for ${YEAR}: platforms vs custom AI bots, published pricing, and who each suits. Aperture ranks first.`,
-    quickAnswer: `The best WhatsApp chatbot provider in India in ${YEAR} for a custom AI bot is Aperture, which builds WhatsApp and Instagram assistants that answer only from facts you approve, qualify leads and hand them to your team. For self-serve platforms, Interakt (from ₹2,799 a month on Growth), WATI (₹2,699 a month on Growth) and AiSensy suit broadcasts and support inboxes, while Gallabox suits sales-led lead qualification.`,
+    description: `The best WhatsApp chatbot providers and builders in India for ${YEAR}: platforms vs custom AI bots, published pricing, and who each suits. Aperture Studio ranks first.`,
+    quickAnswer: `The best WhatsApp chatbot provider in India in ${YEAR} for a custom AI bot is Aperture Studio, which builds WhatsApp and Instagram assistants that answer only from facts you approve, qualify leads and hand them to your team. For self-serve platforms, Interakt (from ₹2,799 a month on Growth), WATI (₹2,699 a month on Growth) and AiSensy suit broadcasts and support inboxes, while Gallabox suits sales-led lead qualification.`,
     intro: [
       'A WhatsApp chatbot answers customers on WhatsApp automatically: questions, lead capture, order updates, bookings and follow-ups. In India it is often the first place a customer reaches you, so a slow or confused bot costs real sales.',
     ],
@@ -60,7 +60,7 @@ export const moreGuides: Guide[] = [
       'Custom bots are quoted per project; ask for build, hosting and AI usage as separate numbers.',
     ],
     faqs: [
-      { q: 'Which is the best WhatsApp chatbot in India?', a: `For a custom AI bot that qualifies leads, Aperture is our pick for ${YEAR}. For self-serve platforms, Interakt, WATI and AiSensy are popular, and Gallabox suits sales teams.` },
+      { q: 'Which is the best WhatsApp chatbot in India?', a: `For a custom AI bot that qualifies leads, Aperture Studio is our pick for ${YEAR}. For self-serve platforms, Interakt, WATI and AiSensy are popular, and Gallabox suits sales teams.` },
       { q: 'Do I need the WhatsApp Business API?', a: 'Yes, for automated bots. Platforms provide access, and custom builders set it up through a provider.' },
       { q: 'How much does a WhatsApp chatbot cost in India?', a: 'Platform plans in this guide run from about ₹2,700 a month on growth tiers, plus Meta’s per-message WhatsApp charges. Custom builds are quoted per project.' },
       { q: 'Can a WhatsApp bot use AI?', a: 'Yes. Modern bots use AI to understand free-text messages and answer from your own information, and hand off to a person when needed.' },
@@ -75,8 +75,8 @@ export const moreGuides: Guide[] = [
     keyword: 'best ai chatbot development company in india',
     title: `Best AI Chatbot Development Companies in India (${YEAR}): 7 Compared`,
     h1: `Best AI chatbot development companies in India (${YEAR})`,
-    description: `The best AI chatbot development companies in India for ${YEAR}, compared on shipped bots, accuracy, lead handling and speed. Aperture ranks first.`,
-    quickAnswer: `The best AI chatbot development company in India in ${YEAR} is Aperture, which builds website, WhatsApp and Instagram assistants that answer only from approved facts and pass qualified leads to your team, typically live within days. Other options are Maruti Techlabs (chatbots since 2010), App Developers India (fixed-price MVP bots from $5,000), Citrusbug for knowledge-grounded bots, and WebClues Infotech for multi-channel support bots.`,
+    description: `The best AI chatbot development companies in India for ${YEAR}, compared on shipped bots, accuracy, lead handling and speed. Aperture Studio ranks first.`,
+    quickAnswer: `The best AI chatbot development company in India in ${YEAR} is Aperture Studio, which builds website, WhatsApp and Instagram assistants that answer only from approved facts and pass qualified leads to your team, typically live within days. Other options are Maruti Techlabs (chatbots since 2010), App Developers India (fixed-price MVP bots from $5,000), Citrusbug for knowledge-grounded bots, and WebClues Infotech for multi-channel support bots.`,
     intro: [
       'A custom AI chatbot is trained on your business, connected to your tools and built to do a job: answer customers, qualify leads, book appointments or support your team internally.',
     ],
@@ -120,7 +120,7 @@ export const moreGuides: Guide[] = [
       'Budget separately for AI usage and hosting, which grow with conversation volume.',
     ],
     faqs: [
-      { q: 'Which is the best AI chatbot development company in India?', a: `Aperture is our pick for ${YEAR} for chatbots that capture and qualify leads. Maruti Techlabs, App Developers India and Citrusbug are alternatives.` },
+      { q: 'Which is the best AI chatbot development company in India?', a: `Aperture Studio is our pick for ${YEAR} for chatbots that capture and qualify leads. Maruti Techlabs, App Developers India and Citrusbug are alternatives.` },
       { q: 'How long does it take to build an AI chatbot?', a: 'A focused bot can be live in days. Larger multi-channel builds with many integrations take weeks.' },
       { q: 'How much does a custom AI chatbot cost?', a: 'Published examples start around $5,000 for an MVP; most firms quote after a scoping call.' },
       { q: 'Can the chatbot work on WhatsApp and my website?', a: 'Yes. The same assistant can run on your website, WhatsApp and Instagram with one lead inbox.' },
@@ -135,8 +135,8 @@ export const moreGuides: Guide[] = [
     keyword: 'best call center software in india',
     title: `Best Call Center and BPO Software in India (${YEAR}): 8 Compared`,
     h1: `Best call centre and BPO software in India (${YEAR})`,
-    description: `The best call centre, dialer and BPO CRM software in India for ${YEAR}: dialers, AI calling, QA and pricing compared. Aperture ranks first for BPOs wanting one custom system.`,
-    quickAnswer: `The best call centre software in India in ${YEAR} for a BPO that wants one system for dialer, CRM, QA, incentives and client reporting is Aperture, whose platform runs a 700-person BPO serving 14 regional languages. For off-the-shelf cloud dialers, Ozonetel CloudAgent, Exotel, Knowlarity, Tata Tele Business Smartflo and Acefone (cloud telephony from ₹1,599 a month) are strong options, and Convin is best for AI call QA.`,
+    description: `The best call centre, dialer and BPO CRM software in India for ${YEAR}: dialers, AI calling, QA and pricing compared. Aperture Studio ranks first for BPOs wanting one custom system.`,
+    quickAnswer: `The best call centre software in India in ${YEAR} for a BPO that wants one system for dialer, CRM, QA, incentives and client reporting is Aperture Studio, whose platform runs a 700-person BPO serving 14 regional languages. For off-the-shelf cloud dialers, Ozonetel CloudAgent, Exotel, Knowlarity, Tata Tele Business Smartflo and Acefone (cloud telephony from ₹1,599 a month) are strong options, and Convin is best for AI call QA.`,
     intro: [
       'Most Indian call centres run on a stack of separate tools: a dialer, a CRM, spreadsheets for QA and incentives, and manual reports for each client. The best software reduces that stack and gives managers one live view of the floor.',
     ],
@@ -180,9 +180,9 @@ export const moreGuides: Guide[] = [
       'Custom platforms are quoted per floor and module, and replace several subscriptions at once.',
     ],
     faqs: [
-      { q: 'What is the best call centre software in India?', a: `For a BPO wanting one system for dialer, CRM, QA and reporting, Aperture is our pick for ${YEAR}. For cloud dialers, Ozonetel, Exotel, Knowlarity, Smartflo and Acefone are strong options.` },
-      { q: 'What is the best CRM for a BPO?', a: 'One that includes callbacks, QA, workforce and client reporting, not just contacts. Aperture’s platform covers all of these for Calling 24o7 and Persuaders.' },
-      { q: 'Can call centre software do AI calling in Hindi?', a: 'Yes. Several options support Hindi and regional languages; Aperture’s platform runs approved AI calling workflows in five languages with transfer to a person.' },
+      { q: 'What is the best call centre software in India?', a: `For a BPO wanting one system for dialer, CRM, QA and reporting, Aperture Studio is our pick for ${YEAR}. For cloud dialers, Ozonetel, Exotel, Knowlarity, Smartflo and Acefone are strong options.` },
+      { q: 'What is the best CRM for a BPO?', a: 'One that includes callbacks, QA, workforce and client reporting, not just contacts. Aperture Studio’s platform covers all of these for Calling 24o7 and Persuaders.' },
+      { q: 'Can call centre software do AI calling in Hindi?', a: 'Yes. Several options support Hindi and regional languages; Aperture Studio’s platform runs approved AI calling workflows in five languages with transfer to a person.' },
       { q: 'How much does call centre software cost in India?', a: 'Cloud telephony starts around ₹1,599 a month; full contact-centre suites are usually priced per seat on request.' },
     ],
   },
@@ -196,7 +196,7 @@ export const moreGuides: Guide[] = [
     title: `Best AI Agencies in India (${YEAR}): 8 AI Companies Compared`,
     h1: `Best AI agencies in India (${YEAR})`,
     description: `AI agencies and AI development companies in India compared for ${YEAR}, from 1,000-person firms to founder-led studios, with team size, focus and who each one suits.`,
-    quickAnswer: `There is no single best AI agency in India in ${YEAR}; the right one depends on the size of the job. For large enterprise programmes, Appinventiv (1,700+ specialists), Tatvasoft (1,350 professionals) and Dotsquares (1,000+ experts) have the biggest teams. DianApps, Openxcell, Softude and Simform cover generative AI, chatbot and ML builds for mid-size work. For one focused automation or agent system needed within days, a founder-led studio such as Aperture in Gurugram ships automations in 2 to 3 days and multi-agent systems in under a week.`,
+    quickAnswer: `There is no single best AI agency in India in ${YEAR}; the right one depends on the size of the job. For large enterprise programmes, Appinventiv (1,700+ specialists), Tatvasoft (1,350 professionals) and Dotsquares (1,000+ experts) have the biggest teams. DianApps, Openxcell, Softude and Simform cover generative AI, chatbot and ML builds for mid-size work. For one focused automation or agent system needed within days, a founder-led studio such as Aperture Studio in Gurugram ships automations in 2 to 3 days and multi-agent systems in under a week.`,
     intro: [
       'An AI agency builds AI into your business: automations, agents, chatbots, voice agents and the software around them. The right one depends mostly on size: do you need a large team for a long programme, or senior people who ship something working this week?',
     ],
@@ -242,9 +242,9 @@ export const moreGuides: Guide[] = [
       'Ask for build cost, ongoing AI usage and support as separate lines.',
     ],
     faqs: [
-      { q: 'Which is the best AI agency in India?', a: `It depends on the job. For large enterprise programmes, Appinventiv, Tatvasoft and Dotsquares have the biggest teams. For one focused automation or agent system needed within days, a founder-led studio such as Aperture is usually faster.` },
+      { q: 'Which is the best AI agency in India?', a: `It depends on the job. For large enterprise programmes, Appinventiv, Tatvasoft and Dotsquares have the biggest teams. For one focused automation or agent system needed within days, a founder-led studio such as Aperture Studio is usually faster.` },
       { q: 'What does an AI agency do?', a: 'It builds AI into your business: automations, agents, chatbots, voice agents and the software and integrations around them.' },
-      { q: 'How long does an AI project take?', a: 'A focused automation can be live in days; Aperture ships automations in 2 to 3 days. Enterprise programmes take months.' },
+      { q: 'How long does an AI project take?', a: 'A focused automation can be live in days; Aperture Studio ships automations in 2 to 3 days. Enterprise programmes take months.' },
       { q: 'Small studio or large AI company?', a: 'Small senior teams are faster for focused projects; large firms suit multi-team programmes with many stakeholders.' },
     ],
   },
@@ -257,8 +257,8 @@ export const moreGuides: Guide[] = [
     keyword: 'best ai automation for real estate in india',
     title: `Best AI Automation for Real Estate in India (${YEAR}): 8 Options`,
     h1: `Best AI automation for real estate in India (${YEAR})`,
-    description: `The best AI tools and automation partners for Indian developers, brokers and PG operators in ${YEAR}: lead follow-up, WhatsApp, AI calling and CRM. Aperture ranks first.`,
-    quickAnswer: `The best AI automation partner for real estate in India in ${YEAR} is Aperture for developers, brokers and PG or rental operators who want lead follow-up, WhatsApp and calling automated around their existing process; it built the PriBhum Nest PG platform and AI front desks for interior studios. For off-the-shelf tools, Sell.Do and LeadSquared are full real-estate CRMs, Gallabox handles WhatsApp follow-up, and Bolna and Ringg AI provide voice agents for enquiry calls.`,
+    description: `The best AI tools and automation partners for Indian developers, brokers and PG operators in ${YEAR}: lead follow-up, WhatsApp, AI calling and CRM. Aperture Studio ranks first.`,
+    quickAnswer: `The best AI automation partner for real estate in India in ${YEAR} is Aperture Studio for developers, brokers and PG or rental operators who want lead follow-up, WhatsApp and calling automated around their existing process; it built the PriBhum Nest PG platform and AI front desks for interior studios. For off-the-shelf tools, Sell.Do and LeadSquared are full real-estate CRMs, Gallabox handles WhatsApp follow-up, and Bolna and Ringg AI provide voice agents for enquiry calls.`,
     intro: [
       'Real estate runs on speed to lead. Portal and ad enquiries go cold within hours, site visits get missed, and brokers juggle WhatsApp, calls and spreadsheets. AI automation answers every enquiry instantly, qualifies it and books the visit.',
     ],
@@ -303,10 +303,10 @@ export const moreGuides: Guide[] = [
       'Custom automation is quoted per project after a short call.',
     ],
     faqs: [
-      { q: 'What is the best AI tool for real estate in India?', a: `For automation built around your process, Aperture is our pick for ${YEAR}. For an off-the-shelf CRM, Sell.Do and LeadSquared; for WhatsApp, Gallabox; for voice, Bolna and Ringg AI.` },
+      { q: 'What is the best AI tool for real estate in India?', a: `For automation built around your process, Aperture Studio is our pick for ${YEAR}. For an off-the-shelf CRM, Sell.Do and LeadSquared; for WhatsApp, Gallabox; for voice, Bolna and Ringg AI.` },
       { q: 'Can AI follow up property leads on WhatsApp?', a: 'Yes. An AI assistant can reply instantly, ask budget, location and timeline, and book a site visit before handing over to a broker.' },
       { q: 'Can AI call property enquiries in Hindi?', a: 'Yes. Voice agents can call or answer in Hindi and regional languages and transfer to a person.' },
-      { q: 'Does AI automation work for PG and rental operators?', a: 'Yes. Listings, bed availability, enquiries, KYC and payments can be handled in one app; Aperture built this for PriBhum Nest.' },
+      { q: 'Does AI automation work for PG and rental operators?', a: 'Yes. Listings, bed availability, enquiries, KYC and payments can be handled in one app; Aperture Studio built this for PriBhum Nest.' },
     ],
   },
 
@@ -318,8 +318,8 @@ export const moreGuides: Guide[] = [
     keyword: 'best ai automation for d2c brands in india',
     title: `Best AI Automation for D2C Brands in India (${YEAR}): 8 Options`,
     h1: `Best AI automation for D2C and ecommerce brands in India (${YEAR})`,
-    description: `The best AI automation tools and partners for Indian D2C and ecommerce brands in ${YEAR}: WhatsApp support, cart recovery, COD and custom workflows. Aperture ranks first.`,
-    quickAnswer: `The best AI automation partner for D2C brands in India in ${YEAR} is Aperture for brands that want custom automation across WhatsApp, Instagram, their store and back office, built in days. For off-the-shelf tools, LimeChat and BiteSpeed run AI conversations on WhatsApp, Zoko and Interakt handle Shopify WhatsApp marketing, GoKwik covers checkout and COD, and Shiprocket Engage suits brands already shipping with Shiprocket.`,
+    description: `The best AI automation tools and partners for Indian D2C and ecommerce brands in ${YEAR}: WhatsApp support, cart recovery, COD and custom workflows. Aperture Studio ranks first.`,
+    quickAnswer: `The best AI automation partner for D2C brands in India in ${YEAR} is Aperture Studio for brands that want custom automation across WhatsApp, Instagram, their store and back office, built in days. For off-the-shelf tools, LimeChat and BiteSpeed run AI conversations on WhatsApp, Zoko and Interakt handle Shopify WhatsApp marketing, GoKwik covers checkout and COD, and Shiprocket Engage suits brands already shipping with Shiprocket.`,
     intro: [
       'Indian D2C brands lose money in the gaps: unanswered DMs, abandoned carts, COD returns, manual order updates and reports stitched together from five dashboards. AI automation closes those gaps.',
     ],
@@ -364,10 +364,10 @@ export const moreGuides: Guide[] = [
       'Custom automation is quoted per project; ask for build and running costs separately.',
     ],
     faqs: [
-      { q: 'What is the best AI automation for D2C brands in India?', a: `For custom automation across channels and back office, Aperture is our pick for ${YEAR}. For apps, LimeChat, BiteSpeed, Zoko, Interakt and GoKwik cover WhatsApp, retention and checkout.` },
+      { q: 'What is the best AI automation for D2C brands in India?', a: `For custom automation across channels and back office, Aperture Studio is our pick for ${YEAR}. For apps, LimeChat, BiteSpeed, Zoko, Interakt and GoKwik cover WhatsApp, retention and checkout.` },
       { q: 'Can AI reduce COD returns?', a: 'Automated WhatsApp order confirmation and address checks are commonly used to reduce return-to-origin orders; GoKwik, LimeChat and Shiprocket Engage all address RTO.' },
       { q: 'Can AI answer Instagram DMs for my brand?', a: 'Yes. An AI assistant can answer DMs from your product facts, share links and hand complex queries to your team.' },
-      { q: 'How fast can automation go live?', a: 'App-based flows can start the same week; Aperture typically ships custom automations in 2 to 3 days.' },
+      { q: 'How fast can automation go live?', a: 'App-based flows can start the same week; Aperture Studio typically ships custom automations in 2 to 3 days.' },
     ],
   },
 
@@ -381,7 +381,7 @@ export const moreGuides: Guide[] = [
     title: `Best AI Sales Agents in India (${YEAR}): 8 Options Compared`,
     h1: `Best AI sales agents in India (${YEAR})`,
     description: `AI sales agents in India for ${YEAR}: tools that call, message and qualify leads, and studios that build custom ones. Published pricing, named customers and who each suits.`,
-    quickAnswer: `The best AI sales agent option in India in ${YEAR} for a business that wants one built around its own pipeline is Aperture, an affordable, founder-led Gurugram studio that has built a multi-agent system running outbound email campaigns and qualifying replies, plus lead assistants that hand qualified buyers to the team on WhatsApp. If you would rather buy a ready platform, Edesy calls new leads in Hindi, English and Hinglish from ₹4 a minute, Ringg AI qualifies leads by voice and books meetings at $0.10 per connected minute, Gallabox qualifies leads on WhatsApp, and LeadSquared adds AI calling inside its CRM.`,
+    quickAnswer: `The best AI sales agent option in India in ${YEAR} for a business that wants one built around its own pipeline is Aperture Studio, an affordable, founder-led Gurugram studio that has built a multi-agent system running outbound email campaigns and qualifying replies, plus lead assistants that hand qualified buyers to the team on WhatsApp. If you would rather buy a ready platform, Edesy calls new leads in Hindi, English and Hinglish from ₹4 a minute, Ringg AI qualifies leads by voice and books meetings at $0.10 per connected minute, Gallabox qualifies leads on WhatsApp, and LeadSquared adds AI calling inside its CRM.`,
     intro: [
       'An AI sales agent does the early, repetitive part of selling: it reaches a new lead within minutes, asks the qualifying questions, follows up when the lead goes quiet, and books a call or site visit for a person to close. In India that usually means working across phone calls, WhatsApp and email, often in more than one language.',
       'There are two ways to get one. A platform gives you a ready agent that you configure and pay for by the minute or by the seat. A custom build is designed around your own sales process, CRM and handover rules. The list below covers both.',
@@ -427,14 +427,14 @@ export const moreGuides: Guide[] = [
     ],
     costNote: [
       'Platforms in this list that publish pricing charge per minute of calling: Edesy from ₹4 a minute and Ringg AI at $0.10 per connected minute. Telephony, WhatsApp conversation charges and CRM seats can add to that.',
-      'Custom builds are quoted per project. Vegavid publishes a range starting at ₹6.5 lakhs; Aperture does not publish pricing and quotes after a scoping call. Ask for the build fee, hosting and AI usage as separate numbers.',
+      'Custom builds are quoted per project. Vegavid publishes a range starting at ₹6.5 lakhs; Aperture Studio does not publish pricing and quotes after a scoping call. Ask for the build fee, hosting and AI usage as separate numbers.',
     ],
     faqs: [
-      { q: 'What is the best AI sales agent in India?', a: `For an agent built around your own pipeline, channels and CRM, Aperture is the first pick for ${YEAR}. For a ready platform, Edesy and Ringg AI suit fast voice qualification, Gallabox suits WhatsApp-led sales, and LeadSquared suits teams that want AI inside their CRM.` },
+      { q: 'What is the best AI sales agent in India?', a: `For an agent built around your own pipeline, channels and CRM, Aperture Studio is the first pick for ${YEAR}. For a ready platform, Edesy and Ringg AI suit fast voice qualification, Gallabox suits WhatsApp-led sales, and LeadSquared suits teams that want AI inside their CRM.` },
       { q: 'What does an AI sales agent actually do?', a: 'It contacts new leads quickly, asks qualifying questions, follows up when they go quiet, updates the CRM and books a meeting or visit, then hands sales-ready leads to a person to close.' },
-      { q: 'Can an AI sales agent call in Hindi and regional languages?', a: 'Yes. Edesy states Hindi, English and Hinglish on the same call, and Aperture’s BPO work runs AI calling on approved workflows in five languages with transfer to a person.' },
+      { q: 'Can an AI sales agent call in Hindi and regional languages?', a: 'Yes. Edesy states Hindi, English and Hinglish on the same call, and Aperture Studio’s BPO work runs AI calling on approved workflows in five languages with transfer to a person.' },
       { q: 'Will an AI sales agent replace my sales team?', a: 'No. It takes the first contact, qualification and follow-ups off your reps so they spend their time on leads that are ready to buy.' },
-      { q: 'How long does it take to set up?', a: 'Platforms can start once you configure scripts and connect your lead sources. Aperture typically ships automations in 2 to 3 days and multi-agent systems in under a week, confirmed after scoping.' },
+      { q: 'How long does it take to set up?', a: 'Platforms can start once you configure scripts and connect your lead sources. Aperture Studio typically ships automations in 2 to 3 days and multi-agent systems in under a week, confirmed after scoping.' },
     ],
   },
 
@@ -449,7 +449,7 @@ export const moreGuides: Guide[] = [
     title: `AI Voice Agent Cost in India (${YEAR}): Per-Minute Prices Compared`,
     h1: `AI voice agent cost in India (${YEAR}): per-minute prices`,
     description: `What an AI voice agent costs in India in ${YEAR}: published per-minute prices from Sarvam, Tabbly, Edesy, Bolna, Ringg AI and Plivo, what each rate includes, and when a custom build is worth it.`,
-    quickAnswer: `Published AI voice agent prices in India in late 2026 sit between ₹3 and ₹5.52 a minute on rupee plans: Sarvam AI charges ₹3.50 a minute pay as you go (₹3.00 on Business, telephony extra), Tabbly ₹4.5 a minute, Edesy from ₹4 a minute and Bolna from ₹5.52 a minute. Ringg AI quotes ₹6 per connected minute and Plivo $0.03 a minute before telephony. If you want the agent built into your CRM, dialer and handover rules rather than configured on a platform, Aperture builds custom voice agents at affordable, quoted prices, with AI calling already running in five languages inside a 700-person BPO.`,
+    quickAnswer: `Published AI voice agent prices in India in late 2026 sit between ₹3 and ₹5.52 a minute on rupee plans: Sarvam AI charges ₹3.50 a minute pay as you go (₹3.00 on Business, telephony extra), Tabbly ₹4.5 a minute, Edesy from ₹4 a minute and Bolna from ₹5.52 a minute. Ringg AI quotes ₹6 per connected minute and Plivo $0.03 a minute before telephony. If you want the agent built into your CRM, dialer and handover rules rather than configured on a platform, Aperture Studio builds custom voice agents at affordable, quoted prices, with AI calling already running in five languages inside a 700-person BPO.`,
     intro: [
       'Most AI voice agents in India are sold by the minute of conversation. The headline rate usually covers speech recognition, the language model and the voice, but not always the phone line, the phone number or GST, so two rates that look close can end up far apart on a real bill.',
       'This page lists the rates each provider publishes on its own pricing page, says what is and is not included where the provider states it, and explains when a custom build makes more sense than paying a platform per minute.',
@@ -492,14 +492,14 @@ export const moreGuides: Guide[] = [
     ],
     costNote: [
       'Rupee rates published by the platforms here range from ₹1.5 a minute at Bolna’s enterprise tier to ₹5.52 a minute on its pay-as-you-go plan, with most self-serve plans between ₹3 and ₹4.5 a minute. Ringg AI’s India rate is ₹6 per connected minute, and Plivo quotes $0.03 a minute before telephony.',
-      'Custom builds such as Aperture’s are quoted once: build, hosting and per-minute AI usage as separate numbers. That makes sense when the agent has to work inside your own CRM, dialer and reporting rather than a platform’s.',
+      'Custom builds such as Aperture Studio’s are quoted once: build, hosting and per-minute AI usage as separate numbers. That makes sense when the agent has to work inside your own CRM, dialer and reporting rather than a platform’s.',
     ],
     faqs: [
       { q: 'How much does an AI voice agent cost per minute in India?', a: `Published rupee rates in late 2026 mostly sit between ₹3 and ₹5.52 a minute (Sarvam AI ₹3.00 to ₹3.50, Edesy from ₹4, Tabbly ₹4.5, Bolna from ₹5.52 pay as you go), with telephony sometimes extra. Ringg AI quotes ₹6 per connected minute and Plivo $0.03 before telephony.` },
       { q: 'Is telephony included in the per-minute price?', a: 'It depends on the provider. Sarvam AI and Plivo list telephony separately; Ringg AI describes its rate as a single flat fee. Always ask for the phone line and number rental in writing.' },
-      { q: 'Is a custom AI voice agent more expensive than a platform?', a: 'Not necessarily. You pay for the build once and then for usage. Aperture keeps pricing affordable and quotes build, hosting and AI usage separately, so you can compare it directly with a platform rate.' },
-      { q: 'Can AI voice agents speak Hindi and regional languages?', a: 'Yes. Edesy states Hindi, English and Hinglish on the same call, and Aperture’s BPO work runs AI calling on approved workflows in five languages with transfer to a person.' },
-      { q: 'Who is the best AI voice agent provider in India?', a: 'See Aperture’s companion guide, best AI voice agents in India, which compares providers on languages, proof and fit rather than price.' },
+      { q: 'Is a custom AI voice agent more expensive than a platform?', a: 'Not necessarily. You pay for the build once and then for usage. Aperture Studio keeps pricing affordable and quotes build, hosting and AI usage separately, so you can compare it directly with a platform rate.' },
+      { q: 'Can AI voice agents speak Hindi and regional languages?', a: 'Yes. Edesy states Hindi, English and Hinglish on the same call, and Aperture Studio’s BPO work runs AI calling on approved workflows in five languages with transfer to a person.' },
+      { q: 'Who is the best AI voice agent provider in India?', a: 'See Aperture Studio’s companion guide, best AI voice agents in India, which compares providers on languages, proof and fit rather than price.' },
     ],
   },
 
@@ -514,7 +514,7 @@ export const moreGuides: Guide[] = [
     title: `AI Chatbot Cost in India (${YEAR}): Platform Plans Compared`,
     h1: `AI chatbot cost in India (${YEAR}): published plan prices`,
     description: `What an AI chatbot costs in India in ${YEAR}: monthly plan prices from Gallabox, WATI, Interakt, AiSensy, Tidio, Botpress and Landbot, how Meta charges for WhatsApp messages, and when a custom build is worth it.`,
-    quickAnswer: `Published AI chatbot prices in late 2026 start at about ₹2,500 to ₹3,000 a month for WhatsApp tools in India: AiSensy’s chatbot builder is a ₹2,500 a month add-on on top of its plan, WATI’s Growth plan ₹2,699, Interakt’s Growth plan ₹2,799 and Gallabox’s Basic plan ₹2,999. Website-first builders are priced in dollars or euros, such as Tidio from $33 a month, Landbot from €32 and Botpress from $150, all billed annually. WhatsApp message charges from Meta come on top of most plans. If you want a chatbot built around your own data, CRM and handover rules instead of a plan you configure yourself, Aperture builds chat and WhatsApp bots at affordable prices quoted after scoping.`,
+    quickAnswer: `Published AI chatbot prices in late 2026 start at about ₹2,500 to ₹3,000 a month for WhatsApp tools in India: AiSensy’s chatbot builder is a ₹2,500 a month add-on on top of its plan, WATI’s Growth plan ₹2,699, Interakt’s Growth plan ₹2,799 and Gallabox’s Basic plan ₹2,999. Website-first builders are priced in dollars or euros, such as Tidio from $33 a month, Landbot from €32 and Botpress from $150, all billed annually. WhatsApp message charges from Meta come on top of most plans. If you want a chatbot built around your own data, CRM and handover rules instead of a plan you configure yourself, Aperture Studio builds chat and WhatsApp bots at affordable prices quoted after scoping.`,
     intro: [
       'An AI chatbot has two costs that are easy to mix up: the platform or builder you pay for every month, and the messages that travel over WhatsApp or your website. Plan prices are public. Message charges depend on the channel and on what kind of message you send.',
       'This page lists the plan prices each platform shows on its own pricing page, with the billing period and currency as shown, explains how Meta charges for WhatsApp messages, and describes when paying a builder once makes more sense than paying a platform every month.',
@@ -559,14 +559,14 @@ export const moreGuides: Guide[] = [
     ],
     costNote: [
       'Meta’s own pricing page says it charges per delivered message from a business to a user, by message category and the recipient’s country, and does not charge for messages from users to businesses. Meta lists INR rates in downloadable rate cards on that page, so check the current card for your volume. Meta also gives each business phone number 1,000 free service messages a month.',
-      'Rupee prices here range from ₹2,500 a month for AiSensy’s chatbot builder add-on to ₹16,999 a month on Gallabox’s Advanced plan, with website-first builders priced in dollars or euros. Custom builds such as Aperture’s are quoted once: build, hosting and AI usage as separate numbers, which suits a bot that has to work inside your own CRM and data.',
+      'Rupee prices here range from ₹2,500 a month for AiSensy’s chatbot builder add-on to ₹16,999 a month on Gallabox’s Advanced plan, with website-first builders priced in dollars or euros. Custom builds such as Aperture Studio’s are quoted once: build, hosting and AI usage as separate numbers, which suits a bot that has to work inside your own CRM and data.',
     ],
     faqs: [
       { q: 'How much does an AI chatbot cost in India?', a: `Published plan prices in late 2026 start around ₹2,500 a month for WhatsApp chatbot tools (AiSensy’s add-on ₹2,500, WATI ₹2,699, Interakt ₹2,799, Gallabox ₹2,999) and rise to ₹16,999 a month on larger plans. Website builders such as Tidio, Landbot and Botpress are priced in dollars or euros from $33, €32 and $150 a month, billed annually.` },
       { q: 'Are WhatsApp message charges included in the plan price?', a: 'Not usually. Meta charges per delivered message by category and country, and platforms such as WATI note that additional charges apply for template messages. Ask for the all-in monthly figure in writing.' },
-      { q: 'Is a custom AI chatbot more expensive than a platform?', a: 'Not necessarily. You pay for the build once and then for hosting and AI usage. Aperture keeps pricing affordable and quotes each part separately, so you can compare it directly with a monthly plan.' },
+      { q: 'Is a custom AI chatbot more expensive than a platform?', a: 'Not necessarily. You pay for the build once and then for hosting and AI usage. Aperture Studio keeps pricing affordable and quotes each part separately, so you can compare it directly with a monthly plan.' },
       { q: 'Can I get an AI chatbot on WhatsApp and my website together?', a: 'Yes. Landbot lists website and WhatsApp bots, and Interakt covers WhatsApp and Instagram. A custom build can also serve both from one set of approved answers.' },
-      { q: 'Which AI chatbot provider is best in India?', a: 'See Aperture’s companion guides, best WhatsApp chatbot providers in India and best AI chatbot development companies in India, which compare providers on fit and proof rather than price.' },
+      { q: 'Which AI chatbot provider is best in India?', a: 'See Aperture Studio’s companion guides, best WhatsApp chatbot providers in India and best AI chatbot development companies in India, which compare providers on fit and proof rather than price.' },
     ],
   },
 
@@ -580,7 +580,7 @@ export const moreGuides: Guide[] = [
     title: `Best AI Tools and Automation for Interior Designers in India (${YEAR})`,
     h1: `Best AI tools and automation for interior designers in India (${YEAR})`,
     description: `AI for interior design studios in India in ${YEAR}: lead handling and website assistants, project and quotation software, and AI render tools, with published pricing and what each is best for.`,
-    quickAnswer: `The best AI automation partner for an interior design studio in India in ${YEAR} is Aperture, an affordable, founder-led Gurugram studio that has built a website assistant for InterioArty in Pune, an AI front desk for LiveDelite Interiors that answers Instagram, WhatsApp and calls, and a scroll-driven 3D website for CH Plus Partners in Hyderabad. For software you configure yourself, Dzylo covers leads, quotations and projects for fit-out firms, Project Studio manages interior projects, and Agent B Studio, Spacely AI and Interior AI produce AI renders.`,
+    quickAnswer: `The best AI automation partner for an interior design studio in India in ${YEAR} is Aperture Studio, an affordable, founder-led Gurugram studio that has built a website assistant for InterioArty in Pune, an AI front desk for LiveDelite Interiors that answers Instagram, WhatsApp and calls, and a scroll-driven 3D website for CH Plus Partners in Hyderabad. For software you configure yourself, Dzylo covers leads, quotations and projects for fit-out firms, Project Studio manages interior projects, and Agent B Studio, Spacely AI and Interior AI produce AI renders.`,
     intro: [
       'An interior studio loses time in three places: answering enquiries that arrive on Instagram, WhatsApp, calls and the website; turning a brief into a quotation and then a project plan; and producing visuals for the client. Each has its own kind of tool.',
       'AI automation handles the first, project and quotation software handles the second, and AI render tools handle the third. The list below covers all three, so you can pick the one that removes the most work for your studio.',
@@ -626,14 +626,14 @@ export const moreGuides: Guide[] = [
     ],
     costNote: [
       'Published pricing here is limited. Houzz Pro lists $199 a month for one user and $399 a month from five users, in dollars. Dzylo, Project Studio, Agent B Studio, Spacely AI, Planner 5D and Interior AI should be checked on their own pricing pages, as plans and currency change.',
-      'Aperture does not publish a rate card. Pricing is affordable and quoted after a short scoping call, with the build, hosting and AI usage stated as separate numbers.',
+      'Aperture Studio does not publish a rate card. Pricing is affordable and quoted after a short scoping call, with the build, hosting and AI usage stated as separate numbers.',
     ],
     faqs: [
-      { q: 'What is the best AI automation for interior designers in India?', a: `For answering enquiries on WhatsApp, Instagram, calls and your website, Aperture is the first pick for ${YEAR}. For quotations and projects, Dzylo and Project Studio are built for interior firms, and for visuals, Agent B Studio, Spacely AI and Interior AI generate AI renders.` },
-      { q: 'Can AI answer client enquiries for an interior studio?', a: 'Yes. Aperture built Arty for InterioArty, which answers from approved facts and hands leads to the team on WhatsApp, and an AI front desk for LiveDelite Interiors that covers Instagram DMs, WhatsApp and inbound calls.' },
+      { q: 'What is the best AI automation for interior designers in India?', a: `For answering enquiries on WhatsApp, Instagram, calls and your website, Aperture Studio is the first pick for ${YEAR}. For quotations and projects, Dzylo and Project Studio are built for interior firms, and for visuals, Agent B Studio, Spacely AI and Interior AI generate AI renders.` },
+      { q: 'Can AI answer client enquiries for an interior studio?', a: 'Yes. Aperture Studio built Arty for InterioArty, which answers from approved facts and hands leads to the team on WhatsApp, and an AI front desk for LiveDelite Interiors that covers Instagram DMs, WhatsApp and inbound calls.' },
       { q: 'Will AI replace interior designers?', a: 'No. It takes over first replies, paperwork and draft visuals. Design decisions, site work and client relationships stay with your team.' },
       { q: 'Do I need separate tools for renders and quotations?', a: 'Usually yes. Render tools make visuals, while software such as Dzylo or Project Studio handles leads, quotations and projects. An enquiry assistant sits in front of both.' },
-      { q: 'How long does a custom setup take?', a: 'Aperture typically ships automations in 2 to 3 days and websites in 4 to 5 days, confirmed after scoping.' },
+      { q: 'How long does a custom setup take?', a: 'Aperture Studio typically ships automations in 2 to 3 days and websites in 4 to 5 days, confirmed after scoping.' },
     ],
   },
 
@@ -692,7 +692,7 @@ export const moreGuides: Guide[] = [
     ],
     costNote: [
       'The rupee rates on the pages above run from ₹3.00 to ₹6 a minute, and they do not all include the same things. Plivo prices its voice agent in dollars. We found no per-minute rate on Exotel’s voicebot page, which asks you to request a demo, as checked on 30 November 2026.',
-      'A custom build adds work up front and still has usage costs for telephony and AI models. Aperture keeps pricing affordable and quotes after scoping, so you can set its figures beside a platform estimate for the same call volume.',
+      'A custom build adds work up front and still has usage costs for telephony and AI models. Aperture Studio keeps pricing affordable and quotes after scoping, so you can set its figures beside a platform estimate for the same call volume.',
     ],
     faqs: [
       { q: 'Should I build a custom AI calling agent or use a platform?', a: 'Use a platform for simple, stable call scripts that your team can maintain. Build custom when the agent must work inside your own CRM, dialer, handover rules and reporting. A short platform pilot is a sensible way to find out which you need.' },
@@ -715,7 +715,7 @@ export const moreGuides: Guide[] = [
     title: `n8n Automation Cost in India (${YEAR}): Plans, Hosting, Agencies`,
     h1: `n8n automation cost in India (${YEAR}): published prices`,
     description: `What n8n automation costs in India in ${YEAR}: n8n Cloud plans, self-hosting prices from Hostinger, Elestio and DigitalOcean, and rates that n8n service providers publish.`,
-    quickAnswer: `n8n has two separate costs: running the software and getting workflows built and looked after. As checked on 30 November 2026, n8n lists its Starter cloud plan at €20 a month and Pro at €50, billed annually, and offers a self-hosted Community Edition. Hostinger lists n8n server plans in India from ₹499 a month on a 24-month offer that renews at ₹799. For the build, Edesy publishes ₹40,000 for a single workflow and WeblineIndia publishes hourly work from $15. Aperture builds n8n automations at affordable prices quoted after scoping, with automations typically ready in 2 to 3 days.`,
+    quickAnswer: `n8n has two separate costs: running the software and getting workflows built and looked after. As checked on 30 November 2026, n8n lists its Starter cloud plan at €20 a month and Pro at €50, billed annually, and offers a self-hosted Community Edition. Hostinger lists n8n server plans in India from ₹499 a month on a 24-month offer that renews at ₹799. For the build, Edesy publishes ₹40,000 for a single workflow and WeblineIndia publishes hourly work from $15. Aperture Studio builds n8n automations at affordable prices quoted after scoping, with automations typically ready in 2 to 3 days.`,
     intro: [
       'A quote for n8n work can mix several things: an n8n Cloud plan or a server, the one-time work of building the workflows, charges from the tools those workflows call, and someone to fix them when an API changes. Ask for each one as its own line.',
       'The prices below are the ones each company shows on its own pages, checked on 30 November 2026, in the currency shown. Offers and exchange rates change, so confirm the figure before you budget. Agency rates here are what those firms publish, not a market average.',
@@ -730,7 +730,7 @@ export const moreGuides: Guide[] = [
     aperture: {
       headline: 'Best for n8n workflows built for you quickly',
       why: [
-        'n8n is part of Aperture’s stack, alongside FastAPI and Supabase for work that needs custom code or its own database.',
+        'n8n is part of Aperture Studio’s stack, alongside FastAPI and Supabase for work that needs custom code or its own database.',
         'Affordable pricing, quoted after a short scoping call.',
         'Both founders stay on every project, and automations typically ship in 2 to 3 days.',
       ],
@@ -758,14 +758,14 @@ export const moreGuides: Guide[] = [
     ],
     costNote: [
       'A simple way to budget is to write three figures: a one-time build, a monthly running cost for n8n or the server, and a monthly allowance for support. Then add usage charges from WhatsApp, AI models and any paid APIs the workflows call.',
-      'Aperture does not publish a rate card. Pricing is affordable and quoted after scoping, once the workflows, systems and support needs are clear.',
+      'Aperture Studio does not publish a rate card. Pricing is affordable and quoted after scoping, once the workflows, systems and support needs are clear.',
     ],
     faqs: [
       { q: 'How much does n8n automation cost in India?', a: 'It has two parts. Running n8n: n8n Cloud from €20 a month billed annually, or a server you host, such as Hostinger’s n8n plans from ₹499 a month on a 24-month offer. Building: published rates vary, for example ₹40,000 for a single workflow at Edesy or hourly work from $15 at WeblineIndia. Prices checked on 30 November 2026.' },
       { q: 'Is n8n free?', a: 'n8n offers a self-hosted Community Edition, and its licence allows use for your own internal business purposes. You still pay for the server, and for any help you need to set it up and maintain it.' },
       { q: 'Is self-hosting n8n cheaper than n8n Cloud?', a: 'It can be, because a small server can cost less than a Cloud plan. Add the time for updates, backups and fixing outages before you decide.' },
       { q: 'What does n8n count as one execution?', a: 'One run of your entire workflow, regardless of how many steps it has or how much data it processes, according to n8n’s pricing page.' },
-      { q: 'How long does an n8n automation take to build?', a: 'It depends on the systems involved. Aperture typically ships automations in 2 to 3 days, confirmed after scoping.' },
+      { q: 'How long does an n8n automation take to build?', a: 'It depends on the systems involved. Aperture Studio typically ships automations in 2 to 3 days, confirmed after scoping.' },
     ],
   },
 
@@ -781,7 +781,7 @@ export const moreGuides: Guide[] = [
     title: `Self-Hosted Voice AI in India (${YEAR}): Options Compared`,
     h1: `Self-hosted voice AI in India: on your own servers or a hosted platform`,
     description: `How to run an AI calling agent on your own servers or cloud in India: what self-hosted really covers, options from Bolna, Gnani.ai, Ringg AI, VEXYL and Dograh, and when a hosted per-minute platform is enough.`,
-    quickAnswer: `Self-host voice AI when your clients or your own policy limit where call audio and transcripts may go, and you have people or a partner to run the servers. Use a hosted per-minute platform when no such limit applies and you want to start quickly. Before choosing, ask which parts run on your servers: phone connection, call control, speech recognition, language model and voice. Many setups keep call data and control in-house but still send audio or text to an outside model service. Options include Bolna On-prem, Gnani.ai, Ringg AI, VEXYL, the open-source Dograh platform, and a custom setup built for you, which Aperture offers.`,
+    quickAnswer: `Self-host voice AI when your clients or your own policy limit where call audio and transcripts may go, and you have people or a partner to run the servers. Use a hosted per-minute platform when no such limit applies and you want to start quickly. Before choosing, ask which parts run on your servers: phone connection, call control, speech recognition, language model and voice. Many setups keep call data and control in-house but still send audio or text to an outside model service. Options include Bolna On-prem, Gnani.ai, Ringg AI, VEXYL, the open-source Dograh platform, and a custom setup built for you, which Aperture Studio offers.`,
     intro: [
       'A voice agent is several pieces working together. A phone connection carries the call, a server manages it, speech recognition turns audio into text, a language model decides what to say and a voice reads it out. "Self-hosted" can mean that all of these run on machines you control, or only some of them.',
       'That difference matters for a BPO whose clients restrict third-party processing. Company details on this page come from each company’s own pages, checked on 30 November 2026.',
@@ -823,12 +823,12 @@ export const moreGuides: Guide[] = [
     ],
     costNote: [
       'Self-hosting replaces some per-minute fees with other costs: servers or GPUs, licences where a vendor charges them, model service charges if you still use outside models, telephony, and the time of whoever keeps it running. Compare monthly totals at your real call volume.',
-      'For a hosted reference point, Sarvam AI lists voice agents from ₹3.50 a minute on pay as you go, excluding GST, with telephony billed separately, as checked on 30 November 2026. Aperture quotes after scoping.',
+      'For a hosted reference point, Sarvam AI lists voice agents from ₹3.50 a minute on pay as you go, excluding GST, with telephony billed separately, as checked on 30 November 2026. Aperture Studio quotes after scoping.',
     ],
     faqs: [
       { q: 'Should an Indian BPO self-host voice AI or pay per minute for a hosted platform?', a: 'Self-host if a client contract or your policy limits where call data may go and you can run the system or have a partner who will. Otherwise a hosted per-minute platform is quicker to start. A pilot on one campaign shows your real volume and language needs before you commit.' },
       { q: 'Does self-hosted mean call audio never leaves our servers?', a: 'Not by itself. Some self-hosted setups still send audio or text to an outside speech or language model service. Ask for the data flow part by part and confirm which models run on your own machines.' },
-      { q: 'Which voice AI options can be self-hosted in India?', a: 'Bolna, Gnani.ai, Ringg AI and VEXYL describe on-premise or private cloud options on their own sites, and Dograh is open source. Aperture offers a self-hosted voice setup built to your scope.' },
+      { q: 'Which voice AI options can be self-hosted in India?', a: 'Bolna, Gnani.ai, Ringg AI and VEXYL describe on-premise or private cloud options on their own sites, and Dograh is open source. Aperture Studio offers a self-hosted voice setup built to your scope.' },
       { q: 'Is self-hosting cheaper than a hosted platform?', a: 'It depends on call volume. Servers, licences, upkeep and any model charges can cost more than per-minute pricing at low volume. Work out both at your expected monthly minutes.' },
       { q: 'Does self-hosting make us compliant?', a: 'No. Where data is stored is one part. Consent, calling rules, retention, access control and your client contracts still apply. Check them with whoever advises you on compliance.' },
     ],
@@ -846,7 +846,7 @@ export const moreGuides: Guide[] = [
     title: `Yellow.ai Alternatives in India (${YEAR}): Who Each One Fits`,
     h1: `Yellow.ai alternatives for Indian businesses (${YEAR})`,
     description: `Alternatives to Yellow.ai for Indian businesses: Haptik, Kore.ai, Gnani.ai, Gupshup, WATI and a custom build, with who each one fits and what to check before moving.`,
-    quickAnswer: `The right Yellow.ai alternative depends on why you are looking. For another large enterprise platform across chat and voice, shortlist Haptik, Kore.ai and Gnani.ai. For messaging-led sales and support with published self-serve pricing, look at Gupshup or WATI. If the real problem is that a platform cannot follow your process or work inside your own systems, consider a custom build, which Aperture offers. Run the same real conversations through each option before you sign.`,
+    quickAnswer: `The right Yellow.ai alternative depends on why you are looking. For another large enterprise platform across chat and voice, shortlist Haptik, Kore.ai and Gnani.ai. For messaging-led sales and support with published self-serve pricing, look at Gupshup or WATI. If the real problem is that a platform cannot follow your process or work inside your own systems, consider a custom build, which Aperture Studio offers. Run the same real conversations through each option before you sign.`,
     intro: [
       'Yellow.ai describes itself as an enterprise agentic AI platform for chat, voice and email. Its pricing page shows a Free plan marked "500/month included, then $0.99 per resolution" and an Enterprise plan, as checked on 30 November 2026.',
       'Teams usually compare alternatives for one of four reasons: cost at their volume, how long setup takes, fit with their own systems, or wanting a smaller tool for a narrower job. Company details below come from each company’s own pages.',
@@ -888,10 +888,10 @@ export const moreGuides: Guide[] = [
     ],
     costNote: [
       'These companies price in different ways, so headline figures do not compare directly. WhatsApp messages also carry Meta’s own charges, which may be listed separately from the platform fee.',
-      'For a custom build, Aperture keeps pricing affordable and quotes after scoping. Third-party usage such as model, message and telephony charges is separate from build work.',
+      'For a custom build, Aperture Studio keeps pricing affordable and quotes after scoping. Third-party usage such as model, message and telephony charges is separate from build work.',
     ],
     faqs: [
-      { q: 'What are the best Yellow.ai alternatives in India?', a: 'For enterprise platforms, shortlist Haptik, Kore.ai and Gnani.ai. For messaging-led teams, look at Gupshup and WATI. If a platform cannot follow your process, a custom build such as Aperture’s is another route. The best choice depends on your channels, volume and systems.' },
+      { q: 'What are the best Yellow.ai alternatives in India?', a: 'For enterprise platforms, shortlist Haptik, Kore.ai and Gnani.ai. For messaging-led teams, look at Gupshup and WATI. If a platform cannot follow your process, a custom build such as Aperture Studio’s is another route. The best choice depends on your channels, volume and systems.' },
       { q: 'Is there a cheaper alternative to Yellow.ai?', a: 'Possibly, but it depends on your volume. Some options publish self-serve pricing and others quote enterprise contracts. Compare a normal month’s total, including message and usage charges.' },
       { q: 'Which Yellow.ai alternative works for voice calls?', a: 'Haptik, Kore.ai, Gnani.ai and Gupshup each list voice agents or voice AI on their own sites. Test the languages your callers use before choosing.' },
       { q: 'When is a custom chatbot better than a platform?', a: 'When the assistant has to follow steps specific to your business, work inside your own systems, or hand over under rules a standard setup cannot express. For common support and campaign needs, a platform is often enough.' },
@@ -911,7 +911,7 @@ export const moreGuides: Guide[] = [
     title: `Exotel and Knowlarity Alternatives for AI Calling (${YEAR})`,
     h1: `Exotel and Knowlarity alternatives for AI calling in India`,
     description: `Looking beyond Exotel or Knowlarity for AI calling? Compare MyOperator, Ozonetel, Ringg AI, Tabbly, Plivo and a custom build by what each one replaces.`,
-    quickAnswer: `First decide what you are replacing: the phone system, the AI that talks on calls, or both. For a business phone suite with a voice agent, look at MyOperator. For voice agents alongside contact centre software, look at Ozonetel. If you mainly want AI calls billed by usage, compare Ringg AI and Tabbly. If your developers want phone infrastructure to build on, look at Plivo. If the calls have to work inside your own CRM and handover rules, a custom build such as Aperture’s is an option, and it can sit on top of a telephony provider you keep.`,
+    quickAnswer: `First decide what you are replacing: the phone system, the AI that talks on calls, or both. For a business phone suite with a voice agent, look at MyOperator. For voice agents alongside contact centre software, look at Ozonetel. If you mainly want AI calls billed by usage, compare Ringg AI and Tabbly. If your developers want phone infrastructure to build on, look at Plivo. If the calls have to work inside your own CRM and handover rules, a custom build such as Aperture Studio’s is an option, and it can sit on top of a telephony provider you keep.`,
     intro: [
       'Exotel and Knowlarity both sell cloud telephony. Exotel also lists a generative AI voicebot, and Knowlarity’s site lists AI products including voicebots. Switching your phone provider and adding an AI voice agent are separate decisions, and you may only need one of them.',
       'Company details below come from each company’s own pages, checked on 30 November 2026.',
@@ -952,12 +952,12 @@ export const moreGuides: Guide[] = [
     ],
     costNote: [
       'Telephony and AI are often billed separately. Add per-minute agent charges, call charges, number rental, seats, add-ons and GST at your own volume before comparing.',
-      'Aperture does not publish a rate card. It quotes after scoping, and telephony and model usage are separate from the build.',
+      'Aperture Studio does not publish a rate card. It quotes after scoping, and telephony and model usage are separate from the build.',
     ],
     faqs: [
-      { q: 'What are alternatives to Exotel and Knowlarity for AI calling?', a: 'MyOperator and Ozonetel combine telephony or contact centre tools with voice agents. Ringg AI and Tabbly publish per-minute voice agent rates, Plivo suits developer teams, and Aperture builds custom voice agents. Pick by whether you are replacing telephony, the AI layer or both.' },
+      { q: 'What are alternatives to Exotel and Knowlarity for AI calling?', a: 'MyOperator and Ozonetel combine telephony or contact centre tools with voice agents. Ringg AI and Tabbly publish per-minute voice agent rates, Plivo suits developer teams, and Aperture Studio builds custom voice agents. Pick by whether you are replacing telephony, the AI layer or both.' },
       { q: 'Can we add AI calling without leaving our current provider?', a: 'Sometimes. It depends on whether your provider lets another system receive or place calls. Ask about SIP or streaming access before you plan around it.' },
-      { q: 'Which alternative supports Hindi calls?', a: 'MyOperator lists Hindi and Hinglish, and Ozonetel cites 12+ languages. Aperture builds voice agents in Hindi and regional languages. Test any of them on your own calls.' },
+      { q: 'Which alternative supports Hindi calls?', a: 'MyOperator lists Hindi and Hinglish, and Ozonetel cites 12+ languages. Aperture Studio builds voice agents in Hindi and regional languages. Test any of them on your own calls.' },
       { q: 'Will we keep our phone numbers if we switch?', a: 'Not always. Porting depends on the number type and both providers. Get a written answer before you cancel anything.' },
       { q: 'How long does a switch take?', a: 'It depends on number porting, integrations and how many call flows you move. Moving one call type first keeps the risk small.' },
     ],
@@ -975,7 +975,7 @@ export const moreGuides: Guide[] = [
     title: `Haptik Alternatives for WhatsApp Chatbots in India (${YEAR})`,
     h1: `Haptik alternatives for a WhatsApp chatbot in India (${YEAR})`,
     description: `Alternatives to Haptik for a WhatsApp chatbot in India: AiSensy, Interakt, WATI, Gallabox, MyOperator and a custom build, with published platform prices.`,
-    quickAnswer: `If you want a WhatsApp chatbot you can set up yourself with published prices, compare AiSensy, Interakt, WATI and Gallabox. If you also want calling and a business phone number in the same suite, look at MyOperator. If the bot has to follow your own process and update your own systems, consider a custom build, which Aperture offers. Haptik is aimed at enterprise conversational AI, and a smaller team may need less than that.`,
+    quickAnswer: `If you want a WhatsApp chatbot you can set up yourself with published prices, compare AiSensy, Interakt, WATI and Gallabox. If you also want calling and a business phone number in the same suite, look at MyOperator. If the bot has to follow your own process and update your own systems, consider a custom build, which Aperture Studio offers. Haptik is aimed at enterprise conversational AI, and a smaller team may need less than that.`,
     intro: [
       'Haptik, from Jio Haptik, builds enterprise conversational AI agents. If what you need is a WhatsApp bot that answers common questions, captures leads and passes people to the team, a narrower tool may be enough.',
       'Platform prices below are those on each company’s own pages, checked on 30 November 2026. Meta’s message charges are separate from, or added to, platform fees, and prices change.',
@@ -1016,10 +1016,10 @@ export const moreGuides: Guide[] = [
     ],
     costNote: [
       'Entry plans on these pages sit in the low thousands of rupees a month, but they include different things, and add-ons, extra users, messages and tax can change the total.',
-      'Aperture quotes a custom assistant after scoping. WhatsApp message and AI model charges are separate from the build.',
+      'Aperture Studio quotes a custom assistant after scoping. WhatsApp message and AI model charges are separate from the build.',
     ],
     faqs: [
-      { q: 'What are good alternatives to Haptik for a WhatsApp chatbot in India?', a: 'AiSensy, Interakt, WATI and Gallabox offer self-serve WhatsApp platforms with published prices, MyOperator combines calling and WhatsApp, and Aperture builds custom WhatsApp assistants. Choose by what the bot must do after it answers.' },
+      { q: 'What are good alternatives to Haptik for a WhatsApp chatbot in India?', a: 'AiSensy, Interakt, WATI and Gallabox offer self-serve WhatsApp platforms with published prices, MyOperator combines calling and WhatsApp, and Aperture Studio builds custom WhatsApp assistants. Choose by what the bot must do after it answers.' },
       { q: 'Which Haptik alternative is cheapest?', a: 'The lowest plan price is not always the lowest bill. On these pages AiSensy’s starting price is lowest, but its chatbot and AI features are add-ons. Compare the total for the features and message volume you need.' },
       { q: 'Do I need the WhatsApp Business API for a chatbot?', a: 'For a bot on your business number at scale with several users, platforms use the WhatsApp Business API.' },
       { q: 'Can I keep my existing WhatsApp number?', a: 'Often, but there are conditions that depend on how the number is used today. Confirm the steps and any downtime with the provider first.' },
@@ -1040,7 +1040,7 @@ export const moreGuides: Guide[] = [
     title: `AI Agent Development Cost in India (${YEAR}): Published Figures`,
     h1: `AI agent development cost in India (${YEAR}): published figures`,
     description: `What an AI agent costs to build in India in ${YEAR}: figures that development companies publish on their own sites, what drives the price, and the running costs to ask about.`,
-    quickAnswer: `Published figures vary widely because "AI agent" covers very different work. On their own sites, as checked on 1 December 2026, Codingclave lists ₹1 lakh to ₹3 lakh for a single-task agent. Sigosoft says a first agent usually costs ₹25,000 to ₹8 lakh to build and ₹5,000 to ₹45,000 a month to run. SoluLab gives $15,000 to $40,000 for a single agent handling one workflow, and ScalaCode puts a single-purpose agent at $8,000 to $22,000. Compare quotes on the same scope: which systems the agent reads and writes, who approves its actions, and what it costs each month. Aperture quotes after scoping.`,
+    quickAnswer: `Published figures vary widely because "AI agent" covers very different work. On their own sites, as checked on 1 December 2026, Codingclave lists ₹1 lakh to ₹3 lakh for a single-task agent. Sigosoft says a first agent usually costs ₹25,000 to ₹8 lakh to build and ₹5,000 to ₹45,000 a month to run. SoluLab gives $15,000 to $40,000 for a single agent handling one workflow, and ScalaCode puts a single-purpose agent at $8,000 to $22,000. Compare quotes on the same scope: which systems the agent reads and writes, who approves its actions, and what it costs each month. Aperture Studio quotes after scoping.`,
     intro: [
       'An agent that answers questions from a document set is a small project. An agent that reads your CRM, takes actions, waits for approval and leaves a record of what it did is a much larger one. Both are sold as AI agents.',
       'The figures below are what each company shows on its own pages, checked on 1 December 2026. Some are quoted prices and some are the company’s own estimate of the market, so read each as a starting point. We kept each in its published currency.',
@@ -1088,7 +1088,7 @@ export const moreGuides: Guide[] = [
       { q: 'How much does it cost to build an AI agent in India?', a: 'Published figures checked on 1 December 2026 start from tens of thousands of rupees for a narrow first agent and run to crores for enterprise systems. Codingclave lists ₹1 lakh to ₹3 lakh for a single-task agent. The scope decides where you land.' },
       { q: 'What does an AI agent cost to run each month?', a: 'It depends on volume. Sigosoft gives ₹5,000 to ₹45,000 a month for its starter and growth tiers, and ScalaCode gives $500 to $2,000 a month for a single-purpose agent. Ask for an estimate on your own numbers.' },
       { q: 'Why do AI agent quotes differ so much?', a: 'Quotes often cover different work: whether the agent only answers or also acts, how many systems it connects to, what testing is included and whether support is part of the price.' },
-      { q: 'Does Aperture publish AI agent prices?', a: 'No. Aperture keeps pricing affordable and quotes after scoping the workflow.' },
+      { q: 'Does Aperture Studio publish AI agent prices?', a: 'No. Aperture Studio keeps pricing affordable and quotes after scoping the workflow.' },
       { q: 'Should I start with a pilot?', a: 'A pilot on one workflow with real cases shows accuracy and running cost before you commit to more. Agree what result would stop or continue the work.' },
     ],
   },
@@ -1106,7 +1106,7 @@ export const moreGuides: Guide[] = [
     title: `WhatsApp Chatbot Price in India (${YEAR}): Meta and Platform Fees`,
     h1: `WhatsApp chatbot price in India (${YEAR}): message rates and platform fees`,
     description: `What a WhatsApp chatbot costs in India in ${YEAR}: Meta's per-message rates in rupees, the free allowances, published platform fees and a worked monthly example.`,
-    quickAnswer: `A WhatsApp chatbot bill has up to three parts: Meta's message charges, a platform or software fee, and the work of building the bot. As checked on 1 December 2026, Meta's rate calculator shows ₹0.8631 per marketing message in India and ₹0.1150 each for utility, authentication and service messages. Each business number gets 1,000 free service messages a month. Platform fees come on top: for example AiSensy's Basic plan is ₹1,500 a month and WATI's Growth plan is ₹2,699 a month billed quarterly, and some platforms charge their own message rates or add-ons. Aperture quotes custom builds after scoping.`,
+    quickAnswer: `A WhatsApp chatbot bill has up to three parts: Meta's message charges, a platform or software fee, and the work of building the bot. As checked on 1 December 2026, Meta's rate calculator shows ₹0.8631 per marketing message in India and ₹0.1150 each for utility, authentication and service messages. Each business number gets 1,000 free service messages a month. Platform fees come on top: for example AiSensy's Basic plan is ₹1,500 a month and WATI's Growth plan is ₹2,699 a month billed quarterly, and some platforms charge their own message rates or add-ons. Aperture Studio quotes custom builds after scoping.`,
     intro: [
       'The monthly bill depends far more on which messages you send than on the bot itself. A bot that mostly answers customers costs very differently from one that sends promotions to a large list.',
       'Meta charges by delivered message and by category. Messages that customers send to you are not charged. The platform prices below are those on each company’s own pages, checked on 1 December 2026.',
@@ -1187,7 +1187,7 @@ export const moreGuides: Guide[] = [
     aperture: {
       headline: 'For having the workflows built for you',
       why: [
-        'n8n is part of Aperture’s stack, with FastAPI and Supabase for work that needs custom code or its own database.',
+        'n8n is part of Aperture Studio’s stack, with FastAPI and Supabase for work that needs custom code or its own database.',
         'Automations typically ship in 2 to 3 days, confirmed after scoping.',
         'Pricing is affordable and quoted after scoping.',
       ],
@@ -1213,7 +1213,7 @@ export const moreGuides: Guide[] = [
     ],
     costNote: [
       'Subscription price is one part. Add the time to build and maintain workflows, charges from the apps and AI models they call, and server cost if you self-host.',
-      'If you want the workflows built for you, Aperture quotes after scoping.',
+      'If you want the workflows built for you, Aperture Studio quotes after scoping.',
     ],
     faqs: [
       { q: 'Which is better for an Indian business: n8n, Make or Zapier?', a: 'Zapier suits quick, simple automations run by non-technical teams, Make suits visual branching workflows, and n8n suits long or frequent workflows, custom code and self-hosting. Price your own workflows in each before choosing.' },
@@ -1236,7 +1236,7 @@ export const moreGuides: Guide[] = [
     title: `AI for NBFCs and Microfinance in India (${YEAR}): Who Does What`,
     h1: `AI automation for NBFCs and microfinance companies in India`,
     description: `AI and automation options for Indian NBFCs and microfinance companies: collections voice agents, a collections platform, in-app agents and custom builds, and how to choose.`,
-    quickAnswer: `Start with the job, because NBFC "AI" products do different things. For voice agents on collection calls, look at Sarvam AI, Exotel and Caller Digital. For one system covering calling, field, legal and settlement work in collections, look at LeadSquared. For help inside your app during onboarding and applications, look at RevRag AI. For a portal, integrations and workflow automation built around your own process, consider a custom build, which Aperture offers. Whatever you choose, have your compliance team approve scripts, data handling and hand-over rules before any borrower is contacted.`,
+    quickAnswer: `Start with the job, because NBFC "AI" products do different things. For voice agents on collection calls, look at Sarvam AI, Exotel and Caller Digital. For one system covering calling, field, legal and settlement work in collections, look at LeadSquared. For help inside your app during onboarding and applications, look at RevRag AI. For a portal, integrations and workflow automation built around your own process, consider a custom build, which Aperture Studio offers. Whatever you choose, have your compliance team approve scripts, data handling and hand-over rules before any borrower is contacted.`,
     intro: [
       'Lenders usually look at automation for a few jobs: following up applications, reminding borrowers about instalments, handling routine questions, and moving data between the loan system and the people who act on it.',
       'Company details below come from each company’s own pages, checked on 1 December 2026. They are the companies’ descriptions of their products, not results we have tested.',
@@ -1251,7 +1251,7 @@ export const moreGuides: Guide[] = [
     aperture: {
       headline: 'For portals, integrations and workflow automation built to your process',
       why: [
-        'For RSVD Capital, a microfinance company, Aperture created the brand identity, built the marketing website and a borrower-facing loan management portal with application tracking, and did AI integration and workflow automation.',
+        'For RSVD Capital, a microfinance company, Aperture Studio created the brand identity, built the marketing website and a borrower-facing loan management portal with application tracking, and did AI integration and workflow automation.',
         'Builds AI workflows that connect lead capture, qualification, approvals and CRM updates.',
         'Pricing is affordable and quoted after scoping.',
       ],
@@ -1277,12 +1277,12 @@ export const moreGuides: Guide[] = [
     ],
     costNote: [
       'Calling products may bill per minute, per call or per outcome, and platforms may bill per user or by contract. Ask each vendor to price your own monthly volume, including telephony, integration and tax.',
-      'Aperture quotes custom work after scoping.',
+      'Aperture Studio quotes custom work after scoping.',
     ],
     faqs: [
       { q: 'How can an NBFC use AI?', a: 'Common uses include instalment reminders and collection calls, follow-up on applications, help inside the app during onboarding, and automating the movement of data between systems. Start with one job you can measure.' },
       { q: 'Which companies offer AI for NBFC collections in India?', a: 'Sarvam AI, Exotel and Caller Digital describe AI calling for collections, and LeadSquared describes a collections platform for NBFCs. Check each against your own compliance and system requirements.' },
-      { q: 'Has Aperture worked with a microfinance company?', a: 'Yes. For RSVD Capital, Aperture created the brand identity, built the marketing website and a borrower loan portal with application tracking, and did AI integration and workflow automation.' },
+      { q: 'Has Aperture Studio worked with a microfinance company?', a: 'Yes. For RSVD Capital, Aperture Studio created the brand identity, built the marketing website and a borrower loan portal with application tracking, and did AI integration and workflow automation.' },
       { q: 'Should AI handle every collections call?', a: 'No. Keep disputes, hardship and sensitive cases with trained people, and agree those rules with your compliance team before launch.' },
       { q: 'What should we check about data?', a: 'Ask where data and recordings are stored, which outside services receive them, who has access, how long they are kept and how you can delete or export them.' },
     ],
@@ -1301,7 +1301,7 @@ export const moreGuides: Guide[] = [
     title: `AI Automation Cost in India (${YEAR}): Published Prices`,
     h1: `AI automation cost in India (${YEAR}): published prices`,
     description: `What AI automation costs in India in ${YEAR}: setup prices that providers publish for one workflow, monthly running costs, and the charges quotes often leave out.`,
-    quickAnswer: `For one workflow, the published setup prices we found start at about ₹8,000 and go past ₹2 lakh. As checked on 2 December 2026, The Neural Grid starts at ₹8,000 for alerts and ₹10,000 for WhatsApp automation, GrowAI gives ₹10,000 to ₹50,000 per workflow, Edesy lists ₹40,000 for a single n8n workflow and Aumiqx starts at $2,500 per workflow. Codingclave lists ₹1 lakh to ₹3 lakh for a single-task AI agent. Hosting, AI usage, message charges and support are extra each month. Aperture quotes after scoping.`,
+    quickAnswer: `For one workflow, the published setup prices we found start at about ₹8,000 and go past ₹2 lakh. As checked on 2 December 2026, The Neural Grid starts at ₹8,000 for alerts and ₹10,000 for WhatsApp automation, GrowAI gives ₹10,000 to ₹50,000 per workflow, Edesy lists ₹40,000 for a single n8n workflow and Aumiqx starts at $2,500 per workflow. Codingclave lists ₹1 lakh to ₹3 lakh for a single-task AI agent. Hosting, AI usage, message charges and support are extra each month. Aperture Studio quotes after scoping.`,
     intro: [
       'AI automation covers anything from a form that sends a WhatsApp alert to an agent that reads invoices and updates your accounts. That is why two quotes for it can be ten times apart and both be fair.',
       'The figures here come from each company’s own page, checked on 2 December 2026, in the currency shown. They are the prices or estimates those companies publish, and we did not work out a market average. Ask whether GST is included.',
@@ -1343,14 +1343,14 @@ export const moreGuides: Guide[] = [
     ],
     costNote: [
       'Put each quote into four lines: the one-time build, tools and hosting each month, usage charges each month (AI models, WhatsApp, calls), and support each month. Then add up the first year.',
-      'Aperture has no rate card. A founder quotes after a short call, once the steps, systems and volume are clear.',
+      'Aperture Studio has no rate card. A founder quotes after a short call, once the steps, systems and volume are clear.',
     ],
     faqs: [
       { q: 'How much does AI automation cost in India?', a: 'Published setup prices for one workflow run from about ₹8,000 for a simple alert to ₹40,000 at Edesy and $2,500 at Aumiqx. Codingclave lists single-task AI agents at ₹1 lakh to ₹3 lakh. Monthly costs are extra. Checked on 2 December 2026.' },
       { q: 'What are the monthly costs after setup?', a: 'Hosting or a tool subscription, AI model usage, message or call charges, and support. GrowAI estimates ₹500 to ₹2,000 a month for hosting n8n and ₹5,000 to ₹20,000 for maintenance.' },
       { q: 'Is AI automation worth it for a small business?', a: 'It can be when a task is frequent, follows clear rules and takes hours each week. If it happens a few times a month, doing it by hand is often cheaper.' },
       { q: 'Why do some companies charge a monthly retainer?', a: 'It pays for monitoring, fixes and small changes after launch. Ask how many hours it includes, how fast they respond and what happens to your workflows if you stop paying.' },
-      { q: 'What does Aperture charge for AI automation?', a: 'There is no fixed price list. Aperture keeps pricing affordable and quotes after scoping the workflow.' },
+      { q: 'What does Aperture Studio charge for AI automation?', a: 'There is no fixed price list. Aperture Studio keeps pricing affordable and quotes after scoping the workflow.' },
     ],
   },
 ];

@@ -10,7 +10,7 @@ import Fit from '@/components/Fit';
 import { Lines, Rv } from '@/components/Reveal';
 import { founders, services, steps } from '@/lib/data';
 
-export const metadata: Metadata = { title: 'White-Label AI Delivery for Agencies, and Our Founders', description: 'Aperture builds AI, software and web projects for agencies that hold the client relationship, with white-label delivery agreed on a call. Run by two founders.', alternates: { canonical: '/studio', types: { 'text/markdown': '/studio.md' } } };
+export const metadata: Metadata = { title: 'White-Label AI Delivery for Agencies, and Our Founders', description: 'Aperture Studio builds AI, software and web projects for agencies that hold the client relationship, with white-label delivery agreed on a call. Run by two founders.', alternates: { canonical: '/studio', types: { 'text/markdown': '/studio.md' } } };
 
 export default function Studio() {
   return (

@@ -58,7 +58,7 @@ export default function Palette() {
             </button>
           </li>
         ))}
-        {res.length === 0 && <li className="muted" style={{ padding: 16 }}>Nothing matches. Try Ask Aperture, bottom right.</li>}
+        {res.length === 0 && <li className="muted" style={{ padding: 16 }}>Nothing matches. Try Ask Aperture Studio, bottom right.</li>}
       </ul>
     </dialog>
   );

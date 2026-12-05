@@ -7,7 +7,7 @@ import { landings } from '@/lib/landing';
 import { abs } from '@/lib/site';
 
 const TITLE = 'Locations: AI Automation in Gurugram, Mumbai, Bengaluru, Delhi and Noida';
-const DESC = 'Aperture is based in Gurugram and builds AI automation, voice agents, chatbots and software for businesses across India. Pages for each city and business area we cover.';
+const DESC = 'Aperture Studio is based in Gurugram and builds AI automation, voice agents, chatbots and software for businesses across India. Pages for each city and business area we cover.';
 const trail = [{ name: 'Locations', href: '/locations' }];
 
 export const metadata: Metadata = { title: TITLE, description: DESC, alternates: { canonical: '/locations' } };
@@ -28,7 +28,7 @@ export default function Locations() {
       <Crumbs items={trail} />
       <header className="doc-hero">
         <h1 className="doc-h1">Where we work</h1>
-        <p className="doc-sub">Aperture is based in Gurugram and works with businesses across India. Each page below covers one city or business area: the kinds of businesses there, what we build for them and the relevant client work. For work anywhere else in India, see <Link className="ulink" href="/services/ai-automation-agency-india">AI automation agency in India</Link>.</p>
+        <p className="doc-sub">Aperture Studio is based in Gurugram and works with businesses across India. Each page below covers one city or business area: the kinds of businesses there, what we build for them and the relevant client work. For work anywhere else in India, see <Link className="ulink" href="/services/ai-automation-agency-india">AI automation agency in India</Link>.</p>
       </header>
       <div className="hub">
         {CITIES.map((c) => (

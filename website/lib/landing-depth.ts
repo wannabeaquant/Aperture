@@ -1,4 +1,4 @@
-// Deeper, page-specific sections for each service page. Aperture facts come only from lib/data.ts and lib/casedepth.ts
+// Deeper, page-specific sections for each service page. Aperture Studio facts come only from lib/data.ts and lib/casedepth.ts
 // (AI calling: five languages; timelines: automations 2-3 days, multi-agent under a week, websites 4-5 days; no prices).
 // General background (how WhatsApp, calling or n8n work) is stated plainly and only where it is well established.
 

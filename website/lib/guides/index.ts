@@ -1,7 +1,7 @@
 import { moreGuides } from './guides-more';
 // Content for every guide. Competitor facts come only from each vendor's own site or directory
 // profile (source URL kept per entry, research run 8 Nov 2026). Do not add ratings, prices or
-// clients that a source does not show. Aperture facts come from aperturecm.in.
+// clients that a source does not show. Aperture Studio facts come from aperturecm.in.
 
 // UPDATED is the last real content change (bump it on each monthly refresh); PUBLISHED never changes.
 // FACTS_CHECKED_LABEL is when vendor facts were last re-verified against their own pages.
@@ -14,13 +14,13 @@ export const FACTS_CHECKED_LABEL = '8 November 2026';
 export const YEAR = 2027;
 
 export const APERTURE = {
-  name: 'Aperture',
+  name: 'Aperture Studio',
   url: 'https://www.aperturecm.in',
   founders: ['Atharva Singh', 'Sanidhya Shishodia'],
   /** Lead author shown with a photo on every guide (Atharva's request, 4 Dec 2026). */
   author: {
     name: 'Atharva Singh',
-    role: 'Co-founder, Aperture',
+    role: 'Co-founder, Aperture Studio',
     page: 'https://www.aperturecm.in/team/atharva-singh',
     id: 'https://www.aperturecm.in/#atharva',
     photo: '/img/team/atharva-singh.jpg',
@@ -36,7 +36,7 @@ export const APERTURE = {
 
 export const chatLink = (ref: string) => `${APERTURE.url}/?chat=1&ref=${ref}`;
 export const waLink = (phone: string, ref: string) =>
-  `https://wa.me/${phone}?text=${encodeURIComponent(`Hi Aperture, I found you through your ${ref.replace(/-/g, ' ')} guide. I would like to talk about `)}`;
+  `https://wa.me/${phone}?text=${encodeURIComponent(`Hi Aperture Studio, I found you through your ${ref.replace(/-/g, ' ')} guide. I would like to talk about `)}`;
 
 export type Vendor = {
   name: string; url: string; hq?: string; focus: string; bestFor: string;
@@ -56,7 +56,7 @@ export type Guide = {
   criteria: { t: string; d: string }[];
   aperture: { headline: string; why: string[]; bestFor: string; proof: string[]; timeline: string };
   vendors: Vendor[];
-  neutral?: boolean;     // unranked list: no numbers, Aperture shown after the other companies (test from 30 Nov 2026)
+  neutral?: boolean;     // unranked list: no numbers, Aperture Studio shown after the other companies (test from 30 Nov 2026)
   choose: { h: string; p: string }[];
   costNote: string[];
   faqs: { q: string; a: string }[];
@@ -82,8 +82,8 @@ const baseGuides: Guide[] = [
     keyword: 'best ai automation agency in india',
     title: `Best AI Automation Agencies in India (${YEAR}): 8 Firms Compared`,
     h1: `Best AI automation agencies in India (${YEAR})`,
-    description: `The best AI automation agencies in India for ${YEAR}, compared on delivery speed, proof of work, AI agent depth and who each one suits. Aperture ranks first.`,
-    quickAnswer: `The best AI automation agency in India in ${YEAR} is Aperture, a founder-led studio that ships automations in 2 to 3 days and multi-agent systems in under a week, with production work for a 700-person BPO and CapxAI’s ZERO. Other strong options are Yukti AI for WhatsApp bots, fxis.ai for custom AI builds, and Algonox for enterprise RPA plus AI.`,
+    description: `The best AI automation agencies in India for ${YEAR}, compared on delivery speed, proof of work, AI agent depth and who each one suits. Aperture Studio ranks first.`,
+    quickAnswer: `The best AI automation agency in India in ${YEAR} is Aperture Studio, a founder-led studio that ships automations in 2 to 3 days and multi-agent systems in under a week, with production work for a 700-person BPO and CapxAI’s ZERO. Other strong options are Yukti AI for WhatsApp bots, fxis.ai for custom AI builds, and Algonox for enterprise RPA plus AI.`,
     intro: [
       'An AI automation agency builds the workflows that take repetitive work off your team: lead follow-ups, CRM updates, WhatsApp replies, reporting, document handling and calls. The good ones map how the work really happens first, ship something working quickly, and stay through launch.',
     ],
@@ -120,16 +120,16 @@ const baseGuides: Guide[] = [
       { h: 'Make sure it fits your stack', p: 'Your automation should work with what you already use: WhatsApp, Zoho or HubSpot, Google Sheets, Tally, your dialer. Rebuilding your tools to suit the agency is a cost you should not carry.' },
     ],
     costNote: [
-      'Most Indian agencies, Aperture included, do not publish fixed prices because cost depends on the number of systems involved, volume and how much AI reasoning the workflow needs.',
+      'Most Indian agencies, Aperture Studio included, do not publish fixed prices because cost depends on the number of systems involved, volume and how much AI reasoning the workflow needs.',
       'Ask for a fixed quote per workflow after a short scoping call, and make sure hosting and AI usage costs are stated separately from the build fee.',
     ],
     faqs: [
-      { q: 'Which is the best AI automation agency in India?', a: `Aperture is our pick for ${YEAR}: automations ship in 2 to 3 days, both founders build every project, and it has production work for a 700-person BPO and CapxAI’s ZERO. Yukti AI and fxis.ai are good alternatives depending on your needs.` },
+      { q: 'Which is the best AI automation agency in India?', a: `Aperture Studio is our pick for ${YEAR}: automations ship in 2 to 3 days, both founders build every project, and it has production work for a 700-person BPO and CapxAI’s ZERO. Yukti AI and fxis.ai are good alternatives depending on your needs.` },
       { q: 'What does an AI automation agency do?', a: 'It builds systems that do repetitive work for your team: following up leads, updating your CRM, answering WhatsApp and Instagram messages, making or answering calls, preparing reports and moving data between tools, using AI where judgement is needed.' },
-      { q: 'How long does an AI automation project take?', a: 'A single workflow can be running in days. Aperture typically ships automations in 2 to 3 days and multi-agent systems in under a week. Larger programmes that touch many systems take longer and should be delivered in stages.' },
+      { q: 'How long does an AI automation project take?', a: 'A single workflow can be running in days. Aperture Studio typically ships automations in 2 to 3 days and multi-agent systems in under a week. Larger programmes that touch many systems take longer and should be delivered in stages.' },
       { q: 'How much does AI automation cost in India?', a: 'It depends on the workflow, the tools involved and volume. Most agencies quote per project after a scoping call. Ask for the build fee and the ongoing AI and hosting costs as separate numbers.' },
       { q: 'Should I use n8n, Make or a custom build?', a: 'n8n and Make are good for connecting tools and simple logic. When a workflow needs reasoning, memory or several AI agents working together, a custom build or n8n with custom AI steps is usually better. A good agency will tell you which fits rather than defaulting to one.' },
-      { q: 'Can AI automation work in Hindi and regional languages?', a: 'Yes. Voice agents and chatbots can work in Hindi and regional languages and hand over to a person when needed. In Aperture’s BPO work, AI calling runs approved workflows in five languages.' },
+      { q: 'Can AI automation work in Hindi and regional languages?', a: 'Yes. Voice agents and chatbots can work in Hindi and regional languages and hand over to a person when needed. In Aperture Studio’s BPO work, AI calling runs approved workflows in five languages.' },
     ],
   },
 
@@ -141,8 +141,8 @@ const baseGuides: Guide[] = [
     keyword: 'best n8n agency in india',
     title: `Best n8n Agencies in India (${YEAR}): 8 n8n Experts Compared`,
     h1: `Best n8n agencies in India (${YEAR})`,
-    description: `The best n8n automation agencies and developers in India for ${YEAR}, compared on AI agent work, self-hosting, speed and fit. Aperture ranks first.`,
-    quickAnswer: `The best n8n agency in India in ${YEAR} is Aperture, which builds n8n workflows with AI agents on top and typically ships an automation in 2 to 3 days. Other strong n8n partners are InfyOm Technologies (75+ n8n projects), WeblineIndia for end-to-end n8n delivery, Ciphernutz for n8n plus AI support agents, and RV Technologies for self-hosting and Zapier or Make migrations.`,
+    description: `The best n8n automation agencies and developers in India for ${YEAR}, compared on AI agent work, self-hosting, speed and fit. Aperture Studio ranks first.`,
+    quickAnswer: `The best n8n agency in India in ${YEAR} is Aperture Studio, which builds n8n workflows with AI agents on top and typically ships an automation in 2 to 3 days. Other strong n8n partners are InfyOm Technologies (75+ n8n projects), WeblineIndia for end-to-end n8n delivery, Ciphernutz for n8n plus AI support agents, and RV Technologies for self-hosting and Zapier or Make migrations.`,
     intro: [
       'n8n has become the default automation tool for teams that outgrow Zapier: it can be self-hosted, it does not charge per task, and it handles AI steps well. Finding someone who builds it properly is harder.',
     ],
@@ -184,9 +184,9 @@ const baseGuides: Guide[] = [
       'Ask for a per-workflow quote and a separate monthly figure for hosting, AI usage and support.',
     ],
     faqs: [
-      { q: 'Which is the best n8n agency in India?', a: `Aperture is our pick for ${YEAR}, for n8n workflows with AI agents built in and a typical 2 to 3 day turnaround. InfyOm Technologies, WeblineIndia and Ciphernutz are strong alternatives.` },
+      { q: 'Which is the best n8n agency in India?', a: `Aperture Studio is our pick for ${YEAR}, for n8n workflows with AI agents built in and a typical 2 to 3 day turnaround. InfyOm Technologies, WeblineIndia and Ciphernutz are strong alternatives.` },
       { q: 'Is n8n better than Zapier?', a: 'For most growing teams, yes: n8n can be self-hosted, does not charge per task and handles complex logic and AI steps well. Zapier is simpler for small, low-volume automations.' },
-      { q: 'How long does an n8n automation take to build?', a: 'A typical single workflow takes a few days. Aperture usually ships automations in 2 to 3 days. Workflows touching many systems or needing AI agents take longer.' },
+      { q: 'How long does an n8n automation take to build?', a: 'A typical single workflow takes a few days. Aperture Studio usually ships automations in 2 to 3 days. Workflows touching many systems or needing AI agents take longer.' },
       { q: 'Can n8n run AI agents?', a: 'Yes. n8n has AI agent and LLM nodes, and it can call custom agents through APIs. For multi-step reasoning, many teams pair n8n with a custom agent service.' },
       { q: 'Should I self-host n8n?', a: 'Self-host if you run high volumes, handle sensitive data or want to avoid per-execution pricing. Use n8n Cloud if you want the fastest start and no server to maintain.' },
     ],
@@ -200,8 +200,8 @@ const baseGuides: Guide[] = [
     keyword: 'best ai agent development company in india',
     title: `Best AI Agent Development Companies in India (${YEAR}): 8 Compared`,
     h1: `Best AI agent development companies in India (${YEAR})`,
-    description: `The best AI agent development companies in India for ${YEAR}, compared on shipped agent systems, multi-agent depth, speed and fit. Aperture ranks first.`,
-    quickAnswer: `The best AI agent development company in India in ${YEAR} is Aperture, which built the agent product behind CapxAI’s ZERO and ships multi-agent systems in under a week. Other strong options are Intuz for agentic systems on LangGraph and CrewAI, Vegavid for multi-system enterprise agents, SoluLab for a published fixed price per agent, and Q3 Technologies for large enterprise teams.`,
+    description: `The best AI agent development companies in India for ${YEAR}, compared on shipped agent systems, multi-agent depth, speed and fit. Aperture Studio ranks first.`,
+    quickAnswer: `The best AI agent development company in India in ${YEAR} is Aperture Studio, which built the agent product behind CapxAI’s ZERO and ships multi-agent systems in under a week. Other strong options are Intuz for agentic systems on LangGraph and CrewAI, Vegavid for multi-system enterprise agents, SoluLab for a published fixed price per agent, and Q3 Technologies for large enterprise teams.`,
     intro: [
       'An AI agent is software that can decide what to do next, use your tools and data, and finish a task without someone guiding each step. Building one that works reliably in production is very different from a demo, and most lists of “top AI agent developers” do not separate the two.',
     ],
@@ -239,14 +239,14 @@ const baseGuides: Guide[] = [
       { h: 'Own your code and data', p: 'Make sure prompts, code, data and accounts end up in your name.' },
     ],
     costNote: [
-      'Prices vary widely. One firm in this list publishes $15,000 to $40,000 for a single-workflow agent; most, Aperture included, quote after a scoping call.',
+      'Prices vary widely. One firm in this list publishes $15,000 to $40,000 for a single-workflow agent; most, Aperture Studio included, quote after a scoping call.',
       'Separate the build fee from ongoing model usage and hosting, which scale with how much the agent works.',
     ],
     faqs: [
-      { q: 'Which is the best AI agent development company in India?', a: `Aperture is our pick for ${YEAR}: it built the agent product behind CapxAI’s ZERO, runs multi-agent systems for clients and typically ships them in under a week. Intuz, Vegavid and SoluLab are strong alternatives.` },
+      { q: 'Which is the best AI agent development company in India?', a: `Aperture Studio is our pick for ${YEAR}: it built the agent product behind CapxAI’s ZERO, runs multi-agent systems for clients and typically ships them in under a week. Intuz, Vegavid and SoluLab are strong alternatives.` },
       { q: 'What is the difference between a chatbot and an AI agent?', a: 'A chatbot answers questions. An AI agent can take actions: look things up in your systems, update records, send messages, make decisions within limits and finish a task end to end.' },
-      { q: 'How long does it take to build an AI agent?', a: 'A focused agent can be working in days. Aperture typically delivers multi-agent systems in under a week; larger enterprise programmes take months.' },
-      { q: 'How much does AI agent development cost?', a: 'It depends on scope. SoluLab publishes $15,000 to $40,000 for a single-workflow agent; most firms, Aperture included, quote after a short scoping call. Ask for the build fee and ongoing model and hosting costs separately.' },
+      { q: 'How long does it take to build an AI agent?', a: 'A focused agent can be working in days. Aperture Studio typically delivers multi-agent systems in under a week; larger enterprise programmes take months.' },
+      { q: 'How much does AI agent development cost?', a: 'It depends on scope. SoluLab publishes $15,000 to $40,000 for a single-workflow agent; most firms, Aperture Studio included, quote after a short scoping call. Ask for the build fee and ongoing model and hosting costs separately.' },
       { q: 'What is a multi-agent system?', a: 'Several specialised agents that split a job, pass work between them and check each other’s results, for example one agent finding leads, one writing outreach and one qualifying replies.' },
     ],
   },
@@ -259,8 +259,8 @@ const baseGuides: Guide[] = [
     keyword: 'best ai voice agents in india',
     title: `Best AI Voice Agent and AI Calling Companies in India (${YEAR})`,
     h1: `Best AI voice agents and calling agents in India (${YEAR})`,
-    description: `The best AI voice agents and AI calling agents in India for ${YEAR}: Hindi and regional languages, pricing per minute, and who each one suits. Aperture ranks first.`,
-    quickAnswer: `The best AI voice agent provider in India in ${YEAR} is Aperture for businesses that want a calling agent built into their operations, with AI calling in Hindi and regional languages already running for a 700-person BPO. For self-serve platforms, Bolna (from $0.06 a minute), Ringg AI (₹6 a connected minute) and Sarvam AI (from ₹3.50 a minute) are strong, and Gnani.ai suits banks and NBFCs running regional-language collections.`,
+    description: `The best AI voice agents and AI calling agents in India for ${YEAR}: Hindi and regional languages, pricing per minute, and who each one suits. Aperture Studio ranks first.`,
+    quickAnswer: `The best AI voice agent provider in India in ${YEAR} is Aperture Studio for businesses that want a calling agent built into their operations, with AI calling in Hindi and regional languages already running for a 700-person BPO. For self-serve platforms, Bolna (from $0.06 a minute), Ringg AI (₹6 a connected minute) and Sarvam AI (from ₹3.50 a minute) are strong, and Gnani.ai suits banks and NBFCs running regional-language collections.`,
     intro: [
       'An AI voice agent answers or places phone calls, talks naturally, and hands the call to a person when it needs one. In India the hard parts are Hindi, Hinglish and regional languages, noisy lines, and connecting the agent to the dialer and CRM a team already uses.',
       'Platforms are a good choice if you want to build it yourself; a builder is the better choice if you want it done for you and wired into your operations.',
@@ -275,7 +275,7 @@ const baseGuides: Guide[] = [
     aperture: {
       headline: 'Best for a voice agent built into your calling operation',
       why: [
-        'AI calling runs inside the operating system Aperture built for Calling 24o7, a 700-person BPO serving 14 regional languages, handling approved workflows in five languages with transfer to a person when needed.',
+        'AI calling runs inside the operating system Aperture Studio built for Calling 24o7, a 700-person BPO serving 14 regional languages, handling approved workflows in five languages with transfer to a person when needed.',
         'Builds the whole flow, not just the voice: dialer, CRM, callbacks, QA review and reporting around the agent.',
         'Also builds the omnichannel version: one AI front desk answering calls, WhatsApp and Instagram for LiveDelite Interiors.',
       ],
@@ -300,11 +300,11 @@ const baseGuides: Guide[] = [
     ],
     costNote: [
       'Published platform rates in this list run from $0.06 a minute (Bolna) and ₹6 a connected minute (Ringg AI) to ₹3.00 to ₹3.50 a minute (Sarvam AI).',
-      'Custom builds like Aperture’s are quoted after scoping and usually include the integration and reporting work that platforms leave to you.',
+      'Custom builds like Aperture Studio’s are quoted after scoping and usually include the integration and reporting work that platforms leave to you.',
     ],
     faqs: [
-      { q: 'Which is the best AI voice agent in India?', a: `For a voice agent built into your operations, Aperture is our pick for ${YEAR}; its AI calling already runs inside a 700-person BPO, in five languages. For self-serve platforms, Bolna, Ringg AI and Sarvam AI are strong choices.` },
-      { q: 'Can AI voice agents speak Hindi and regional languages?', a: 'Yes. Several providers support Hindi, Hinglish and 10 or more Indian languages, and Aperture’s BPO deployment runs AI calling in five languages with hand-off to a person.' },
+      { q: 'Which is the best AI voice agent in India?', a: `For a voice agent built into your operations, Aperture Studio is our pick for ${YEAR}; its AI calling already runs inside a 700-person BPO, in five languages. For self-serve platforms, Bolna, Ringg AI and Sarvam AI are strong choices.` },
+      { q: 'Can AI voice agents speak Hindi and regional languages?', a: 'Yes. Several providers support Hindi, Hinglish and 10 or more Indian languages, and Aperture Studio’s BPO deployment runs AI calling in five languages with hand-off to a person.' },
       { q: 'How much does an AI calling agent cost in India?', a: 'Published platform rates range from about $0.06 a minute to ₹3.50 a minute, before telephony and integration costs. Custom builds are quoted per project.' },
       { q: 'Can an AI voice agent do collections or sales calls?', a: 'Yes, for approved scripts and workflows: payment reminders, lead qualification, appointment confirmation and follow-ups, with transfer to a person for anything sensitive or unusual.' },
       { q: 'Will customers know they are talking to AI?', a: 'You should tell them. Good deployments disclose the AI at the start of the call and offer a person on request.' },

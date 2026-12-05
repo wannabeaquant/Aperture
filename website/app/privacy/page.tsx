@@ -16,9 +16,9 @@ import { ADDRESS_LINE, CONTACT_EMAIL } from '@/lib/site';
 const PATH = '/privacy';
 const UPDATED = '27 November 2026';
 const TITLE = 'Privacy Policy';
-const DESC = 'How Aperture collects, uses and protects personal data across this website, our outreach, client work and internal tools, including Google user data. Written plainly.';
+const DESC = 'How Aperture Studio collects, uses and protects personal data across this website, our outreach, client work and internal tools, including Google user data. Written plainly.';
 
-export const metadata: Metadata = { title: TITLE, description: DESC, alternates: { canonical: PATH }, openGraph: { url: PATH, title: `${TITLE} / Aperture`, description: DESC, images: ['/opengraph-image'] }, twitter: { card: 'summary_large_image', images: ['/opengraph-image'] } };
+export const metadata: Metadata = { title: TITLE, description: DESC, alternates: { canonical: PATH }, openGraph: { url: PATH, title: `${TITLE} / Aperture Studio`, description: DESC, images: ['/opengraph-image'] }, twitter: { card: 'summary_large_image', images: ['/opengraph-image'] } };
 
 const name = (s: string) => s.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase());
 const Mail = ({ to }: { to: string }) => <a href={`mailto:${to}`}>{to}</a>;
@@ -115,7 +115,7 @@ const rights: [string, string][] = [
 ];
 
 export default function Privacy() {
-  const graph = { '@context': 'https://schema.org', '@graph': [page(PATH, `${TITLE} / Aperture`, DESC)] };
+  const graph = { '@context': 'https://schema.org', '@graph': [page(PATH, `${TITLE} / Aperture Studio`, DESC)] };
   return (
     <>
       <JsonLd data={graph} />
@@ -138,9 +138,9 @@ export default function Privacy() {
       </nav>
 
       <Row id="who">
-        <p className="pv-lead">Aperture is an AI automation and software studio in {ADDRESS_LINE}, run by its two founders, {founders.map((f) => name(f.name)).join(' and ')}. &quot;Aperture&quot;, &quot;we&quot; and &quot;us&quot; mean the studio and its founders.</p>
+        <p className="pv-lead">Aperture Studio is an AI automation and software studio in {ADDRESS_LINE}, run by its two founders, {founders.map((f) => name(f.name)).join(' and ')}. &quot;Aperture Studio&quot;, &quot;we&quot; and &quot;us&quot; mean the studio and its founders.</p>
         <div className="pv-cards">
-          <div><p className="mono">WHO IS RESPONSIBLE</p><h3>Aperture</h3><p>We decide why and how the data on this page is used, so we answer for it: the data fiduciary under India&apos;s Digital Personal Data Protection Act, 2023, and the controller under the GDPR and UK GDPR where they apply.</p></div>
+          <div><p className="mono">WHO IS RESPONSIBLE</p><h3>Aperture Studio</h3><p>We decide why and how the data on this page is used, so we answer for it: the data fiduciary under India&apos;s Digital Personal Data Protection Act, 2023, and the controller under the GDPR and UK GDPR where they apply.</p></div>
           <div id="client-work"><p className="mono">CLIENT PROJECTS</p><h3>Your data, your rules</h3><p>Inside a system we build or run for a client, the client is in charge of the data and we act only on their instructions.</p></div>
         </div>
       </Row>
@@ -163,23 +163,23 @@ export default function Privacy() {
 
       <Row id="ai">
         <div className="pv-cards">
-          <div><p className="mono">ON THIS SITE</p><h3>The chat and brief helper</h3><p>Both run on an AI model hosted by Cloudflare (Workers AI). The model only sees what you type and a fact sheet about Aperture. It does not keep your messages or learn from them. A founder reads every enquiry.</p></div>
+          <div><p className="mono">ON THIS SITE</p><h3>The chat and brief helper</h3><p>Both run on an AI model hosted by Cloudflare (Workers AI). The model only sees what you type and a fact sheet about Aperture Studio. It does not keep your messages or learn from them. A founder reads every enquiry.</p></div>
           <div><p className="mono">INSIDE THE STUDIO</p><h3>Our team assistant</h3><p>It uses Anthropic&apos;s Claude to answer the founders&apos; questions about our pipeline and to make the CRM changes and calendar bookings they ask for. Our team&apos;s voice notes are transcribed by Whisper models on Cloudflare and Groq.</p></div>
           <div><p className="mono">THE RULE</p><h3>No training on your data</h3><p>Every AI provider we use works under business terms that do not let it train its models on what we send.</p></div>
         </div>
       </Row>
 
       <Row id="google" tone="yl">
-        <p className="pv-lead">Our internal scheduling tool, Aperture Outbound Ops, connects to Google Calendar. Only the Aperture team uses it, and only with Aperture&apos;s own Google account. It never asks anyone outside Aperture to sign in with Google.</p>
+        <p className="pv-lead">Our internal scheduling tool, Aperture Studio Outbound Ops, connects to Google Calendar. Only the Aperture Studio team uses it, and only with Aperture Studio&apos;s own Google account. It never asks anyone outside Aperture Studio to sign in with Google.</p>
         <div className="pv-cards">
-          <div><p className="mono">ACCESS</p><h3>Calendar events only</h3><p>With the Google Calendar events permission it can see, create, change and cancel events on Aperture&apos;s calendar. It reads event details (title, time, description, guests and replies, Meet link) only to check for clashes and to find a call it was asked to change.</p></div>
+          <div><p className="mono">ACCESS</p><h3>Calendar events only</h3><p>With the Google Calendar events permission it can see, create, change and cancel events on Aperture Studio&apos;s calendar. It reads event details (title, time, description, guests and replies, Meet link) only to check for clashes and to find a call it was asked to change.</p></div>
           <div><p className="mono">USE</p><h3>Only when a founder asks</h3><p>It books the call, invites the guests named in the request, adds a Google Meet link and lets Google send its standard invitation and update emails. It never acts on its own initiative.</p></div>
           <div><p className="mono">SHARING</p><h3>Stays in Google Calendar</h3><p>To understand a request, the relevant event details go to the AI model behind the tool (Anthropic&apos;s Claude, under terms that forbid training on our data), and the reply goes to the founders in our private Telegram chat. Nothing is copied into other databases or shared with anyone else.</p></div>
           <div><p className="mono">CONTROL</p><h3>Revoke any time</h3><p>Access can be removed from the account&apos;s <a href="https://myaccount.google.com/connections" target="_blank" rel="noreferrer">Google third-party connections</a> page. Once removed, the tool can no longer reach the calendar.</p></div>
         </div>
         <div className="pv-statement">
           <p className="mono">LIMITED USE</p>
-          <p>Aperture Outbound Ops&apos; use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not use Google user data for advertising, we do not sell it, and we do not use it to develop, improve or train generalised AI or machine learning models. People read it only where needed to run the tool, for security, or to comply with the law.</p>
+          <p>Aperture Studio Outbound Ops&apos; use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not use Google user data for advertising, we do not sell it, and we do not use it to develop, improve or train generalised AI or machine learning models. People read it only where needed to run the tool, for security, or to comply with the law.</p>
         </div>
       </Row>
 
@@ -193,7 +193,7 @@ export default function Privacy() {
             </div>
           ))}
         </div>
-        <p className="pv-note">Some providers store data outside India, including in the United States and the European Union. Where data crosses borders we rely on their safeguards, such as Standard Contractual Clauses where the GDPR applies. We may also share data when the law requires it, to protect our rights or someone&apos;s safety, or with a buyer or successor if Aperture is ever reorganised or sold, who would be bound by this policy.</p>
+        <p className="pv-note">Some providers store data outside India, including in the United States and the European Union. Where data crosses borders we rely on their safeguards, such as Standard Contractual Clauses where the GDPR applies. We may also share data when the law requires it, to protect our rights or someone&apos;s safety, or with a buyer or successor if Aperture Studio is ever reorganised or sold, who would be bound by this policy.</p>
       </Row>
 
       <Row id="keep">
@@ -242,7 +242,7 @@ export default function Privacy() {
         <div style={{ padding: 'clamp(48px,7vw,110px) var(--pad)' }}>
           <p className="mono" style={{ opacity: 0.6, marginBottom: 28 }}>PRIVACY QUESTIONS, REQUESTS, COMPLAINTS</p>
           <Lines className="big" lines={['"ASK US', 'ANYTHING"']} />
-          <p style={{ marginTop: 36, maxWidth: '52ch', fontSize: 19, lineHeight: 1.45 }}>Privacy goes straight to the founders. We are also the people responsible for data protection at Aperture, so there is no one else to escalate to.</p>
+          <p style={{ marginTop: 36, maxWidth: '52ch', fontSize: 19, lineHeight: 1.45 }}>Privacy goes straight to the founders. We are also the people responsible for data protection at Aperture Studio, so there is no one else to escalate to.</p>
           <div className="pv-mails">
             <a href={`mailto:${CONTACT_EMAIL}`}><span className="mono">STUDIO INBOX · BOTH FOUNDERS</span><b>{CONTACT_EMAIL}</b></a>
             {founders.map((f) => (<a key={f.email} href={`mailto:${f.email}`}><span className="mono">{name(f.name).toUpperCase()} · CO-FOUNDER</span><b>{f.email}</b></a>))}

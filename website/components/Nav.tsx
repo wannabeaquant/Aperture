@@ -27,7 +27,7 @@ export default function Nav() {
   return (
     <header className={`nav ${hide && !menu ? 'hide' : ''}`}>
       <div className="nav-in">
-        <Link href="/" className="brand" aria-label="Aperture home"><span className="markimg" style={{ width: 26, height: 26 }} />Aperture</Link>
+        <Link href="/" className="brand" aria-label="Aperture Studio home"><span className="markimg" style={{ width: 26, height: 26 }} />Aperture Studio</Link>
         <nav className="nav-links" aria-label="Primary">
           {links.map(([l, h]) => (<Link key={h} href={h} aria-current={current(path, h) ? 'page' : undefined}>{l}</Link>))}
         </nav>

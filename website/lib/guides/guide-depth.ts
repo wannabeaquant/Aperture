@@ -1,6 +1,6 @@
 // Practitioner depth for the main guides: extra sections, comparison tables and FAQs rendered after
 // "The list". Only general, checkable facts about tools and regulations; no vendor claims beyond the
-// sourced entries in guides.ts, and no Aperture prices.
+// sourced entries in guides.ts, and no Aperture Studio prices.
 import { UPDATED, UPDATED_LABEL, Guide } from './index';
 
 export type DepthSection = { h: string; p: string[]; table?: { head: string[]; rows: string[][] }; list?: string[]; after?: string[] };
@@ -135,7 +135,7 @@ export const guideDepth: Record<string, Depth> = {
       {
         h: 'How a good n8n project runs',
         p: [
-          'Day one is mapping: how the work is done today, every tool involved and the awkward cases, such as duplicate leads, failed payments or a customer replying in Hindi. Next, one working path is built on real data so you can react to it. Then come error handling, alerts and a short handover so your team knows what each workflow does. Aperture typically ships a first automation in 2 to 3 days on this pattern.',
+          'Day one is mapping: how the work is done today, every tool involved and the awkward cases, such as duplicate leads, failed payments or a customer replying in Hindi. Next, one working path is built on real data so you can react to it. Then come error handling, alerts and a short handover so your team knows what each workflow does. Aperture Studio typically ships a first automation in 2 to 3 days on this pattern.',
         ],
       },
     ],
@@ -244,7 +244,7 @@ export const guideDepth: Record<string, Depth> = {
       {
         h: 'Single agent or multi-agent system?',
         p: [
-          'Start with one agent doing one job well. Move to a multi-agent system when the job naturally splits into roles, for example one agent researching leads, one writing outreach and one qualifying replies, or when a second agent checking the first one’s output reduces errors. Aperture’s system for AIGTM Channel works this way, and the agent product it built for CapxAI’s ZERO coordinates tasks across many agents.',
+          'Start with one agent doing one job well. Move to a multi-agent system when the job naturally splits into roles, for example one agent researching leads, one writing outreach and one qualifying replies, or when a second agent checking the first one’s output reduces errors. Aperture Studio’s system for AIGTM Channel works this way, and the agent product it built for CapxAI’s ZERO coordinates tasks across many agents.',
         ],
       },
       {
@@ -303,7 +303,7 @@ export const guideDepth: Record<string, Depth> = {
       {
         h: 'Platform or a built-for-you voice agent?',
         p: [
-          'Self-serve platforms such as Bolna, Ringg AI and Sarvam AI give you the voice engine and a builder, priced per minute. You still design the call flows, write and test prompts, connect the dialer and CRM, and review calls. A builder such as Aperture does that work for you and runs the agent inside your operation, which costs more upfront but saves the months most teams lose learning to tune voice agents on live calls.',
+          'Self-serve platforms such as Bolna, Ringg AI and Sarvam AI give you the voice engine and a builder, priced per minute. You still design the call flows, write and test prompts, connect the dialer and CRM, and review calls. A builder such as Aperture Studio does that work for you and runs the agent inside your operation, which costs more upfront but saves the months most teams lose learning to tune voice agents on live calls.',
         ],
       },
       {

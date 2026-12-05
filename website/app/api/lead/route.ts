@@ -21,7 +21,7 @@ async function notify(text: string, click: string | null) {
   if (topic) {
     jobs.push(fetch(`https://ntfy.sh/${encodeURIComponent(topic)}`, {
       method: 'POST', body: text,
-      headers: { Title: 'New Aperture enquiry', Priority: 'high', Tags: 'zap', ...(click ? { Click: click } : {}) },
+      headers: { Title: 'New Aperture Studio enquiry', Priority: 'high', Tags: 'zap', ...(click ? { Click: click } : {}) },
     }).then((r) => r.ok).catch(() => false));
   }
   const tg = process.env.TELEGRAM_BOT_TOKEN, chats = (process.env.TELEGRAM_CHAT_IDS || '').split(',').map((s) => s.trim()).filter(Boolean);
@@ -37,7 +37,7 @@ async function notify(text: string, click: string | null) {
   if (rs && to.length) {
     jobs.push(fetch('https://api.resend.com/emails', {
       method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${rs}` },
-      body: JSON.stringify({ from: process.env.RESEND_FROM || 'Aperture site <onboarding@resend.dev>', to, subject: 'New Aperture enquiry', text }),
+      body: JSON.stringify({ from: process.env.RESEND_FROM || 'Aperture Studio site <onboarding@resend.dev>', to, subject: 'New Aperture Studio enquiry', text }),
     }).then((r) => r.ok).catch(() => false));
   }
   const results = await Promise.all(jobs);

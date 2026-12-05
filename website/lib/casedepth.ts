@@ -1,4 +1,4 @@
-// Deeper case-study sections. Facts come only from Aperture Client Work.pptx and data.ts; nothing here is estimated.
+// Deeper case-study sections. Facts come only from Aperture Studio Client Work.pptx and data.ts; nothing here is estimated.
 
 export type Depth = {
   challenge: string;
@@ -61,7 +61,7 @@ export const depth: Record<string, Depth> = {
     ],
     outcome: `We built the complete mainnet product ZERO runs on: the workspace, orchestration, persistent outputs, integrations and controls. ZERO reached a reported peak market cap of $40M with 15K token holders. ${WORKED}`,
     faqs: [
-      { q: 'What did Aperture build for ZERO?', a: 'The full mainnet product: agent workspace, task orchestration across agents, persistent outputs, integrations, and the controls and permissions around them, including the agent budget and expense flow.' },
+      { q: 'What did Aperture Studio build for ZERO?', a: 'The full mainnet product: agent workspace, task orchestration across agents, persistent outputs, integrations, and the controls and permissions around them, including the agent budget and expense flow.' },
       { q: 'How do the agents stay within limits?', a: 'Every action runs under access rules, and spending goes through a request, approve, execute and reconcile flow with records a person can audit.' },
     ],
     services: [
@@ -152,7 +152,7 @@ export const depth: Record<string, Depth> = {
     ],
     outcome: 'FirstQA now has a redesigned platform, tooling that takes repetitive steps out of its QA workflow, and a dashboard its clients use to follow their tests. Both founders worked on it from scoping to launch.',
     faqs: [
-      { q: 'What did Aperture build for FirstQA?', a: 'A redesign of the SaaS platform, QA workflow automation tooling and a client-facing test management dashboard.' },
+      { q: 'What did Aperture Studio build for FirstQA?', a: 'A redesign of the SaaS platform, QA workflow automation tooling and a client-facing test management dashboard.' },
       { q: 'Can you automate parts of a QA process?', a: 'Yes. We automate the repetitive, rule-based steps and keep people on the judgement calls, as we did for FirstQA.' },
     ],
     services: [
@@ -170,7 +170,7 @@ export const depth: Record<string, Depth> = {
     ],
     outcome: 'RSVD now has a consistent brand, a marketing website and a borrower-facing portal with application tracking, with AI integration and workflow automation, all from one team. Both founders worked on it from scoping to launch.',
     faqs: [
-      { q: 'What did Aperture build for RSVD Capital?', a: 'The brand identity system, the marketing website, a borrower-facing loan management portal with application tracking, AI integration and workflow automation.' },
+      { q: 'What did Aperture Studio build for RSVD Capital?', a: 'The brand identity system, the marketing website, a borrower-facing loan management portal with application tracking, AI integration and workflow automation.' },
       { q: 'Do you build portals for financial services companies?', a: 'Yes. RSVD’s borrower portal is one example; we build customer portals, admin panels and the systems behind them.' },
     ],
     services: [
@@ -186,7 +186,7 @@ export const depth: Record<string, Depth> = {
     ],
     outcome: 'We designed and built the screens a Luminar trader works in: the real-time market data dashboard, the portfolio tracker and the trade execution interface. Both founders worked on it from scoping to launch.',
     faqs: [
-      { q: 'What did Aperture build for Luminar?', a: 'The retail trading platform interface: a real-time market data dashboard, a portfolio tracker and the trade execution interface.' },
+      { q: 'What did Aperture Studio build for Luminar?', a: 'The retail trading platform interface: a real-time market data dashboard, a portfolio tracker and the trade execution interface.' },
       { q: 'Do you build real-time interfaces?', a: 'Yes. Luminar’s market data dashboard updates live, and we build dashboards for operations and reporting the same way.' },
     ],
     services: [
@@ -203,7 +203,7 @@ export const depth: Record<string, Depth> = {
     ],
     outcome: 'The academy now has a brand, a website, a student enrolment portal and a course management system, built as one project by one team. Both founders worked on it from scoping to launch.',
     faqs: [
-      { q: 'What did Aperture build for ROCCS’ Academy?', a: 'The brand identity, the website, a student enrolment portal and a course management system for staff.' },
+      { q: 'What did Aperture Studio build for ROCCS’ Academy?', a: 'The brand identity, the website, a student enrolment portal and a course management system for staff.' },
       { q: 'Do you work with education businesses?', a: 'Yes. Coaching institutes and education businesses are among the sectors we build for.' },
     ],
     services: [
@@ -220,7 +220,7 @@ export const depth: Record<string, Depth> = {
     ],
     outcome: 'We built the web pieces OWASP’s volunteer community relies on: chapter landing pages, a security resource hub, an event registration system and the documentation infrastructure behind it. Both founders worked on it from scoping to launch.',
     faqs: [
-      { q: 'What did Aperture build for OWASP?', a: 'Chapter landing pages, a security resource hub, an event registration system and documentation infrastructure.' },
+      { q: 'What did Aperture Studio build for OWASP?', a: 'Chapter landing pages, a security resource hub, an event registration system and documentation infrastructure.' },
       { q: 'Do you work with nonprofits?', a: 'Yes. OWASP, a global cybersecurity nonprofit, is one of our clients.' },
     ],
     services: [
@@ -252,7 +252,7 @@ export const depth: Record<string, Depth> = {
     ],
     outcome: 'Vellar has a complete website with the payment gateway built in, taking a visitor from browsing to buying in one place. Both founders worked on it from scoping to launch.',
     faqs: [
-      { q: 'What did Aperture build for Vellar?', a: 'The complete clothing-brand website with an integrated payment gateway.' },
+      { q: 'What did Aperture Studio build for Vellar?', a: 'The complete clothing-brand website with an integrated payment gateway.' },
       { q: 'How long does a website take?', a: 'Websites typically ship in 4 to 5 days, confirmed after a short scoping call.' },
     ],
     services: [

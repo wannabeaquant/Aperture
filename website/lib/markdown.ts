@@ -12,7 +12,7 @@ import { guideMarkdown } from './guides/guide-md';
 import { guideGroups } from './guides/groups';
 
 const contact = () => [
-  '## Contact Aperture',
+  '## Contact Aperture Studio',
   '',
   ...founders.map((f) => `- ${title(f.name)}: ${f.phoneShow} (WhatsApp https://wa.me/${f.phone}), ${f.email}`),
   `- Email: ${CONTACT_EMAIL}`,
@@ -21,13 +21,13 @@ const contact = () => [
   '- Pricing: affordable for Indian businesses, quoted after a short scoping call (no published rate card).',
   '',
 ];
-const authorLine = () => [`Written by [${AUTHOR.name}](${abs(AUTHOR.page)}), co-founder of Aperture${AUTHOR.linkedin ? ` ([LinkedIn](${AUTHOR.linkedin}))` : ''}.`, ''];
+const authorLine = () => [`Written by [${AUTHOR.name}](${abs(AUTHOR.page)}), co-founder of Aperture Studio${AUTHOR.linkedin ? ` ([LinkedIn](${AUTHOR.linkedin}))` : ''}.`, ''];
 
 function team(): string {
   return [
-    ...head('Atharva Singh, Co-founder of Aperture', '/team/atharva-singh'),
-    'Atharva Singh co-founded Aperture in 2025 with Sanidhya Shishodia. Both founders work on every Aperture project, from the first scoping call to launch. The work covers AI agents, voice agents, WhatsApp automation and n8n workflows.', '',
-    "He writes Aperture's buyer's guides to AI agencies, voice AI and automation in India, published at https://www.aperturecm.in/guides. The guides compare providers using details taken from each company's own website.", '',
+    ...head('Atharva Singh, Co-founder of Aperture Studio', '/team/atharva-singh'),
+    'Atharva Singh co-founded Aperture Studio in 2025 with Sanidhya Shishodia. Both founders work on every Aperture Studio project, from the first scoping call to launch. The work covers AI agents, voice agents, WhatsApp automation and n8n workflows.', '',
+    "He writes Aperture Studio's buyer's guides to AI agencies, voice AI and automation in India, published at https://www.aperturecm.in/guides. The guides compare providers using details taken from each company's own website.", '',
     'His other work includes an agentic AI framework at Himitsu Lab and co-authored research on predicting stock movements from market sentiment with NLP.', '',
     ...(AUTHOR.linkedin ? [`LinkedIn: ${AUTHOR.linkedin}`, ''] : []),
     ...contact(),
@@ -41,7 +41,7 @@ const chunk = (id: string) => chunks.find((c) => c.id === id)?.text || '';
 
 function home(): string {
   return [
-    ...head('Aperture: AI automation and voice agent studio in Gurugram, India', '/'),
+    ...head('Aperture Studio: AI automation and voice agent studio in Gurugram, India', '/'),
     SITE_DESC, '',
     chunk('who'), '',
     '## What we build', '',
@@ -100,7 +100,7 @@ function work(slug: string): string | null {
   if (!c) return null;
   return [
     ...head(`${c.name} case study`, `/work/${c.slug}`),
-    `Sector: ${title(c.sector)}. Built by Aperture.`, '',
+    `Sector: ${title(c.sector)}. Built by Aperture Studio.`, '',
     c.line, '', c.body, '',
     '## What we built', '', ...c.built.map((b) => `- ${b}`), '',
     ...(c.facts?.length ? ['## Numbers', '', ...c.facts.map((f) => `- ${f}`), ''] : []),
@@ -119,7 +119,7 @@ function work(slug: string): string | null {
 
 function studio(): string {
   return [
-    ...head('About Aperture: the studio and founders', '/studio'),
+    ...head('About Aperture Studio: the studio and founders', '/studio'),
     chunk('who'), '', 'Team: two founders, Atharva Singh and Sanidhya Shishodia, both on every project.', '',
     '## How we work', '', chunk('proc'), '', ...steps.map((s) => `- **${title(s.t)}:** ${s.d}`), '',
     '## Speed and timelines', '', chunk('speed'), '',
@@ -148,7 +148,7 @@ function projectData(): string {
 }
 
 function guidesIndex(): string {
-  return [...head("Buyer's guides", '/guides'), 'Aperture compares AI automation, AI agent, voice agent and chatbot providers in India. Every fact about another company comes from its own website or directory profile, with the source linked. Aperture is one of the companies compared.', '',
+  return [...head("Buyer's guides", '/guides'), 'Aperture Studio compares AI automation, AI agent, voice agent and chatbot providers in India. Every fact about another company comes from its own website or directory profile, with the source linked. Aperture Studio is one of the companies compared.', '',
     ...guideGroups().flatMap((gr) => [`## ${gr.name}`, '', gr.about, '', ...gr.items.map((g) => `- [${g.h1}](${canonical(g)})`), '']), ...contact()].join('\n');
 }
 
@@ -160,7 +160,7 @@ export function pageMarkdown(path: string): string | null {
   if (p === '/work') return workIndex();
   if (p === '/studio') return studio();
   if (p === '/team/atharva-singh') return team();
-  if (p === '/contact') return [...head('Contact Aperture', '/contact'), ...contact()].join('\n');
+  if (p === '/contact') return [...head('Contact Aperture Studio', '/contact'), ...contact()].join('\n');
   if (p === '/project-data') return projectData();
   if (p === '/guides') return guidesIndex();
   let m = p.match(/^\/guides\/([^/]+)$/);

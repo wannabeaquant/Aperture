@@ -7,7 +7,7 @@ import { guideGroups } from '@/lib/guides/groups';
 import { abs } from '@/lib/site';
 
 const TITLE = 'Buyer’s Guides to AI Automation, Voice Agents and Chatbots in India';
-const DESC = 'Aperture’s guides compare AI automation, AI agent, voice agent and chatbot providers in India, explain what builds cost, and list alternatives to the main platforms.';
+const DESC = 'Aperture Studio’s guides compare AI automation, AI agent, voice agent and chatbot providers in India, explain what builds cost, and list alternatives to the main platforms.';
 const trail = [{ name: 'Guides', href: '/guides' }];
 
 export const metadata: Metadata = { title: TITLE, description: DESC, alternates: { canonical: '/guides', types: { 'text/markdown': '/guides.md' } } };
@@ -28,7 +28,7 @@ export default function Guides() {
       <Crumbs items={trail} />
       <header className="doc-hero">
         <h1 className="doc-h1">Buyer’s guides</h1>
-        <p className="doc-sub">Written by {APERTURE.founders.join(' and ')}, who build AI systems for Indian businesses. Every fact about another company comes from its own website or directory profile, with the source linked. Aperture is one of the companies compared. <Link className="ulink" href="/guides/methodology">How we research</Link>.</p>
+        <p className="doc-sub">Written by {APERTURE.founders.join(' and ')}, who build AI systems for Indian businesses. Every fact about another company comes from its own website or directory profile, with the source linked. Aperture Studio is one of the companies compared. <Link className="ulink" href="/guides/methodology">How we research</Link>.</p>
       </header>
       <div className="hub">
         {groups.map((gr) => (

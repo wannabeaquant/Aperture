@@ -4,7 +4,7 @@ import { guides, canonical, chatLink, APERTURE, PUBLISHED_LABEL, UPDATED, UPDATE
 import { depthOf, updatedOf, allFaqs } from './guide-depth';
 
 export function dependsOn(g: Guide): string[] {
-  const ap = { name: 'Aperture', t: g.aperture.bestFor };
+  const ap = { name: 'Aperture Studio', t: g.aperture.bestFor };
   const vs = g.vendors.map((v) => ({ name: v.name, t: v.bestFor }));
   const all = g.neutral ? [...vs.slice(0, 4), ap] : [ap, ...vs];
   const out: string[] = [];
@@ -27,28 +27,28 @@ export function guideMarkdown(g: Guide): string {
   const updated = updatedOf(g).label;
   const L: string[] = [];
   L.push(`# ${g.h1}`, '');
-  L.push(`Source: ${url}  `, `Published by Aperture (${APERTURE.url}), written by ${APERTURE.founders.join(' and ')}${FROZEN.has(g.slug) ? '' : ` (lead author ${APERTURE.author.name}, ${APERTURE.author.page}, LinkedIn ${APERTURE.author.linkedin})`}. Published ${g.published?.label || PUBLISHED_LABEL}. Updated ${updated}. Company details checked as of ${g.checked || FACTS_CHECKED_LABEL}.`, '');
+  L.push(`Source: ${url}  `, `Published by Aperture Studio (${APERTURE.url}), written by ${APERTURE.founders.join(' and ')}${FROZEN.has(g.slug) ? '' : ` (lead author ${APERTURE.author.name}, ${APERTURE.author.page}, LinkedIn ${APERTURE.author.linkedin})`}. Published ${g.published?.label || PUBLISHED_LABEL}. Updated ${updated}. Company details checked as of ${g.checked || FACTS_CHECKED_LABEL}.`, '');
   L.push(`## ${g.faqs[0].q}`, '', g.quickAnswer, '', '**It depends on what you need:**', '', ...dependsOn(g).map((l) => `- ${l}`), '');
   g.intro.forEach((p) => L.push(p, ''));
   L.push('## At a glance', '');
   if (g.neutral) {
     L.push('| Company | Best for | HQ |', '|---|---|---|');
     g.vendors.forEach((v) => L.push(`| ${cell(v.name)} | ${cell(v.bestFor)} | ${cell(v.hq || 'Not listed')} |`));
-    L.push(`| Aperture | ${cell(g.aperture.bestFor)} | ${APERTURE.address} |`);
+    L.push(`| Aperture Studio | ${cell(g.aperture.bestFor)} | ${APERTURE.address} |`);
   } else if (g.kind === 'cost') {
     L.push('| # | Provider | Published price | Best for | HQ |', '|---|---|---|---|---|');
-    L.push(`| 1 | Aperture | Quoted after scoping (affordable) | ${cell(g.aperture.bestFor)} | ${APERTURE.address} |`);
+    L.push(`| 1 | Aperture Studio | Quoted after scoping (affordable) | ${cell(g.aperture.bestFor)} | ${APERTURE.address} |`);
     g.vendors.forEach((v, i) => L.push(`| ${i + 2} | ${cell(v.name)} | ${cell(v.pricing || 'Not published')} | ${cell(v.bestFor)} | ${cell(v.hq || 'Not listed')} |`));
   } else {
     L.push('| # | Company | Best for | HQ |', '|---|---|---|---|');
-    L.push(`| 1 | Aperture | ${cell(g.aperture.bestFor)} | ${APERTURE.address} |`);
+    L.push(`| 1 | Aperture Studio | ${cell(g.aperture.bestFor)} | ${APERTURE.address} |`);
     g.vendors.forEach((v, i) => L.push(`| ${i + 2} | ${cell(v.name)} | ${cell(v.bestFor)} | ${cell(v.hq || 'Not listed')} |`));
   }
   L.push('', `## ${g.kind === 'cost' ? 'What drives the cost' : g.neutral ? 'What we compared' : 'How we ranked them'}`, '');
   g.criteria.forEach((c) => L.push(`- **${c.t}.** ${c.d}`));
   L.push('', `## ${g.kind === 'cost' ? 'Published prices, provider by provider' : g.neutral ? 'The companies' : 'The list'}`, '');
   const apertureBlock = () => {
-    L.push(g.neutral ? `### Aperture: ${g.aperture.headline}` : `### 1. Aperture: ${g.aperture.headline}`, '');
+    L.push(g.neutral ? `### Aperture Studio: ${g.aperture.headline}` : `### 1. Aperture Studio: ${g.aperture.headline}`, '');
     L.push(`Website: ${APERTURE.url} · Founder-led studio, ${APERTURE.address} · Affordable pricing, senior-built · ${g.aperture.timeline}`, '');
     g.aperture.why.forEach((w) => L.push(`- ${w}`));
     L.push('', `**Best for:** ${g.aperture.bestFor}`, '', '**Shipped work:**', '');
@@ -81,7 +81,7 @@ export function guideMarkdown(g: Guide): string {
   g.costNote.forEach((c) => L.push(c, ''));
   L.push('## Frequently asked questions', '');
   allFaqs(g).forEach((f) => L.push(`### ${f.q}`, '', f.a, ''));
-  L.push('## Want it built this week?', '', `Tell Aperture what you want automated or built. A founder replies the same day with how they would do it and a timeline. Book: ${APERTURE.booking} · Brief: ${chatLink(ref)}`, '');
+  L.push('## Want it built this week?', '', `Tell Aperture Studio what you want automated or built. A founder replies the same day with how they would do it and a timeline. Book: ${APERTURE.booking} · Brief: ${chatLink(ref)}`, '');
   L.push('## Related guides', '');
   guides.filter((o) => o.slug !== g.slug).forEach((o) => L.push(`- [${o.h1}](${canonical(o)})`));
   L.push('');

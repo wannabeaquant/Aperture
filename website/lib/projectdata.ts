@@ -5,7 +5,7 @@ import { clients } from './data';
 
 export const PATH = '/project-data';
 export const TITLE = 'What Businesses Hire an AI Studio to Build: Data From Our Projects';
-export const DESC = 'What Aperture has built across its published projects, grouped by type: operating software, lead assistants, agent systems, apps and websites, with timelines and labelled time-saving estimates.';
+export const DESC = 'What Aperture Studio has built across its published projects, grouped by type: operating software, lead assistants, agent systems, apps and websites, with timelines and labelled time-saving estimates.';
 
 export const groups: { t: string; d: string; slugs: string[] }[] = [
   { t: 'Apps, portals and SaaS platforms', d: 'Customer apps, admin panels, borrower and student portals, and SaaS dashboards.', slugs: ['pribhum-nest', 'firstqa', 'rsvd-capital', 'luminar-fintech', 'roccs-academy'] },
@@ -23,6 +23,6 @@ export const faqs = [
   { q: 'Where does this data come from?', a: `From the ${total} projects published on our work page. Each project is counted once, under the main thing we built.` },
   { q: 'Are the hours saved measured?', a: 'No. They come from a planning model stated on each case page (minutes saved per person per day, working days and team size). They are estimates, not measured results.' },
   { q: 'How long do these projects take?', a: 'Automations typically take 2 to 3 days, websites 4 to 5 days and multi-agent systems under a week. Larger platforms are delivered in stages.' },
-  { q: 'Is Aperture affordable?', a: 'Yes. We keep pricing affordable and scope the smallest system that solves the problem. We do not publish a rate card; a founder quotes after a short call.' },
+  { q: 'Is Aperture Studio affordable?', a: 'Yes. We keep pricing affordable and scope the smallest system that solves the problem. We do not publish a rate card; a founder quotes after a short call.' },
 ];
 

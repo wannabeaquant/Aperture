@@ -29,14 +29,14 @@ export default function Footer() {
           ))}
         </div>
         <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 20, marginTop: 72, paddingTop: 20, borderTop: '2px solid rgba(255,255,255,.2)' }}>
-          <span className="brand"><span className="markimg" style={{ width: 24, height: 24 }} />Aperture</span>
+          <span className="brand"><span className="markimg" style={{ width: 24, height: 24 }} />Aperture Studio</span>
           <nav className="mono" style={{ display: 'flex', gap: 24, flexWrap: 'wrap' }}><Link href="/work">Work</Link><Link href="/services">Services</Link><Link href="/locations">Locations</Link><Link href="/guides">Guides</Link><Link href="/studio">Studio</Link><Link href="/contact">Contact</Link><Link href="/project-data">Project data</Link><Link href="/privacy">Privacy</Link></nav>
           <span className="mono" style={{ opacity: 0.55 }}>aperturecm.in</span>
         </div>
         <div className="foot-cols">
           <div>
             <p className="mono foot-h">Contact</p>
-            <p>Aperture · {ADDRESS_LINE}</p>
+            <p>Aperture Studio · {ADDRESS_LINE}</p>
             <p><a href="tel:+919990052074">+91 99900 52074</a> · <a href="tel:+919368322072">+91 93683 22072</a></p>
             <p><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
             <p><a href={BOOKING_URL} target="_blank" rel="noreferrer">Book a call <Arr d="ne" /></a></p>
@@ -60,7 +60,7 @@ export default function Footer() {
             <p className="mono foot-h">Studio</p>
             <p>Founded 2025 by Atharva Singh and Sanidhya Shishodia · Team of 2</p>
             <p>Built with {stack.join(' · ')}</p>
-            <p>© {new Date().getFullYear()} Aperture</p>
+            <p>© {new Date().getFullYear()} Aperture Studio</p>
           </div>
         </div>
       </div>

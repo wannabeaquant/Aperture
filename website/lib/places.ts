@@ -1,5 +1,5 @@
 // City and area pages. Each one is written around the work businesses in that place do, so no paragraph repeats on another page.
-// Aperture is in Gurugram: never claim a local office, a local client or a local result unless lib/data.ts names it.
+// Aperture Studio is in Gurugram: never claim a local office, a local client or a local result unless lib/data.ts names it.
 // AI calling covers five languages. Never promise a regional language here: say it is tested first.
 import type { Landing } from './landing';
 import type { LandingDepth } from './landing-depth';
@@ -10,9 +10,9 @@ export const placeLandings: Landing[] = [
     place: 'Mumbai',
     keyword: 'ai automation agency in mumbai',
     title: 'AI Automation Agency in Mumbai',
-    description: 'AI automation, AI calling, chatbots and custom software for businesses in Mumbai. Built by Aperture, a founder-led studio that works with Mumbai teams remotely.',
+    description: 'AI automation, AI calling, chatbots and custom software for businesses in Mumbai. Built by Aperture Studio, a founder-led studio that works with Mumbai teams remotely.',
     h1: ['"MUMBAI', 'AI AGENCY"'],
-    lead: 'We build AI automation, AI calling, chatbots, CRMs and apps for businesses in Mumbai. Aperture is a two-founder studio in Gurugram and works with Mumbai teams on video calls and WhatsApp. Automations typically ship in 2 to 3 days.',
+    lead: 'We build AI automation, AI calling, chatbots, CRMs and apps for businesses in Mumbai. Aperture Studio is a two-founder studio in Gurugram and works with Mumbai teams on video calls and WhatsApp. Automations typically ship in 2 to 3 days.',
     build: ['Follow-up on property and loan enquiries', 'AI calling with transfer to your team', 'WhatsApp and website assistants', 'CRMs, portals and dashboards', 'Reporting across branches and brands', 'Websites, storefronts and apps'],
     how: [
       { t: 'Start on a video call', d: 'Both founders join and ask you to share the sheet, inbox or CRM where the work happens today.' },
@@ -38,9 +38,9 @@ export const placeLandings: Landing[] = [
     place: 'Bengaluru',
     keyword: 'ai automation agency in bangalore',
     title: 'AI Automation and AI Agent Company in Bangalore',
-    description: 'AI agents, internal automation and product builds for startups and companies in Bangalore (Bengaluru). Aperture ships a first version early and works remotely.',
+    description: 'AI agents, internal automation and product builds for startups and companies in Bangalore (Bengaluru). Aperture Studio ships a first version early and works remotely.',
     h1: ['"BANGALORE', 'AI BUILDS"'],
-    lead: 'Aperture builds AI agents, automations and software for startups and companies in Bangalore (Bengaluru). You work directly with two founders based in Gurugram. We are most useful when your engineers are busy with the product and the internal work around it is still manual.',
+    lead: 'Aperture Studio builds AI agents, automations and software for startups and companies in Bangalore (Bengaluru). You work directly with two founders based in Gurugram. We are most useful when your engineers are busy with the product and the internal work around it is still manual.',
     build: ['AI agents that use your tools and data', 'Multi-agent systems with approval steps', 'Support and onboarding assistants', 'Sales and outbound automation', 'Admin panels and internal tools', 'Product screens, web and mobile apps'],
     how: [
       { t: 'Agree the limits', d: 'We write down what the agent may read, what it may change and what a person has to approve.' },
@@ -54,7 +54,7 @@ export const placeLandings: Landing[] = [
     ],
     timeline: 'A multi-agent system typically has a first working version in under a week. Integrations with your own product depend on its APIs and are dated after scoping.',
     faqs: [
-      { q: 'We have engineers. Why use Aperture?', a: 'Some Bangalore teams want an agent or internal tool without taking people off the product roadmap. We build it, document it and hand the code to your engineers.' },
+      { q: 'We have engineers. Why use Aperture Studio?', a: 'Some Bangalore teams want an agent or internal tool without taking people off the product roadmap. We build it, document it and hand the code to your engineers.' },
       { q: 'Do you work from Bangalore?', a: 'No, from Gurugram. Reviews happen on video calls, and you get a working build to try instead of a status report.' },
       { q: 'Which AI models do you use?', a: 'Claude, OpenAI and Gemini models among others. We choose per task on quality, speed and running cost, and can work with the provider you already use.' },
       { q: 'Can you sign an NDA?', a: 'Send it before you share anything confidential and a founder will review it with you.' },
@@ -68,7 +68,7 @@ export const placeLandings: Landing[] = [
     title: 'AI Automation Agency in Delhi',
     description: 'AI automation, WhatsApp assistants, AI calling and custom CRMs for Delhi businesses, from a founder-led studio in Gurugram that can meet you in person.',
     h1: ['"DELHI AI', 'AUTOMATION"'],
-    lead: 'Aperture builds WhatsApp assistants, AI calling, automation and custom CRMs for businesses in Delhi. We are next door in Gurugram, so scoping can happen at your shop, clinic, institute or office, or on a call.',
+    lead: 'Aperture Studio builds WhatsApp assistants, AI calling, automation and custom CRMs for businesses in Delhi. We are next door in Gurugram, so scoping can happen at your shop, clinic, institute or office, or on a call.',
     build: ['WhatsApp order and enquiry handling', 'Admission and appointment enquiries', 'AI calling for reminders and confirmations', 'Custom CRMs and stock or order panels', 'Quotation and payment follow-up', 'Websites with enquiry forms'],
     how: [
       { t: 'See the counter or the desk', d: 'We look at how orders and enquiries arrive, including the registers and personal phones nobody mentions.' },
@@ -94,9 +94,9 @@ export const placeLandings: Landing[] = [
     place: 'Noida',
     keyword: 'ai automation company in noida',
     title: 'AI Automation and AI Calling Company in Noida',
-    description: 'AI calling, call centre software, automation and custom apps for Noida and Greater Noida companies. Aperture is based nearby in Gurugram, Delhi NCR.',
+    description: 'AI calling, call centre software, automation and custom apps for Noida and Greater Noida companies. Aperture Studio is based nearby in Gurugram, Delhi NCR.',
     h1: ['"NOIDA AI', 'AND CALLING"'],
-    lead: 'Aperture builds AI calling, call centre software, automation and custom apps for companies in Noida and Greater Noida. Our largest system runs calling, CRM, QA and client reporting for a 700-person BPO. We are based in Gurugram and can meet on site.',
+    lead: 'Aperture Studio builds AI calling, call centre software, automation and custom apps for companies in Noida and Greater Noida. Our largest system runs calling, CRM, QA and client reporting for a 700-person BPO. We are based in Gurugram and can meet on site.',
     build: ['AI calling on approved scripts', 'Dialer, CRM and callback software', 'Call QA with evidence and coaching', 'Dealer and distributor order portals', 'Service ticket and field visit apps', 'Client and management dashboards'],
     how: [
       { t: 'Sit with a shift', d: 'For calling teams, we listen to real calls and watch how agents move between screens.' },
@@ -122,9 +122,9 @@ export const placeLandings: Landing[] = [
     place: 'Andheri, Mumbai',
     keyword: 'ai company in andheri',
     title: 'AI and Software Company for Andheri, Mumbai',
-    description: 'AI assistants, automation and custom software for production houses, exporters, clinics and offices in Andheri East and West. Built remotely by Aperture.',
+    description: 'AI assistants, automation and custom software for production houses, exporters, clinics and offices in Andheri East and West. Built remotely by Aperture Studio.',
     h1: ['"ANDHERI', 'AI WORK"'],
-    lead: 'Aperture builds AI assistants, automation and software for businesses in Andheri East and Andheri West. Typical work is sorting incoming briefs, chasing documents, answering appointment messages and replacing shared sheets. The studio is in Gurugram and projects run remotely.',
+    lead: 'Aperture Studio builds AI assistants, automation and software for businesses in Andheri East and Andheri West. Typical work is sorting incoming briefs, chasing documents, answering appointment messages and replacing shared sheets. The studio is in Gurugram and projects run remotely.',
     build: ['Brief and casting enquiry sorting', 'Export and shipment document reminders', 'Clinic and salon appointment replies', 'Vendor and invoice tracking', 'Shared calendars and crew or staff panels', 'Company websites and portfolios'],
     how: [
       { t: 'Send three real examples', d: 'Forward three typical emails, messages or files. They show us more than a requirements document.' },
@@ -151,7 +151,7 @@ export const placeLandings: Landing[] = [
     title: 'AI Automation Company for Navi Mumbai',
     description: 'AI automation for logistics, real estate, hospitals and IT firms in Navi Mumbai: shipment updates, enquiry follow-up, AI calling and custom portals.',
     h1: ['"NAVI MUMBAI', 'AUTOMATION"'],
-    lead: 'Aperture builds automation, AI calling and customer portals for businesses in Navi Mumbai, from Airoli and Vashi to Kharghar and Panvel. Freight and property teams are a natural fit, because much of their day goes on status updates and follow-up calls.',
+    lead: 'Aperture Studio builds automation, AI calling and customer portals for businesses in Navi Mumbai, from Airoli and Vashi to Kharghar and Panvel. Freight and property teams are a natural fit, because much of their day goes on status updates and follow-up calls.',
     build: ['Shipment and container status messages', 'Rate enquiry and quotation drafts', 'Site visit booking and reminders', 'AI calls to confirm appointments', 'Customer, broker and vendor portals', 'Daily operations summaries'],
     how: [
       { t: 'List the status questions', d: 'We count which questions customers ask most, such as where a shipment is or when possession starts.' },
@@ -176,9 +176,9 @@ export const placeLandings: Landing[] = [
     place: 'Whitefield, Bengaluru',
     keyword: 'ai company in whitefield',
     title: 'AI and Software Company for Whitefield, Bangalore',
-    description: 'AI agents, internal tools and patient or resident enquiry automation for companies in Whitefield, Bangalore. Built remotely by the founders of Aperture.',
+    description: 'AI agents, internal tools and patient or resident enquiry automation for companies in Whitefield, Bangalore. Built remotely by the founders of Aperture Studio.',
     h1: ['"WHITEFIELD', 'AI TEAM"'],
-    lead: 'Aperture builds AI agents and internal tools for companies in Whitefield, and enquiry automation for the clinics, schools and property businesses that serve its residents. Our two founders work remotely from Gurugram.',
+    lead: 'Aperture Studio builds AI agents and internal tools for companies in Whitefield, and enquiry automation for the clinics, schools and property businesses that serve its residents. Our two founders work remotely from Gurugram.',
     build: ['Internal knowledge assistants', 'IT and HR request handling', 'Patient and parent enquiry replies', 'Rental and resale lead follow-up', 'Approval and reporting workflows', 'Dashboards over existing databases'],
     how: [
       { t: 'Choose one department', d: 'HR, IT support, admissions or the front desk. One owner decides what a correct answer is.' },
@@ -203,9 +203,9 @@ export const placeLandings: Landing[] = [
     place: 'Cyber City, Gurugram',
     keyword: 'it company in cyber city gurgaon',
     title: 'AI and Software Company for Cyber City, Gurgaon',
-    description: 'AI agents, internal assistants, automation and dashboards for teams in DLF Cyber City, Gurgaon. Scoped in person by the two founders of Aperture.',
+    description: 'AI agents, internal assistants, automation and dashboards for teams in DLF Cyber City, Gurgaon. Scoped in person by the two founders of Aperture Studio.',
     h1: ['"CYBER CITY', 'AI STUDIO"'],
-    lead: 'Aperture builds AI agents, internal assistants, automation and dashboards for teams in DLF Cyber City, Gurgaon. We are a two-founder studio in the same city, and Gurgaon businesses are a large part of our client base.',
+    lead: 'Aperture Studio builds AI agents, internal assistants, automation and dashboards for teams in DLF Cyber City, Gurgaon. We are a two-founder studio in the same city, and Gurgaon businesses are a large part of our client base.',
     build: ['Agents for research and reporting', 'Sales and proposal assistants', 'Contract and document review queues', 'Meeting notes turned into tasks', 'Dashboards across several tools', 'Pilots with a written test plan'],
     how: [
       { t: 'Meet the team that owns it', d: 'We come to your office and speak to the people doing the work, along with the person holding the budget.' },
@@ -232,7 +232,7 @@ export const placeLandings: Landing[] = [
     title: 'AI Automation for Golf Course Road, Gurgaon',
     description: 'AI assistants and automation for real estate, clinics, interiors and consulting firms on Golf Course Road and Golf Course Extension Road, Gurgaon.',
     h1: ['"GOLF COURSE', 'ROAD AI"'],
-    lead: 'Aperture builds enquiry assistants, follow-up automation and client portals for businesses on Golf Course Road and Golf Course Extension Road. The work suits firms where each client is valuable and expects a careful reply, such as property advisors, interior studios, clinics and consultants.',
+    lead: 'Aperture Studio builds enquiry assistants, follow-up automation and client portals for businesses on Golf Course Road and Golf Course Extension Road. The work suits firms where each client is valuable and expects a careful reply, such as property advisors, interior studios, clinics and consultants.',
     build: ['Property enquiry and visit handling', 'Design brief collection', 'Consultation booking and reminders', 'Client portals with files and approvals', 'Proposal and presentation drafts', 'Websites that show the work properly'],
     how: [
       { t: 'Agree the tone', d: 'We read your best past replies and use them as the standard for what the assistant may say.' },
@@ -260,7 +260,7 @@ export const placeLandings: Landing[] = [
     title: 'Software, App and AI Company for Sohna Road, Gurgaon',
     description: 'Apps, websites, WhatsApp automation and CRMs for growing businesses around Sohna Road, Gurgaon. Small scopes, quick first versions and in-person scoping.',
     h1: ['"SOHNA ROAD', 'SOFTWARE"'],
-    lead: 'Aperture builds apps, websites, WhatsApp automation and CRMs for growing businesses around Sohna Road, Gurgaon. If you run a service company, school, restaurant group, gym or local brand, we start with the smallest version that earns its place.',
+    lead: 'Aperture Studio builds apps, websites, WhatsApp automation and CRMs for growing businesses around Sohna Road, Gurgaon. If you run a service company, school, restaurant group, gym or local brand, we start with the smallest version that earns its place.',
     build: ['Booking and service request apps', 'WhatsApp reminders and renewals', 'Simple CRMs for small sales teams', 'Websites with online payment', 'Membership and fee tracking', 'Staff rosters and job sheets'],
     how: [
       { t: 'Pick the weekly headache', d: 'We ask which task you would gladly stop doing, then check that software is the right fix.' },
@@ -285,9 +285,9 @@ export const placeLandings: Landing[] = [
     place: 'Udyog Vihar, Gurugram',
     keyword: 'software company in udyog vihar gurgaon',
     title: 'Software and AI Company for Udyog Vihar, Gurgaon',
-    description: 'Custom software, AI calling and automation for export houses, BPOs, travel and logistics companies in Udyog Vihar, Gurgaon. On-site scoping by Aperture.',
+    description: 'Custom software, AI calling and automation for export houses, BPOs, travel and logistics companies in Udyog Vihar, Gurgaon. On-site scoping by Aperture Studio.',
     h1: ['"UDYOG VIHAR', 'SOFTWARE"'],
-    lead: 'Aperture builds custom software, AI calling and automation for companies in Udyog Vihar, Gurgaon. We are based in Gurugram, so we can walk the floor with you before we quote. Export houses, calling teams, travel desks and logistics offices are the kinds of business we have in mind.',
+    lead: 'Aperture Studio builds custom software, AI calling and automation for companies in Udyog Vihar, Gurgaon. We are based in Gurugram, so we can walk the floor with you before we quote. Export houses, calling teams, travel desks and logistics offices are the kinds of business we have in mind.',
     build: ['Order, sample and dispatch tracking', 'Buyer update emails and reports', 'AI calling and BPO CRM software', 'Travel enquiry and itinerary drafts', 'Gate, visitor and attendance panels', 'Tally or ERP data in one dashboard'],
     how: [
       { t: 'Walk the process', d: 'We follow one order or one call from start to finish and note every place someone retypes data.' },

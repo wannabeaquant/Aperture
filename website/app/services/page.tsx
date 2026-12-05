@@ -31,7 +31,7 @@ export default function Services() {
       </div>
       <section className="lp">
         <p className="mono">WHAT WE DO</p>
-        <p className="lp-time" style={{ marginTop: 0, fontSize: 18 }}>Aperture is a two-founder AI automation and software studio in Gurugram, India. We build the systems that take repetitive work off a team: AI voice agents that call in Hindi and regional languages, n8n and custom automations, AI agents and multi-agent systems, WhatsApp and website assistants, and the CRMs, portals, websites and apps around them. Both founders work on every project, from the first scoping call to launch.</p>
+        <p className="lp-time" style={{ marginTop: 0, fontSize: 18 }}>Aperture Studio is a two-founder AI automation and software studio in Gurugram, India. We build the systems that take repetitive work off a team: AI voice agents that call in Hindi and regional languages, n8n and custom automations, AI agents and multi-agent systems, WhatsApp and website assistants, and the CRMs, portals, websites and apps around them. Both founders work on every project, from the first scoping call to launch.</p>
         <p className="lp-time">Automations typically ship in 2 to 3 days, multi-agent systems in under a week and websites in 4 to 5 days. Pricing is affordable and quoted after a short scoping call, with build and running costs stated separately.</p>
       </section>
       <section className="lp fit">

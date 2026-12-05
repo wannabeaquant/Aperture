@@ -145,10 +145,10 @@ export const stack = ['n8n', 'Claude (Anthropic)', 'OpenAI (ChatGPT)', 'Gemini',
 
 export const tape = ['AI AUTOMATION', 'VOICE AGENTS', 'OPERATING SOFTWARE', 'MULTI-AGENT SYSTEMS', 'WHATSAPP BOTS', 'WEB AND MOBILE APPS', 'INTEGRATIONS'];
 
-/** Knowledge the "Ask Aperture" concierge quotes from. It never answers outside this. */
+/** Knowledge the "Ask Aperture Studio" concierge quotes from. It never answers outside this. */
 export type Chunk = { id: string; title: string; href: string; text: string; keys: string };
 export const chunks: Chunk[] = [
-  { id: 'who', title: 'Who we are', href: '/studio', keys: 'who about team founders studio aperture company small', text: 'Aperture is two founders, Atharva Singh and Sanidhya Shishodia, who both stay on every project from the first scope call through launch. We have worked with more than twenty-five clients across six industries.' },
+  { id: 'who', title: 'Who we are', href: '/studio', keys: 'who about team founders studio aperture company small', text: 'Aperture Studio is two founders, Atharva Singh and Sanidhya Shishodia, who both stay on every project from the first scope call through launch. We have worked with more than twenty-five clients across six industries.' },
   { id: 'what', title: 'What we build', href: '/services', keys: 'build services offer do what ai automation apps websites', text: 'Voice agents, AI automation and workflows, agents and multi-agent systems, chat and WhatsApp bots, websites, web and mobile apps, CRM and internal tools, integrations and dashboards. If it is a workflow or a product, we can scope it.' },
   { id: 'voice', title: 'Voice agents', href: '/services', keys: 'voice calling hindi regional language call transfer phone self hosted selfhosted on premise own servers private cloud data', text: 'Our voice agents handle inbound and outbound calls in Hindi and regional languages and transfer to a person when needed. In the BPO work, AI calling covers approved workflows in five languages. We also offer self-hosted voice AI on your own servers or cloud; which parts run there is agreed during scoping.' },
   { id: 'bpo', title: 'Calling 24o7', href: '/work/calling-24o7', keys: 'bpo calling 24o7 700 call center operations qa incentives', text: 'For the 700-person BPO Calling 24o7 we built one system for calling, CRM, workforce operations, QA, incentives and client reporting, serving 14 regional languages. Our planning model puts it at 2,917 hours returned a month, worth INR 52.5L to 87.5L a year. That is an estimate, not a measured result.' },
