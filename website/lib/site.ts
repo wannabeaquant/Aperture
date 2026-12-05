@@ -4,6 +4,9 @@ export const SITE_URL = 'https://www.aperturecm.in';
 export const SITE_NAME = 'Aperture Studio';
 export const SITE_DESC = 'Aperture Studio is an AI automation studio in Gurugram, India. We build voice agents, AI agents, multi-agent systems, websites and apps. Automations ship in 2-3 days, websites in 4-5.';
 
+/** Aperture Studio's company LinkedIn page. Bylines link here, not to a founder's personal profile. */
+export const COMPANY_LINKEDIN = 'https://www.linkedin.com/company/aprtr-ai/';
+
 /** Profiles we have confirmed ownership of. Add LinkedIn, GitHub, X, Clutch and the like here once they exist, and they flow into the schema automatically. */
 export const SAME_AS: string[] = [
   'https://www.goodfirms.co/company/aperture',

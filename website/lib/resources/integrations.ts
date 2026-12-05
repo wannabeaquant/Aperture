@@ -6,7 +6,7 @@ import type { Faq } from './tools';
 export const INTEGRATIONS_CHECKED = '6 December 2026';
 
 export type Integration = {
-  slug: string; wave: number; name: string; vendor: string; vendorUrl: string;
+  slug: string; wave: number; name: string; vendor: string; vendorUrl: string; blurb: string;
   title: string; h1: string; description: string; keyword: string;
   answer: string;
   how: string[];                            // how the connection works, from the vendor's docs
@@ -20,6 +20,7 @@ export type Integration = {
 export const INTEGRATIONS: Integration[] = [
   {
     slug: 'zoho-crm', wave: 3, name: 'Zoho CRM', vendor: 'Zoho', vendorUrl: 'https://www.zoho.com/crm/',
+    blurb: 'Call new Zoho leads within minutes and write the outcome back to the record.',
     title: 'Zoho CRM Integration for AI Calling, WhatsApp and Automation',
     h1: 'Zoho CRM integration for AI calling and automation',
     keyword: 'zoho crm ai calling integration',
@@ -56,6 +57,7 @@ export const INTEGRATIONS: Integration[] = [
   },
   {
     slug: 'leadsquared', wave: 3, name: 'LeadSquared', vendor: 'LeadSquared', vendorUrl: 'https://www.leadsquared.com',
+    blurb: 'Capture leads without duplicates, call them and log every conversation.',
     title: 'LeadSquared Integration for AI Calling and WhatsApp Automation',
     h1: 'LeadSquared integration for AI calling and automation',
     keyword: 'leadsquared ai calling integration',
@@ -93,6 +95,7 @@ export const INTEGRATIONS: Integration[] = [
   },
   {
     slug: 'indiamart', wave: 3, name: 'IndiaMART', vendor: 'IndiaMART', vendorUrl: 'https://seller.indiamart.com',
+    blurb: 'Get buyer enquiries into your CRM and qualify them by call or WhatsApp.',
     title: 'IndiaMART Lead Integration: Call and Qualify Buyer Enquiries Automatically',
     h1: 'IndiaMART lead integration',
     keyword: 'indiamart lead integration',
@@ -131,6 +134,7 @@ export const INTEGRATIONS: Integration[] = [
   },
   {
     slug: 'exotel', wave: 3, name: 'Exotel', vendor: 'Exotel', vendorUrl: 'https://exotel.com',
+    blurb: 'Add an AI voice agent to the Exotel numbers and call flows you already use.',
     title: 'Exotel Integration for AI Voice Agents: Keep Your Numbers, Add AI',
     h1: 'Exotel integration for AI voice agents',
     keyword: 'exotel ai voice agent integration',
@@ -171,6 +175,7 @@ export const INTEGRATIONS: Integration[] = [
   },
   {
     slug: 'shopify', wave: 3, name: 'Shopify', vendor: 'Shopify', vendorUrl: 'https://www.shopify.com',
+    blurb: 'COD confirmation, order updates and order questions from Shopify events.',
     title: 'Shopify Integration for WhatsApp and AI Calling: COD Confirmation and Order Updates',
     h1: 'Shopify integration for WhatsApp and AI calling',
     keyword: 'shopify whatsapp cod confirmation',
@@ -208,6 +213,7 @@ export const INTEGRATIONS: Integration[] = [
   },
   {
     slug: 'whatsapp-business-platform', wave: 3, name: 'WhatsApp Business Platform', vendor: 'Meta', vendorUrl: 'https://business.whatsapp.com',
+    blurb: 'Chatbots, booking and order updates, and handover to your team.',
     title: 'WhatsApp Business API Integration: Chatbots, Order Updates and CRM Sync',
     h1: 'WhatsApp Business Platform integration',
     keyword: 'whatsapp business api integration india',

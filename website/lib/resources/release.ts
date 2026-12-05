@@ -6,4 +6,5 @@
 export const LIVE_WAVE = 1;
 export const RELEASED: Record<number, string> = { 1: '2026-12-06' };
 export const isLive = (x: { wave: number }) => x.wave <= LIVE_WAVE;
-export const releasedOn = (x: { wave: number }) => RELEASED[x.wave] || RELEASED[LIVE_WAVE];
+/** Release date of a page's wave; a wave raised without a RELEASED entry falls back to the latest recorded date. */
+export const releasedOn = (x: { wave: number }) => RELEASED[x.wave] || Object.values(RELEASED).sort().at(-1)!;

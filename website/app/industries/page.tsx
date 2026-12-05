@@ -6,6 +6,7 @@ import Crumbs, { crumbSchema } from '@/components/Crumbs';
 import { INDUSTRIES } from '@/lib/resources/industries';
 import { isLive } from '@/lib/resources/release';
 import { abs } from '@/lib/site';
+import Cards from '@/components/Cards';
 
 const TITLE = 'AI Calling and Automation by Industry: Real Estate, Education, Lending, D2C and More';
 const DESC = 'How Aperture Studio builds AI voice agents, WhatsApp assistants and automation for real estate, education, lending, e-commerce, interior design, clinics and call centres in India.';
@@ -27,15 +28,7 @@ export default function Industries() {
         <h1 className="doc-h1">Industries</h1>
         <p className="doc-sub">What AI calling, WhatsApp assistants and automation take over in each kind of business, with an example flow and the related client work. For call centres and BPOs, see <Link className="ulink" href="/services/ai-calling-crm-for-bpo">AI calling and CRM for BPOs</Link>.</p>
       </header>
-      <div className="hub">
-        {live.map((i) => (
-          <section key={i.slug}>
-            <h2><Link href={`/industries/${i.slug}`}>{i.name}</Link></h2>
-            <p>{i.answer.split('. ')[0]}.</p>
-            <ul>{i.jobs.slice(0, 4).map((j) => <li key={j.t}>{j.t}</li>)}</ul>
-          </section>
-        ))}
-      </div>
+      <Cards items={[...live.map((i) => ({ href: `/industries/${i.slug}`, label: 'Industry', title: i.name, blurb: i.blurb }))]} />
     </>
   );
 }

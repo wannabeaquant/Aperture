@@ -3,7 +3,7 @@
 import type { Faq } from './tools';
 
 export type Industry = {
-  slug: string; wave: number; name: string;
+  slug: string; wave: number; name: string; blurb: string;
   title: string; h1: string; description: string; keyword: string;
   answer: string;
   jobs: { t: string; d: string }[];        // the calls and messages AI takes over in this business
@@ -17,6 +17,7 @@ export type Industry = {
 export const INDUSTRIES: Industry[] = [
   {
     slug: 'real-estate', wave: 2, name: 'Real estate',
+    blurb: 'First calls to new enquiries, buyer qualification and site visit booking.',
     title: 'AI Calling and Automation for Real Estate in India',
     h1: 'AI calling and automation for real estate',
     keyword: 'ai for real estate india',
@@ -71,6 +72,7 @@ export const INDUSTRIES: Industry[] = [
   },
   {
     slug: 'education', wave: 2, name: 'Education and coaching',
+    blurb: 'Admission enquiries, counselling and demo class bookings, fee reminders.',
     title: 'AI Calling and Automation for Coaching Institutes, Schools and Edtech in India',
     h1: 'AI calling and automation for education',
     keyword: 'ai for coaching institutes india',
@@ -123,6 +125,7 @@ export const INDUSTRIES: Industry[] = [
   },
   {
     slug: 'lending-nbfc', wave: 2, name: 'Lending and NBFCs',
+    blurb: 'Loan enquiry qualification, document chasing, status updates and reminders.',
     title: 'AI Automation for NBFCs, Microfinance and Lending Companies in India',
     h1: 'AI automation for lending and NBFCs',
     keyword: 'ai automation for nbfc india',
@@ -173,6 +176,7 @@ export const INDUSTRIES: Industry[] = [
   },
   {
     slug: 'ecommerce-d2c', wave: 2, name: 'E-commerce and D2C',
+    blurb: 'COD confirmation, order status, cart reminders, returns and exchanges.',
     title: 'AI Automation for E-commerce and D2C Brands in India: COD, Orders and Returns',
     h1: 'AI automation for e-commerce and D2C brands',
     keyword: 'ai automation for d2c brands india',
@@ -225,6 +229,7 @@ export const INDUSTRIES: Industry[] = [
   },
   {
     slug: 'interior-design', wave: 2, name: 'Interior design',
+    blurb: 'One assistant for Instagram, WhatsApp, calls and the website, with every lead in one list.',
     title: 'AI Assistants and Automation for Interior Designers in India',
     h1: 'AI assistants and automation for interior designers',
     keyword: 'ai for interior designers india',
@@ -276,6 +281,7 @@ export const INDUSTRIES: Industry[] = [
   },
   {
     slug: 'clinics', wave: 2, name: 'Clinics and healthcare',
+    blurb: 'Appointment booking, reminders and rescheduling on calls and WhatsApp.',
     title: 'AI Receptionist and Appointment Automation for Clinics in India',
     h1: 'AI receptionist and automation for clinics',
     keyword: 'ai receptionist for clinics india',

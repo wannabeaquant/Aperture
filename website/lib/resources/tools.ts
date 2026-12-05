@@ -5,7 +5,8 @@ import { VOICE_CHECKED, VOICE_RATES, WA_CHECKED, WA_SOURCE, WA_RATES, WA_FREE_SE
 export type Faq = { q: string; a: string };
 export type Tool = {
   slug: string; wave: number; kind: 'calculator' | 'directory';
-  name: string;            // short name for menus and cards
+  name: string;            // short name for menus
+  blurb: string;           // one line for the hub card
   title: string;           // <title>
   h1: string;
   description: string;
@@ -22,6 +23,7 @@ export const TOOLS: Tool[] = [
   {
     slug: 'ai-calling-cost-calculator', wave: 1, kind: 'calculator',
     name: 'AI calling cost calculator',
+    blurb: 'Monthly AI calling cost from your call volume, compared across six published per-minute rates.',
     title: 'AI Calling Cost Calculator for India: Monthly Cost by Provider',
     h1: 'AI calling cost calculator',
     description: 'Work out what AI calling would cost each month in India. Enter your call volume and call length and compare the per-minute rates Sarvam AI, Tabbly, Edesy, Bolna and Ringg AI publish.',
@@ -48,6 +50,7 @@ export const TOOLS: Tool[] = [
   {
     slug: 'ai-vs-human-calling-cost', wave: 1, kind: 'calculator',
     name: 'AI against human calling cost',
+    blurb: 'What a minute of your team’s talk time costs, against a published AI calling rate.',
     title: 'AI vs Human Calling Cost Calculator for Call Centres and Sales Teams',
     h1: 'AI against human calling cost',
     description: 'Compare what your calling team costs per talk minute with a published AI calling rate. Enter your own team size, cost and talk time to see the monthly difference for the share of calls you would move to AI.',
@@ -74,6 +77,7 @@ export const TOOLS: Tool[] = [
   {
     slug: 'whatsapp-api-cost-calculator', wave: 1, kind: 'calculator',
     name: 'WhatsApp API cost calculator',
+    blurb: 'Meta’s message charges in India by category, after the free service allowance.',
     title: 'WhatsApp Business API Cost Calculator for India (Meta Rates in ₹)',
     h1: 'WhatsApp Business API cost calculator',
     description: `Estimate Meta's WhatsApp Business Platform charges in India by message type: marketing ₹${WA_RATES.marketing}, utility and authentication ₹${WA_RATES.utility}, service ₹${WA_RATES.service} after the free allowance. Rates checked ${WA_CHECKED}.`,
@@ -100,6 +104,7 @@ export const TOOLS: Tool[] = [
   {
     slug: 'automation-savings-calculator', wave: 1, kind: 'calculator',
     name: 'Automation savings calculator',
+    blurb: 'Hours and rupees a repeated task costs each month, and what automating it returns.',
     title: 'Automation Savings Calculator: Hours and Money a Task Costs Each Month',
     h1: 'Automation savings calculator',
     description: 'Work out how many hours a repeated task takes each month, what that time costs, and how much of it automation would return. Uses only the figures you enter.',
@@ -124,6 +129,7 @@ export const TOOLS: Tool[] = [
   {
     slug: 'voice-ai-companies-india', wave: 1, kind: 'directory',
     name: 'Voice AI companies in India',
+    blurb: '19 voice AI, AI calling and call centre software companies, with a source for every fact.',
     title: 'Voice AI and AI Calling Companies in India: Directory',
     h1: 'Voice AI and AI calling companies in India',
     description: 'A directory of voice AI, AI calling and call centre software companies serving Indian businesses, with what each one offers, languages and published pricing where the company states it, and a source link for every entry.',

@@ -4,7 +4,7 @@ import Crumbs, { crumbSchema, type Crumb } from '@/components/Crumbs';
 import TalkCard from '@/components/TalkCard';
 import ChatButton from '@/components/ChatButton';
 import { APERTURE, guideBySlug, canonical } from '@/lib/guides';
-import { BOOKING_URL, SITE_URL, abs } from '@/lib/site';
+import { BOOKING_URL, COMPANY_LINKEDIN, SITE_URL, abs } from '@/lib/site';
 
 export type Faq = { q: string; a: string };
 export type RelLink = { label: string; href: string };
@@ -46,7 +46,7 @@ export default function ResourcePage(p: {
         <p className="doc-sub">{p.answer}</p>
         <div className="doc-meta">
           <img src={APERTURE.author.photo} alt={APERTURE.author.name} width={44} height={44} />
-          <p><Link href="/team/atharva-singh"><b>{APERTURE.author.name}</b></Link>, {APERTURE.author.role} · <a href={APERTURE.author.linkedin} target="_blank" rel="noopener me">LinkedIn</a><br />Last checked {p.checked}.</p>
+          <p><Link href="/team/atharva-singh"><b>{APERTURE.author.name}</b></Link>, {APERTURE.author.role} · <a href={COMPANY_LINKEDIN} target="_blank" rel="noopener">Aperture Studio on LinkedIn</a><br />Last checked {p.checked}.</p>
         </div>
       </header>
       <div className="doc-grid">
