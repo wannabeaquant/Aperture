@@ -77,8 +77,8 @@ export function CallingCost() {
 /** AI against people for the same calling volume. All team inputs are the user's own figures. */
 export function AiVsHuman() {
   const [agents, setAgents] = useState('20');
-  const [cost, setCost] = useState('25000');
-  const [talk, setTalk] = useState('240');
+  const [cost, setCost] = useState('30000');
+  const [talk, setTalk] = useState('180');
   const [days, setDays] = useState('26');
   const [share, setShare] = useState('40');
   const [rate, setRate] = useState(VOICE_RATES[0].id);
@@ -88,7 +88,7 @@ export function AiVsHuman() {
   const perMinTeam = teamMinutes ? teamMonth / teamMinutes : 0;
   const aiRate = rate === 'custom' ? num(custom) : VOICE_RATES.find((r) => r.id === rate)!.inr;
   const moved = teamMinutes * Math.min(num(share), 100) / 100;
-  const aiCost = moved * aiRate * (1 + GST);
+  const aiCost = moved * aiRate;
   const teamCostMoved = moved * perMinTeam;
   return (
     <div className="calc">
@@ -105,9 +105,12 @@ export function AiVsHuman() {
       <Out rows={[
         ['Your team’s cost per talk minute', inr(perMinTeam, 2)],
         ['Minutes moved to AI each month', Math.round(moved).toLocaleString('en-IN')],
+        ['AI rate per talk minute', inr(aiRate, 2)],
         ['Team cost of those minutes', inr(teamCostMoved)],
-        ['AI cost of those minutes, with GST', inr(aiCost)],
-        [teamCostMoved >= aiCost ? 'AI saves a month' : 'AI costs more a month', inr(Math.abs(teamCostMoved - aiCost)), true],
+        ['AI cost of those minutes', inr(aiCost)],
+        ...(teamCostMoved >= aiCost
+          ? [['Saving a year with AI', inr((teamCostMoved - aiCost) * 12)], ['Saving a month with AI', inr(teamCostMoved - aiCost), true]] as [string, string, boolean?][]
+          : [['Difference a month at these figures', inr(aiCost - teamCostMoved), true]] as [string, string, boolean?][]),
       ]} />
     </div>
   );

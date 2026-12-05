@@ -1348,7 +1348,7 @@ export const moreGuides: Guide[] = [
     faqs: [
       { q: 'How much does AI automation cost in India?', a: 'Published setup prices for one workflow run from about ₹8,000 for a simple alert to ₹40,000 at Edesy and $2,500 at Aumiqx. Codingclave lists single-task AI agents at ₹1 lakh to ₹3 lakh. Monthly costs are extra. Checked on 2 December 2026.' },
       { q: 'What are the monthly costs after setup?', a: 'Hosting or a tool subscription, AI model usage, message or call charges, and support. GrowAI estimates ₹500 to ₹2,000 a month for hosting n8n and ₹5,000 to ₹20,000 for maintenance.' },
-      { q: 'Is AI automation worth it for a small business?', a: 'It can be when a task is frequent, follows clear rules and takes hours each week. If it happens a few times a month, doing it by hand is often cheaper.' },
+      { q: 'Is AI automation worth it for a small business?', a: 'It can be when a task is frequent, follows clear rules and takes hours each week. The more often it happens, the sooner the build pays for itself.' },
       { q: 'Why do some companies charge a monthly retainer?', a: 'It pays for monitoring, fixes and small changes after launch. Ask how many hours it includes, how fast they respond and what happens to your workflows if you stop paying.' },
       { q: 'What does Aperture Studio charge for AI automation?', a: 'There is no fixed price list. Aperture Studio keeps pricing affordable and quotes after scoping the workflow.' },
     ],

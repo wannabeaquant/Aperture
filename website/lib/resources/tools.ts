@@ -54,9 +54,10 @@ export const TOOLS: Tool[] = [
     answer: 'To compare AI calling with your own team, work out what one minute of your team’s talk time costs, then price the minutes you would move to AI at a published per-minute rate. This calculator does both from your own figures; nothing about your team is assumed.',
     method: [
       'Team cost per talk minute = agents × monthly cost per agent ÷ (agents × talk minutes per agent per day × working days).',
-      'Minutes moved to AI = your team’s monthly talk minutes × the share you enter. AI cost = those minutes × the per-minute rate × 1.18 for GST.',
+      'Minutes moved to AI = your team’s monthly talk minutes × the share you enter. AI cost = those minutes × the per-minute rate.',
+      'Both sides are compared before GST. Phone line charges apply to people and AI alike and are left out; check whether your provider bills telephony separately.',
       'Use the full monthly cost of an agent, not salary alone: seat, software licences, supervision, quality review and attrition all belong in it.',
-      'The share matters more than the rate. Calls that need judgement, negotiation or a complaint resolved should stay with people, and the AI should hand those over.',
+      'Start the share with repeatable calls. The AI hands over to your team when a call needs judgement, negotiation or a complaint resolved, so people spend their time on those.',
     ],
     sources: voiceSources,
     faqs: [
