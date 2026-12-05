@@ -10,6 +10,46 @@ const NOV29 = { iso: '2026-11-29', label: '29 November 2026' };
 const NOV30 = { iso: '2026-11-30', label: '30 November 2026' };
 
 export const guideDepth: Record<string, Depth> = {
+  // ───────────────────────────── WHATSAPP PLATFORM PRICING COMPARISON
+  'wati-vs-aisensy-vs-interakt-vs-gallabox': {
+    updated: { iso: '2026-12-06', label: '6 December 2026' },
+    sections: [
+      {
+        h: 'Which plans cost what?',
+        p: ['Entry-level paid plans for WhatsApp, from each pricing page on 6 December 2026.'],
+        table: {
+          head: ['Platform', 'Entry paid plan', 'Users included', 'Message rates', 'Chatbot or AI charges'],
+          rows: [
+            ['AiSensy', 'Basic ₹1,500 a month', '1 owner and 5 agents; extra ₹750', 'Own rates: marketing ₹1.09', 'Flows ₹2,500, AI agent ₹1,350 a month'],
+            ['Interakt', 'Starter ₹3,499 a quarter plus taxes', 'Unlimited, owner role only', 'Own rates: marketing ₹0.970', 'No chatbot flows'],
+            ['WATI', 'Growth ₹2,699, billed quarterly', '3', 'Charged separately', 'AI agent and credits included with limits'],
+            ['Interakt', 'Growth ₹2,799 a month plus taxes', 'Unlimited', 'Own rates: marketing ₹0.958', 'Linear flows included; AI agent add-on ₹3,000'],
+            ['Gallabox', 'Basic ₹2,999, billed quarterly', '3', 'Charged separately', '500 AI credits a month'],
+            ['Gupshup', '₹0 platform fee', 'Check with Gupshup', 'Charged separately, plus GST', '1,000 AI messages free, then ₹1'],
+          ],
+        },
+      },
+      {
+        h: 'What does a month of 12,000 messages cost?',
+        p: ['Take one number sending 5,000 marketing and 3,000 utility messages and 4,000 service replies, of which the first 1,000 are free. The totals use each platform’s published rates, before taxes.'],
+        table: {
+          head: ['Route', 'Plan fee', 'Messages', 'Total'],
+          rows: [
+            ['Meta’s rates alone, for reference', 'None', '₹5,005.50', '₹5,005.50'],
+            ['Interakt Starter, billed quarterly', 'about ₹1,166', '₹5,717', 'about ₹6,883'],
+            ['AiSensy Basic', '₹1,500', '₹6,320', '₹7,820'],
+            ['Interakt Growth', '₹2,799', '₹5,624', '₹8,423'],
+          ],
+        },
+        after: [
+          'AiSensy’s total is without chatbot flows or the AI agent. Adding flows brings it to ₹10,320. Interakt’s Growth plan includes linear chatbot flows, and its Starter plan does not include them.',
+          'Meta’s rates alone are not a plan you can buy from these platforms. They show how much of each bill is the message charge itself.',
+        ],
+      },
+    ],
+    faqs: [],
+  },
+
   // ───────────────────────────── WHATSAPP
   'best-whatsapp-chatbot-providers-india': {
     updated: NOV30,

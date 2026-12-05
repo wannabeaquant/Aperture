@@ -108,6 +108,7 @@ export const TOOLS: Tool[] = [
       { q: 'Does this include the platform fee?', a: 'No. This is Meta’s charge only. Add the monthly plan of the platform you use, or the hosting cost of a custom build.' },
     ],
     related: [
+      { label: 'WATI, AiSensy, Interakt and Gallabox pricing', href: '/guides/wati-vs-aisensy-vs-interakt-vs-gallabox' },
       { label: 'WhatsApp chatbot cost in India', href: '/guides/whatsapp-chatbot-cost-india' },
       { label: 'WhatsApp chatbot development', href: '/services/whatsapp-chatbot-development' },
       { label: 'Best WhatsApp chatbot providers in India', href: 'https://apertureautomates.com/best-whatsapp-chatbot-providers-india' },
@@ -330,6 +331,7 @@ export const TOOLS: Tool[] = [
     ],
     related: [
       { label: 'WhatsApp API cost calculator', href: '/tools/whatsapp-api-cost-calculator' },
+      { label: 'WATI, AiSensy, Interakt and Gallabox pricing', href: '/guides/wati-vs-aisensy-vs-interakt-vs-gallabox' },
       { label: 'WhatsApp chatbot price in India', href: '/guides/whatsapp-chatbot-cost-india' },
       { label: 'WhatsApp chatbot development', href: '/services/whatsapp-chatbot-development' },
     ],
