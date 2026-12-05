@@ -14,9 +14,9 @@ export default function Footer() {
   return (
     <footer className="foot">
       <div style={{ background: 'var(--w)' }}><Tape rev /></div>
-      <div style={{ padding: '72px var(--pad) 28px' }}>
-        <Fit className="big" max={170} lines={['"BRING US THE', 'MESSY BIT"']} now />
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '32px 80px', marginTop: 56 }}>
+      <div className="foot-body">
+        <Fit className="big" max={120} lines={['"BRING US THE MESSY BIT"']} now />
+        <div className="foot-people">
           {founders.map((f) => (
             <div key={f.name}>
               <p className="mono" style={{ opacity: 0.55, marginBottom: 8 }}>{f.name}</p>
@@ -27,21 +27,21 @@ export default function Footer() {
               </div>
             </div>
           ))}
-        </div>
-        <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 20, marginTop: 72, paddingTop: 20, borderTop: '2px solid rgba(255,255,255,.2)' }}>
-          <span className="brand"><span className="markimg" style={{ width: 24, height: 24 }} />Aperture Studio</span>
-          <nav className="mono" style={{ display: 'flex', gap: 24, flexWrap: 'wrap' }}><Link href="/work">Work</Link><Link href="/services">Services</Link><Link href="/locations">Locations</Link><Link href="/guides">Guides</Link><Link href="/studio">Studio</Link><Link href="/contact">Contact</Link><Link href="/project-data">Project data</Link><Link href="/privacy">Privacy</Link></nav>
-          <span className="mono" style={{ opacity: 0.55 }}>aperturecm.in</span>
-        </div>
-        <div className="foot-cols">
-          <div>
+          <div className="foot-office">
             <p className="mono foot-h">Contact</p>
             <p>Aperture Studio · {ADDRESS_LINE}</p>
             <p><a href="tel:+919990052074">+91 99900 52074</a> · <a href="tel:+919368322072">+91 93683 22072</a></p>
             <p><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
             <p><a href={BOOKING_URL} target="_blank" rel="noreferrer">Book a call <Arr d="ne" /></a></p>
           </div>
-          <nav aria-label="Services">
+        </div>
+        <div className="foot-bar">
+          <span className="brand"><span className="markimg" style={{ width: 24, height: 24 }} />Aperture Studio</span>
+          <nav className="mono foot-nav"><Link href="/work">Work</Link><Link href="/services">Services</Link><Link href="/locations">Locations</Link><Link href="/guides">Guides</Link><Link href="/studio">Studio</Link><Link href="/contact">Contact</Link><Link href="/project-data">Project data</Link><Link href="/privacy">Privacy</Link></nav>
+          <span className="mono foot-dim">aperturecm.in</span>
+        </div>
+        <div className="foot-cols">
+          <nav aria-label="Services" className="foot-services">
             <p className="mono foot-h">Services</p>
             <ul>{landings.filter((l) => !isLocation(l)).map((l) => <li key={l.slug}><Link href={`/services/${l.slug}`}>{l.title}</Link></li>)}</ul>
           </nav>
@@ -56,13 +56,13 @@ export default function Footer() {
               <li><Link href="/guides">All guides</Link></li>
             </ul>
           </nav>
-          <div>
-            <p className="mono foot-h">Studio</p>
-            <p>Founded 2025 by Atharva Singh and Sanidhya Shishodia · Team of 2</p>
-            <p>Built with {stack.join(' · ')}</p>
-            <p>Reviews and profiles: <a href="https://clutch.co/profile/aperture-studios-0" target="_blank" rel="noreferrer">Clutch</a> · <a href="https://www.goodfirms.co/company/aperture" target="_blank" rel="noreferrer">GoodFirms</a> · <a href="https://www.designrush.com/agency/profile/aperture" target="_blank" rel="noreferrer">DesignRush</a> · <a href="https://www.youtube.com/@aperturecm" target="_blank" rel="noreferrer">YouTube</a> · <a href="https://www.linkedin.com/company/aprtr-ai/" target="_blank" rel="noreferrer">LinkedIn</a></p>
-            <p>{`© ${new Date().getFullYear()} Aperture Studio`}</p>
-          </div>
+        </div>
+        <div className="foot-studio">
+          <p className="mono foot-h">Studio</p>
+          <p>Founded 2025 by Atharva Singh and Sanidhya Shishodia · Team of 2</p>
+          <p>Built with {stack.join(' · ')}</p>
+          <p>Reviews and profiles: <a href="https://clutch.co/profile/aperture-studios-0" target="_blank" rel="noreferrer">Clutch</a> · <a href="https://www.goodfirms.co/company/aperture" target="_blank" rel="noreferrer">GoodFirms</a> · <a href="https://www.designrush.com/agency/profile/aperture" target="_blank" rel="noreferrer">DesignRush</a> · <a href="https://www.youtube.com/@aperturecm" target="_blank" rel="noreferrer">YouTube</a> · <a href="https://www.linkedin.com/company/aprtr-ai/" target="_blank" rel="noreferrer">LinkedIn</a></p>
+          <p>{`© ${new Date().getFullYear()} Aperture Studio`}</p>
         </div>
       </div>
     </footer>
