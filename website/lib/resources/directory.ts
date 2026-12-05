@@ -41,6 +41,12 @@ export function directory(): DirEntry[] {
       by.set(name, e);
     }
   }
+  // Listed from Rasen's own site and docs; it publishes no pricing, languages or head office.
+  by.set('Rasen AI', {
+    name: 'Rasen AI', url: 'https://rasen.ai', type: 'Voice AI platform',
+    offers: ['Voice agents that are evaluated on production calls and improved from them, with an API for agents, calls, transcripts, recordings and outbound campaigns, and carrier or SIP telephony connections. Its site says it is opening early access to a small number of teams.'],
+    sources: [{ label: 'rasen.ai', url: 'https://rasen.ai/' }, { label: 'docs.rasen.ai', url: 'https://docs.rasen.ai/' }], guides: [],
+  });
   const list = [...by.values()].sort((a, b) => TYPES.indexOf(a.type) - TYPES.indexOf(b.type) || a.name.localeCompare(b.name));
   list.push({
     name: 'Aperture Studio', url: APERTURE.url, type: 'Custom builder', hq: 'Gurugram',

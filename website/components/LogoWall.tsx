@@ -10,6 +10,7 @@ export default function LogoWall() {
           {c.wordmark === 'aigtm' ? <span className="aigtm" aria-label={c.name}><b>AIGTM</b><i>Channel</i></span> : c.logo ? (<span className="lg-pair"><img src={c.logo} alt={c.name} loading="lazy" className={c.logoClass} />{c.logoText && <b className="lg-text">{c.logoText}</b>}</span>) : <span className="wordmark">{c.name}</span>}
         </Link>
       ))}
+      <a href="https://rasen.ai" target="_blank" rel="noopener" data-cur="OPEN" aria-label="Rasen AI"><span className="wordmark">Rasen AI</span></a>
     </div>
   );
 }
