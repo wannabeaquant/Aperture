@@ -62,7 +62,7 @@ export function navMenus(): Record<string, NavMenu> {
     },
     '/guides': {
       cols: [
-        ...(tools.length ? [{ head: 'Free tools', items: tools.map((t) => ({ label: t.name, href: `/tools/${t.slug}` })) }] : []),
+        ...(tools.length ? [{ head: 'Free tools', items: tools.slice(0, 5).map((t) => ({ label: t.name, href: `/tools/${t.slug}` })) }] : []),
         { head: 'Companies compared', items: compared.slice(0, 5).map((g) => ({ label: guideLabel(g.h1), href: canonical(g) })) },
         { head: 'Costs and alternatives', items: costs.slice(0, 5).map((g) => ({ label: guideLabel(g.h1), href: canonical(g) })) },
       ],

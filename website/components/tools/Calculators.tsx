@@ -174,7 +174,183 @@ export function AutomationSavings() {
   );
 }
 
-const MAP: Record<string, () => React.JSX.Element> = { 'ai-calling-cost-calculator': CallingCost, 'ai-vs-human-calling-cost': AiVsHuman, 'whatsapp-api-cost-calculator': WhatsAppCost, 'automation-savings-calculator': AutomationSavings };
+const pct = (s: string) => Math.min(num(s), 100) / 100;
+const n0 = (n: number) => Math.round(n).toLocaleString('en-IN');
+
+/** Cash on delivery orders that come back, and what confirming them before dispatch is worth. */
+export function CodRto() {
+  const [orders, setOrders] = useState('3000');
+  const [cod, setCod] = useState('60');
+  const [rto, setRto] = useState('25');
+  const [cost, setCost] = useState('150');
+  const [cut, setCut] = useState('20');
+  const [how, setHow] = useState('whatsapp');
+  const [mins, setMins] = useState('1');
+  const codOrders = num(orders) * pct(cod);
+  const returns = codOrders * pct(rto);
+  const avoided = returns * pct(cut);
+  const confirm = how === 'whatsapp' ? codOrders * WA_RATES.utility : codOrders * num(mins) * VOICE_RATES[0].inr;
+  const net = avoided * num(cost) - confirm;
+  return (
+    <div className="calc">
+      <div className="calc-ins">
+        <p className="calc-note">The values are examples. Replace them with your own order data.</p>
+        <Field label="Orders a month" value={orders} set={setOrders} />
+        <Field label="Share paid cash on delivery" value={cod} set={setCod} unit="%" />
+        <Field label="Cash on delivery orders returned to origin" value={rto} set={setRto} unit="%" />
+        <Field label="Cost of one returned order" value={cost} set={setCost} unit="₹" hint="Shipping both ways, packing, handling and damaged stock." />
+        <Field label="Share of returns you expect confirmation to prevent" value={cut} set={setCut} unit="%" hint="Your assumption. Measure it on a sample of orders before relying on it." />
+        <label className="calc-f"><span>How orders are confirmed</span><select value={how} onChange={(e) => setHow(e.target.value)}>
+          <option value="whatsapp">WhatsApp utility message, ₹{WA_RATES.utility} each</option>
+          <option value="call">AI call, ₹{VOICE_RATES[0].inr} a minute ({VOICE_RATES[0].name})</option>
+        </select></label>
+        {how === 'call' && <Field label="Length of a confirmation call" value={mins} set={setMins} unit="minutes" />}
+      </div>
+      <Out rows={[
+        ['Returned orders a month', n0(returns)],
+        ['What those returns cost a month', inr(returns * num(cost))],
+        ['Returns prevented', n0(avoided)],
+        ['Confirmation charges a month', inr(confirm)],
+        [net >= 0 ? 'Net saving a month' : 'Net extra cost a month', inr(Math.abs(net)), true],
+      ]} />
+    </div>
+  );
+}
+
+/** Revenue that goes with calls nobody answers and nobody returns. */
+export function MissedCalls() {
+  const [missed, setMissed] = useState('50');
+  const [fresh, setFresh] = useState('60');
+  const [lost, setLost] = useState('50');
+  const [win, setWin] = useState('20');
+  const [value, setValue] = useState('5000');
+  const calls = num(missed) * 52 / 12;
+  const gone = calls * pct(fresh) * pct(lost);
+  const sales = gone * pct(win);
+  return (
+    <div className="calc">
+      <div className="calc-ins">
+        <p className="calc-note">The values are examples. Your phone or telephony report shows the real number of missed calls.</p>
+        <Field label="Missed calls a week" value={missed} set={setMissed} />
+        <Field label="Share that are new enquiries" value={fresh} set={setFresh} unit="%" />
+        <Field label="Share of those you never reach again" value={lost} set={setLost} unit="%" />
+        <Field label="Share of enquiries that become customers" value={win} set={setWin} unit="%" />
+        <Field label="Value of one new customer" value={value} set={setValue} unit="₹" />
+      </div>
+      <Out rows={[
+        ['Missed calls a month', n0(calls)],
+        ['New enquiries never reached', n0(gone)],
+        ['Customers lost a month', sales.toFixed(1)],
+        ['Revenue lost a month', inr(sales * num(value))],
+        ['Revenue lost a year', inr(sales * num(value) * 12), true],
+      ]} />
+    </div>
+  );
+}
+
+/** Agent time that goes into dials nobody answers. */
+export function DiallingTime() {
+  const [agents, setAgents] = useState('10');
+  const [dials, setDials] = useState('150');
+  const [connect, setConnect] = useState('35');
+  const [secs, setSecs] = useState('40');
+  const [hours, setHours] = useState('8');
+  const [days, setDays] = useState('26');
+  const [cost, setCost] = useState('25000');
+  const perDay = num(dials) * (1 - pct(connect)) * num(secs) / 60;
+  const share = num(hours) ? Math.min(perDay / (num(hours) * 60), 1) : 0;
+  return (
+    <div className="calc">
+      <div className="calc-ins">
+        <p className="calc-note">The values are examples. Your dialer report gives dials, connect rate and ring time.</p>
+        <Field label="Calling agents" value={agents} set={setAgents} />
+        <Field label="Dials per agent per day" value={dials} set={setDials} />
+        <Field label="Share of dials that connect" value={connect} set={setConnect} unit="%" />
+        <Field label="Time spent on a dial that does not connect" value={secs} set={setSecs} unit="seconds" hint="Dialling, ringing and noting the result." />
+        <Field label="Working hours a day" value={hours} set={setHours} />
+        <Field label="Working days a month" value={days} set={setDays} />
+        <Field label="Monthly cost per agent" value={cost} set={setCost} unit="₹" />
+      </div>
+      <Out rows={[
+        ['Minutes per agent per day on unanswered dials', n0(perDay)],
+        ['Share of the working day', `${(share * 100).toFixed(1)}%`],
+        ['Team hours a month', n0(perDay * num(agents) * num(days) / 60)],
+        ['Team cost of that time a month', inr(share * num(agents) * num(cost)), true],
+      ]} />
+    </div>
+  );
+}
+
+/** How many calls a manual quality team can review, and what reviewing all of them would take. */
+export function QaCoverage() {
+  const [calls, setCalls] = useState('20000');
+  const [share, setShare] = useState('2');
+  const [review, setReview] = useState('10');
+  const [hours, setHours] = useState('160');
+  const [cost, setCost] = useState('35000');
+  const reviewed = num(calls) * pct(share);
+  const all = num(calls) * num(review) / 60;
+  const people = num(hours) ? all / num(hours) : 0;
+  return (
+    <div className="calc">
+      <div className="calc-ins">
+        <p className="calc-note">The values are examples. Replace them with your floor’s figures.</p>
+        <Field label="Connected calls a month" value={calls} set={setCalls} />
+        <Field label="Share reviewed today" value={share} set={setShare} unit="%" />
+        <Field label="Time to listen to and score one call" value={review} set={setReview} unit="minutes" />
+        <Field label="Review hours per reviewer a month" value={hours} set={setHours} />
+        <Field label="Monthly cost per reviewer" value={cost} set={setCost} unit="₹" />
+      </div>
+      <Out rows={[
+        ['Calls reviewed a month', n0(reviewed)],
+        ['Calls nobody reviews', n0(Math.max(0, num(calls) - reviewed))],
+        ['Review hours used today', n0(reviewed * num(review) / 60)],
+        ['Review hours to score every call', n0(all)],
+        ['Reviewers needed to score every call', people.toFixed(1)],
+        ['Their cost a month', inr(people * num(cost)), true],
+      ]} />
+    </div>
+  );
+}
+
+/** A per-minute platform against running voice AI on your own servers. */
+export function SelfHostBreakEven() {
+  const [mins, setMins] = useState('100000');
+  const [rate, setRate] = useState(VOICE_RATES[0].id);
+  const [custom, setCustom] = useState('');
+  const [fixed, setFixed] = useState('150000');
+  const [vary, setVary] = useState('1');
+  const [build, setBuild] = useState('600000');
+  const perMin = rate === 'custom' ? num(custom) : VOICE_RATES.find((r) => r.id === rate)!.inr;
+  const platform = num(mins) * perMin;
+  const own = num(fixed) + num(mins) * num(vary);
+  const saving = platform - own;
+  const margin = perMin - num(vary);
+  return (
+    <div className="calc">
+      <div className="calc-ins">
+        <p className="calc-note">The self-hosted values are examples, not a quote. Replace them with figures from whoever would run your servers.</p>
+        <Field label="Connected minutes a month" value={mins} set={setMins} />
+        <label className="calc-f"><span>Platform per-minute rate</span><select value={rate} onChange={(e) => setRate(e.target.value)}>{ratesOptions}</select></label>
+        {rate === 'custom' && <Field label="Your rate" value={custom} set={setCustom} unit="₹ a minute" />}
+        <Field label="Self-hosted fixed cost a month" value={fixed} set={setFixed} unit="₹" hint="Servers or GPUs, monitoring and the people who maintain it." />
+        <Field label="Self-hosted cost per minute" value={vary} set={setVary} unit="₹" hint="Telephony and any model or speech service you still pay for by use." />
+        <Field label="One-time build cost" value={build} set={setBuild} unit="₹" />
+      </div>
+      <Out rows={[
+        ['Platform cost a month', inr(platform)],
+        ['Self-hosted running cost a month', inr(own)],
+        ['Minutes a month where running costs are equal', margin > 0 ? Math.ceil(num(fixed) / margin).toLocaleString('en-IN') : 'Not reached'],
+        ['Difference a month', `${inr(Math.abs(saving))} ${saving >= 0 ? 'lower self-hosted' : 'lower on the platform'}`],
+        ['Months to recover the build cost', saving > 0 ? (num(build) / saving).toFixed(1) : 'Not recovered', true],
+      ]} />
+    </div>
+  );
+}
+
+const MAP: Record<string, () => React.JSX.Element> = { 'ai-calling-cost-calculator': CallingCost, 'ai-vs-human-calling-cost': AiVsHuman, 'whatsapp-api-cost-calculator': WhatsAppCost, 'automation-savings-calculator': AutomationSavings,
+  'cod-rto-cost-calculator': CodRto, 'missed-call-cost-calculator': MissedCalls, 'telecaller-dialling-time-calculator': DiallingTime,
+  'call-quality-coverage-calculator': QaCoverage, 'self-hosted-voice-ai-cost-calculator': SelfHostBreakEven };
 
 /** Renders the calculator for a tool page by slug. */
 export default function Calculator({ slug }: { slug: string }) {

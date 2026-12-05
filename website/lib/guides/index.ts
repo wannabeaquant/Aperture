@@ -317,9 +317,9 @@ export const guides: Guide[] = [...baseGuides, ...moreGuides];
 export const byHostPath = (host: string, path: string) =>
   guides.find((g) => g.host === host.replace(/^www\./, '') && g.path === path);
 export const byHost = (host: string) => guides.filter((g) => g.host === host.replace(/^www\./, ''));
-/** Guides that stay on their old domain until their change lock ends; they move to /guides on 1 Jan 2027.
+/** Guides still served on their old domain. Empty since 6 Dec 2026, when the change locks were removed.
  *  Keep this list identical in aperture-guides/lib/guides.ts (that project serves them and redirects the rest). */
-export const MOVE_LATER = new Set(['best-n8n-agencies-india', 'best-whatsapp-chatbot-providers-india', 'best-ai-agencies-india']);
+export const MOVE_LATER = new Set<string>([]);
 export const moved = (g: Guide) => !MOVE_LATER.has(g.slug);
 export const GUIDES_URL = 'https://www.aperturecm.in/guides';
 export const oldUrl = (g: Guide) => `https://${g.host}${g.path === '/' ? '' : g.path}`;
@@ -331,8 +331,8 @@ export const guideHref = (href: string) => {
   return g ? canonical(g) : href;
 };
 
-/** Guides under the 28-day change freeze (aperture-growth engine/changes.py, decided 2 Dec 2026): unchanged until 31 Dec 2026. */
-export const FROZEN = new Set(['best-n8n-agencies-india']);
+/** Guides shown without the named author. None since 6 Dec 2026. */
+export const FROZEN = new Set<string>([]);
 
 /** Schema.org author list: the lead author with photo and LinkedIn, then the co-founder. */
 export const authorSchema = () => [

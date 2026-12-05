@@ -7,7 +7,7 @@ import { abs } from '@/lib/site';
 import Cards from '@/components/Cards';
 
 const TITLE = 'Free Tools: AI Calling, WhatsApp and Automation Cost Calculators';
-const DESC = 'Free calculators for AI calling cost, AI against human calling cost, WhatsApp Business API charges and automation savings in India, plus a directory of voice AI companies. Built on published prices with sources.';
+const DESC = 'Free calculators for AI calling, WhatsApp charges, COD returns, missed calls, call quality review and automation savings in India, plus company directories with sources.';
 const trail = [{ name: 'Free tools', href: '/tools' }];
 
 export const metadata: Metadata = { title: TITLE, description: DESC, alternates: { canonical: '/tools' } };
@@ -25,7 +25,7 @@ export default function Tools() {
       <Crumbs items={trail} />
       <header className="doc-hero">
         <h1 className="doc-h1">Free tools</h1>
-        <p className="doc-sub">Calculators and reference lists for planning AI calling, WhatsApp and automation work in India. Outside prices come from each provider’s own pricing page, linked on every tool. Nothing to sign up for.</p>
+        <p className="doc-sub">Calculators and reference lists for planning calling, WhatsApp and automation work in India. Where a tool uses an outside price, it comes from that provider’s own pricing page, linked on the tool. Nothing to sign up for.</p>
       </header>
       <Cards items={live.map((t) => ({ href: `/tools/${t.slug}`, label: t.kind === 'calculator' ? 'Calculator' : 'Directory', title: t.h1, blurb: t.blurb, go: t.kind === 'calculator' ? 'Open calculator' : 'Open directory', wide: t.kind === 'directory' }))} cols={4} />
     </>
