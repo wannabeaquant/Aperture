@@ -61,7 +61,6 @@ const person = (p: (typeof people)[number]): Node => ({
   knowsAbout: topics,
   url: abs(p.page),
   ...(p.photo ? { image: abs(p.photo) } : {}),
-  ...(p.linkedin ? { sameAs: [p.linkedin] } : {}),
 });
 
 const website = (): Node => ({

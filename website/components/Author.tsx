@@ -8,7 +8,7 @@ export default function Author({ updated }: { updated?: string }) {
       {AUTHOR.photo && <img src={AUTHOR.photo} alt={AUTHOR.name} width={72} height={72} loading="lazy" />}
       <p>
         Written by <Link className="ulink" href={AUTHOR.page}>{AUTHOR.name}</Link>, co-founder of Aperture Studio.
-        {AUTHOR.linkedin && <> <a className="ulink" href={AUTHOR.linkedin} target="_blank" rel="noopener me">LinkedIn</a>.</>}
+        {AUTHOR.linkedin && <> <a className="ulink" href={AUTHOR.linkedin} target="_blank" rel="noopener">LinkedIn</a>.</>}
         {updated && <> Last updated {updated}.</>}
       </p>
     </section>

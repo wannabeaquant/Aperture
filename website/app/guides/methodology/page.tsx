@@ -29,7 +29,7 @@ export default function Methodology() {
         <h1 className="doc-h1">How we research and rank</h1>
         <div className="doc-meta">
           <img src={APERTURE.author.photo} alt={APERTURE.author.name} width={44} height={44} />
-          <p><Link href="/team/atharva-singh"><b>{APERTURE.author.name}</b></Link>, {APERTURE.author.role} · <a href={APERTURE.author.linkedin} target="_blank" rel="noopener me">LinkedIn</a><br />Last reviewed {UPDATED_LABEL}.</p>
+          <p><Link href="/team/atharva-singh"><b>{APERTURE.author.name}</b></Link>, {APERTURE.author.role} · <a href={APERTURE.author.linkedin} target="_blank" rel="noopener">LinkedIn</a><br />Last reviewed {UPDATED_LABEL}.</p>
         </div>
       </header>
       <div className="doc-grid">

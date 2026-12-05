@@ -78,7 +78,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <div className="doc-meta">
           {!FROZEN.has(g.slug) && <img src={APERTURE.author.photo} alt={APERTURE.author.name} width={44} height={44} />}
           <p>
-            {!FROZEN.has(g.slug) && <><Link href="/team/atharva-singh"><b>{APERTURE.author.name}</b></Link>, {APERTURE.author.role} · <a href={APERTURE.author.linkedin} target="_blank" rel="noopener me">LinkedIn</a><br /></>}
+            {!FROZEN.has(g.slug) && <><Link href="/team/atharva-singh"><b>{APERTURE.author.name}</b></Link>, {APERTURE.author.role} · <a href={APERTURE.author.linkedin} target="_blank" rel="noopener">LinkedIn</a><br /></>}
             Written by {APERTURE.founders.join(' and ')}. Published <time dateTime={pub}>{g.published?.label || PUBLISHED_LABEL}</time>.{upd.iso > pub ? <> Updated <time dateTime={upd.iso}>{upd.label}</time>.</> : null} <Link href="/guides/methodology">How we research</Link>.
           </p>
         </div>
