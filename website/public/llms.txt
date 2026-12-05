@@ -7,6 +7,7 @@
 - [Work](https://www.aperturecm.in/work): client projects across AI, finance, education, property, interiors and operations.
 - [Locations](https://www.aperturecm.in/locations): pages for Gurugram, Mumbai, Bengaluru, Delhi, Noida and business areas in each.
 - [Guides](https://www.aperturecm.in/guides): buyer's guides comparing AI automation, AI agent, voice agent and chatbot providers in India, cost guides and alternatives. Aperture Studio is one of the companies compared; every other company's facts come from its own site, with the source linked.
+- [Free tools](https://www.aperturecm.in/tools): AI calling cost calculator, AI against human calling cost, WhatsApp Business API cost calculator (Meta's India rates), automation savings calculator, and a directory of voice AI and AI calling companies in India with a source for every entry.
 - [Studio](https://www.aperturecm.in/studio): the founders and how a project runs.
 - [Contact](https://www.aperturecm.in/contact): WhatsApp, phone, email or a quick brief.
 

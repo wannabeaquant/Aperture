@@ -4,6 +4,10 @@ import { landings } from '@/lib/landing';
 import { abs } from '@/lib/site';
 import { guides, moved } from '@/lib/guides';
 import { updatedOf } from '@/lib/guides/guide-depth';
+import { TOOLS } from '@/lib/resources/tools';
+import { INDUSTRIES } from '@/lib/resources/industries';
+import { INTEGRATIONS } from '@/lib/resources/integrations';
+import { isLive, releasedOn } from '@/lib/resources/release';
 
 // Date each page's visible content last changed (from git, not styling or schema edits). Change a date only when that
 // page's content changes: Google and Bing ignore lastmod once it proves unreliable.
@@ -45,6 +49,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry('/guides', '2026-12-05'),
     entry('/guides/methodology', '2026-12-05'),
     ...guides.filter(moved).map((g) => entry(`/guides/${g.slug}`, updatedOf(g).iso)),
+    ...[['/tools', TOOLS], ['/industries', INDUSTRIES], ['/integrations', INTEGRATIONS]].flatMap(([base, items]) => {
+      const live = (items as { slug: string; wave: number }[]).filter(isLive);
+      if (!live.length) return [];
+      const first = releasedOn(live.reduce((a, b) => (a.wave < b.wave ? a : b)));
+      return [entry(base as string, first), ...live.map((x) => entry(`${base}/${x.slug}`, releasedOn(x)))];
+    }),
     ...landings.map((l) => entry(`/services/${l.slug}`, SERVICE_DATES[l.slug] ?? (l.place ? '2026-12-02' : SERVICE))),
   ];
 }

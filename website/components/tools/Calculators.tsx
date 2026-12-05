@@ -1,0 +1,180 @@
+'use client';
+import { useState } from 'react';
+import { VOICE_RATES, WA_RATES, WA_FREE_SERVICE, GST, inr } from '@/lib/resources/rates';
+
+const num = (s: string) => { const n = parseFloat(s.replace(/,/g, '')); return Number.isFinite(n) && n > 0 ? n : 0; };
+
+function Field({ label, value, set, unit, hint }: { label: string; value: string; set: (v: string) => void; unit?: string; hint?: string }) {
+  return (
+    <label className="calc-f">
+      <span>{label}</span>
+      <span className="calc-in"><input inputMode="decimal" aria-label={label} value={value} onChange={(e) => set(e.target.value)} />{unit && <em>{unit}</em>}</span>
+      {hint && <small>{hint}</small>}
+    </label>
+  );
+}
+
+function Gst({ on, set }: { on: boolean; set: (v: boolean) => void }) {
+  return <label className="calc-chk"><input type="checkbox" checked={on} onChange={(e) => set(e.target.checked)} /> Add GST at 18%</label>;
+}
+
+function Out({ rows }: { rows: [string, string, boolean?][] }) {
+  return (
+    <dl className="calc-out" aria-live="polite">
+      {rows.map(([k, v, big]) => <div key={k} className={big ? 'big' : ''}><dt>{k}</dt><dd>{v}</dd></div>)}
+    </dl>
+  );
+}
+
+const ratesOptions = (
+  <>
+    {VOICE_RATES.map((r) => <option key={r.id} value={r.id}>{r.name}, {r.plan}: ₹{r.inr} a minute</option>)}
+    <option value="custom">Another rate (enter it below)</option>
+  </>
+);
+
+/** AI calling cost: calls x connected minutes x a published per-minute rate. */
+export function CallingCost() {
+  const [calls, setCalls] = useState('3000');
+  const [mins, setMins] = useState('2');
+  const [rate, setRate] = useState(VOICE_RATES[0].id);
+  const [custom, setCustom] = useState('');
+  const [extra, setExtra] = useState('');
+  const [gst, setGst] = useState(true);
+  const minutes = num(calls) * num(mins);
+  const perMin = (rate === 'custom' ? num(custom) : VOICE_RATES.find((r) => r.id === rate)!.inr) + num(extra);
+  const tax = gst ? 1 + GST : 1;
+  const month = minutes * perMin * tax;
+  return (
+    <div className="calc">
+      <div className="calc-ins">
+        <Field label="Calls connected each month" value={calls} set={setCalls} />
+        <Field label="Average length of a connected call" value={mins} set={setMins} unit="minutes" />
+        <label className="calc-f"><span>Per-minute rate</span><select value={rate} onChange={(e) => setRate(e.target.value)}>{ratesOptions}</select></label>
+        {rate === 'custom' && <Field label="Your rate" value={custom} set={setCustom} unit="₹ a minute" />}
+        <Field label="Telephony, if billed separately" value={extra} set={setExtra} unit="₹ a minute" hint="Leave empty if the rate already includes the phone line." />
+        <Gst on={gst} set={setGst} />
+      </div>
+      <Out rows={[
+        ['Connected minutes a month', minutes.toLocaleString('en-IN')],
+        ['Cost per connected call', inr(num(mins) * perMin * tax, 2)],
+        ['AI calling cost a month', inr(month), true],
+      ]} />
+      <div className="doc-tbl calc-tbl">
+        <table>
+          <thead><tr><th>Provider and plan</th><th>Rate</th><th>Your month{gst ? ', with GST' : ''}</th></tr></thead>
+          <tbody>
+            {VOICE_RATES.map((r) => (
+              <tr key={r.id} className={r.id === rate ? 'top' : ''}><td>{r.name}, {r.plan}</td><td>₹{r.inr} a minute</td><td>{inr(minutes * (r.inr + num(extra)) * tax)}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+}
+
+/** AI against people for the same calling volume. All team inputs are the user's own figures. */
+export function AiVsHuman() {
+  const [agents, setAgents] = useState('20');
+  const [cost, setCost] = useState('25000');
+  const [talk, setTalk] = useState('240');
+  const [days, setDays] = useState('26');
+  const [share, setShare] = useState('40');
+  const [rate, setRate] = useState(VOICE_RATES[0].id);
+  const [custom, setCustom] = useState('');
+  const teamMonth = num(agents) * num(cost);
+  const teamMinutes = num(agents) * num(talk) * num(days);
+  const perMinTeam = teamMinutes ? teamMonth / teamMinutes : 0;
+  const aiRate = rate === 'custom' ? num(custom) : VOICE_RATES.find((r) => r.id === rate)!.inr;
+  const moved = teamMinutes * Math.min(num(share), 100) / 100;
+  const aiCost = moved * aiRate * (1 + GST);
+  const teamCostMoved = moved * perMinTeam;
+  return (
+    <div className="calc">
+      <div className="calc-ins">
+        <p className="calc-note">The first five values are examples. Replace them with your own team’s figures.</p>
+        <Field label="Calling agents" value={agents} set={setAgents} />
+        <Field label="Monthly cost per agent" value={cost} set={setCost} unit="₹" hint="Salary plus seat, software, supervision and other overhead." />
+        <Field label="Talk time per agent per day" value={talk} set={setTalk} unit="minutes" />
+        <Field label="Working days a month" value={days} set={setDays} />
+        <Field label="Share of minutes the AI would handle" value={share} set={setShare} unit="%" />
+        <label className="calc-f"><span>AI per-minute rate</span><select value={rate} onChange={(e) => setRate(e.target.value)}>{ratesOptions}</select></label>
+        {rate === 'custom' && <Field label="Your rate" value={custom} set={setCustom} unit="₹ a minute" />}
+      </div>
+      <Out rows={[
+        ['Your team’s cost per talk minute', inr(perMinTeam, 2)],
+        ['Minutes moved to AI each month', Math.round(moved).toLocaleString('en-IN')],
+        ['Team cost of those minutes', inr(teamCostMoved)],
+        ['AI cost of those minutes, with GST', inr(aiCost)],
+        [teamCostMoved >= aiCost ? 'AI saves a month' : 'AI costs more a month', inr(Math.abs(teamCostMoved - aiCost)), true],
+      ]} />
+    </div>
+  );
+}
+
+/** WhatsApp Business Platform message charges, using Meta's rates for India. */
+export function WhatsAppCost() {
+  const [mkt, setMkt] = useState('5000');
+  const [util, setUtil] = useState('3000');
+  const [auth, setAuth] = useState('0');
+  const [svc, setSvc] = useState('4000');
+  const [nums, setNums] = useState('1');
+  const [gst, setGst] = useState(false);
+  const free = num(nums) * WA_FREE_SERVICE;
+  const lines: [string, number][] = [
+    ['Marketing', num(mkt) * WA_RATES.marketing],
+    ['Utility', num(util) * WA_RATES.utility],
+    ['Authentication', num(auth) * WA_RATES.authentication],
+    ['Service', Math.max(0, num(svc) - free) * WA_RATES.service],
+  ];
+  const total = lines.reduce((s, [, v]) => s + v, 0) * (gst ? 1 + GST : 1);
+  return (
+    <div className="calc">
+      <div className="calc-ins">
+        <Field label="Marketing messages a month" value={mkt} set={setMkt} hint={`₹${WA_RATES.marketing} each: offers, announcements, reminders to buy.`} />
+        <Field label="Utility messages a month" value={util} set={setUtil} hint={`₹${WA_RATES.utility} each: order, booking and payment updates.`} />
+        <Field label="Authentication messages a month" value={auth} set={setAuth} hint={`₹${WA_RATES.authentication} each: one-time codes.`} />
+        <Field label="Service messages a month" value={svc} set={setSvc} hint={`₹${WA_RATES.service} each after the first ${WA_FREE_SERVICE.toLocaleString('en-IN')} free per number.`} />
+        <Field label="WhatsApp business numbers" value={nums} set={setNums} />
+        <Gst on={gst} set={setGst} />
+      </div>
+      <Out rows={[...lines.map(([k, v]) => [k, inr(v, 2)] as [string, string]), ['Meta charges a month', inr(total, 2), true]]} />
+    </div>
+  );
+}
+
+/** Time and money a repeated task costs, and how much automating part of it would return. */
+export function AutomationSavings() {
+  const [mins, setMins] = useState('10');
+  const [times, setTimes] = useState('100');
+  const [hourly, setHourly] = useState('300');
+  const [share, setShare] = useState('70');
+  const perMonth = num(mins) * num(times) * 52 / 12 / 60;
+  const saved = perMonth * Math.min(num(share), 100) / 100;
+  return (
+    <div className="calc">
+      <div className="calc-ins">
+        <p className="calc-note">The values are examples. Replace them with the task you want to automate.</p>
+        <Field label="Minutes the task takes each time" value={mins} set={setMins} unit="minutes" />
+        <Field label="Times it is done each week" value={times} set={setTimes} hint="Across everyone who does it." />
+        <Field label="Cost of an hour of that person’s time" value={hourly} set={setHourly} unit="₹" />
+        <Field label="Share of the work automation would take over" value={share} set={setShare} unit="%" hint="Most automations leave checks and exceptions to a person." />
+      </div>
+      <Out rows={[
+        ['Hours the task takes a month', perMonth.toFixed(1)],
+        ['Hours returned a month', saved.toFixed(1)],
+        ['Value of those hours a month', inr(saved * num(hourly))],
+        ['Value over a year', inr(saved * num(hourly) * 12), true],
+      ]} />
+    </div>
+  );
+}
+
+const MAP: Record<string, () => React.JSX.Element> = { 'ai-calling-cost-calculator': CallingCost, 'ai-vs-human-calling-cost': AiVsHuman, 'whatsapp-api-cost-calculator': WhatsAppCost, 'automation-savings-calculator': AutomationSavings };
+
+/** Renders the calculator for a tool page by slug. */
+export default function Calculator({ slug }: { slug: string }) {
+  const C = MAP[slug];
+  return C ? <C /> : null;
+}

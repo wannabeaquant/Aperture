@@ -5,12 +5,12 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import type { NavMenu, NavItem } from '@/lib/nav';
 
-const links = [['Work', '/work'], ['Services', '/services'], ['Locations', '/locations'], ['Guides', '/guides'], ['Studio', '/studio'], ['Contact', '/contact']];
+const links = [['Work', '/work'], ['Services', '/services'], ['Locations', '/locations'], ['Resources', '/guides'], ['Studio', '/studio'], ['Contact', '/contact']];
 
 // City and area pages live under /services/<slug>, but belong to Locations in the menu.
 const PLACE = /^\/services\/[^/]*(gurugram|gurgaon|mumbai|bangalore|delhi|noida)/;
 const current = (path: string, h: string) =>
-  h === '/' ? path === '/' : h === '/services' ? path.startsWith(h) && !PLACE.test(path) : h === '/locations' ? path.startsWith(h) || PLACE.test(path) : path.startsWith(h);
+  h === '/' ? path === '/' : h === '/services' ? (path.startsWith(h) && !PLACE.test(path)) || /^\/(industries|integrations)/.test(path) : h === '/guides' ? /^\/(guides|tools)/.test(path) : h === '/locations' ? path.startsWith(h) || PLACE.test(path) : path.startsWith(h);
 
 // Guides that have not moved yet still live on their old domains, so some menu links are absolute.
 const Item = ({ i }: { i: NavItem }) => (i.href.startsWith('http')
@@ -40,7 +40,7 @@ export default function Nav({ menus = {} }: { menus?: Record<string, NavMenu> })
             const top = <Link href={h} aria-current={current(path, h) ? 'page' : undefined}>{l}</Link>;
             if (!m) return <div key={h} className="nav-item">{top}</div>;
             return (
-              <div key={h + path} className="nav-item has-drop">
+              <div key={h + path} className={`nav-item has-drop${m.cols.length > 2 ? ' wide' : ''}`}>
                 {top}
                 <div className="drop">
                   <div className="drop-in">
@@ -50,7 +50,7 @@ export default function Nav({ menus = {} }: { menus?: Record<string, NavMenu> })
                         {c.items.map((i) => <li key={i.href}><Item i={i} /></li>)}
                       </ul>
                     ))}
-                    <Link className="drop-all" href={m.all.href}>{m.all.label} <Arr d="r" /></Link>
+                    <div className="drop-all">{[m.all, ...(m.more || [])].map((a) => <Link key={a.href} href={a.href}>{a.label} <Arr d="r" /></Link>)}</div>
                   </div>
                 </div>
               </div>

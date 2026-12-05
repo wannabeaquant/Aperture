@@ -10,6 +10,9 @@ import * as PD from './projectdata';
 import { guides, moved, canonical, guideHref } from './guides';
 import { guideMarkdown } from './guides/guide-md';
 import { guideGroups } from './guides/groups';
+import { industryBySlug } from './resources/industries';
+import { integrationBySlug } from './resources/integrations';
+import { isLive } from './resources/release';
 
 const contact = () => [
   '## Contact Aperture Studio',
@@ -152,6 +155,38 @@ function guidesIndex(): string {
     ...guideGroups().flatMap((gr) => [`## ${gr.name}`, '', gr.about, '', ...gr.items.map((g) => `- [${g.h1}](${canonical(g)})`), '']), ...contact()].join('\n');
 }
 
+const link = (href: string) => (href.startsWith('http') ? href : abs(href));
+
+function industry(slug: string): string | null {
+  const i = industryBySlug(slug);
+  if (!i || !isLive(i)) return null;
+  return [
+    ...head(i.h1, `/industries/${i.slug}`), i.answer, '',
+    '## What AI takes over', '', ...i.jobs.map((j) => `- **${j.t}.** ${j.d}`), '',
+    `## ${i.flow.h}`, '', ...i.flow.steps.map((s, n) => `${n + 1}. ${s}`), '',
+    ...i.sections.flatMap((x) => [`## ${x.h}`, '', ...x.p.flatMap((t) => [t, ''])]),
+    ...(i.proof ? ['## Related client work', '', ...i.proof.map((c) => `- [${c.name}](${abs(`/work/${c.slug}`)}): ${c.why}`), ''] : []),
+    '## Frequently asked questions', '', ...i.faqs.flatMap((f) => [`### ${f.q}`, '', f.a, '']),
+    'Related: ' + i.related.map((r) => `[${r.label}](${link(guideHref(r.href))})`).join(', '), '',
+    ...authorLine(), ...contact(),
+  ].join('\n');
+}
+
+function integration(slug: string): string | null {
+  const i = integrationBySlug(slug);
+  if (!i || !isLive(i)) return null;
+  return [
+    ...head(i.h1, `/integrations/${i.slug}`), i.answer, '',
+    '## How the connection works', '', ...i.how.map((h) => `- ${h}`), '',
+    `## What we build with ${i.name}`, '', ...i.builds.map((b) => `- **${b.t}.** ${b.d}`), '',
+    '## Before you start', '', ...i.limits.map((l) => `- ${l}`), '',
+    '## Sources', '', ...i.sources.map((x) => `- [${x.label}](${x.url})`), '',
+    '## Frequently asked questions', '', ...i.faqs.flatMap((f) => [`### ${f.q}`, '', f.a, '']),
+    `${i.name} is a product of ${i.vendor}. Aperture Studio is an independent builder, not affiliated with ${i.vendor}.`, '',
+    ...authorLine(), ...contact(),
+  ].join('\n');
+}
+
 /** Path without .md (e.g. "/", "/services/ai-receptionist") to Markdown, or null if there is no Markdown version. */
 export function pageMarkdown(path: string): string | null {
   const p = path.replace(/\/$/, '') || '/';
@@ -169,6 +204,10 @@ export function pageMarkdown(path: string): string | null {
   if (m) return landing(m[1]);
   m = p.match(/^\/work\/([^/]+)$/);
   if (m) return work(m[1]);
+  m = p.match(/^\/industries\/([^/]+)$/);
+  if (m) return industry(m[1]);
+  m = p.match(/^\/integrations\/([^/]+)$/);
+  if (m) return integration(m[1]);
   return null;
 }
 

@@ -37,7 +37,7 @@ export default function Footer() {
         </div>
         <div className="foot-bar">
           <span className="brand"><span className="markimg" style={{ width: 24, height: 24 }} />Aperture Studio</span>
-          <nav className="mono foot-nav"><Link href="/work">Work</Link><Link href="/services">Services</Link><Link href="/locations">Locations</Link><Link href="/guides">Guides</Link><Link href="/studio">Studio</Link><Link href="/contact">Contact</Link><Link href="/project-data">Project data</Link><Link href="/privacy">Privacy</Link></nav>
+          <nav className="mono foot-nav"><Link href="/work">Work</Link><Link href="/services">Services</Link><Link href="/locations">Locations</Link><Link href="/guides">Guides</Link><Link href="/tools">Free tools</Link><Link href="/studio">Studio</Link><Link href="/contact">Contact</Link><Link href="/project-data">Project data</Link><Link href="/privacy">Privacy</Link></nav>
           <span className="mono foot-dim">aperturecm.in</span>
         </div>
         <div className="foot-cols">
@@ -54,6 +54,7 @@ export default function Footer() {
             <ul>
               {FOOT_GUIDES.map((slug) => guideBySlug(slug)).filter((g) => g !== undefined).map((g) => <li key={g.slug}><a href={canonical(g)}>{g.h1}</a></li>)}
               <li><Link href="/guides">All guides</Link></li>
+              <li><Link href="/tools">Free tools</Link></li>
             </ul>
           </nav>
         </div>
