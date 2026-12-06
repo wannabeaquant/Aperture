@@ -1144,6 +1144,187 @@ export const moreGuides: Guide[] = [
     ],
   },
 
+  // ───────────────────────────── MORE VOICE AI ALTERNATIVES (added 6 Dec 2026)
+  {
+    slug: 'tabbly-alternatives-india',
+    checked: '6 December 2026',
+    host: 'apertureautomates.com',
+    path: '/tabbly-alternatives-india',
+    keyword: 'tabbly alternatives india',
+    neutral: true,
+    published: { iso: '2026-12-06', label: '6 December 2026' },
+    title: `Tabbly Alternatives in India (${YEAR}): Who Each One Fits`,
+    h1: `Tabbly alternatives for AI voice calling in India (${YEAR})`,
+    description: `Alternatives to Tabbly for AI voice calling in India: Bolna, Ringg AI, Sarvam AI, Edesy and Gnani.ai, with published prices where stated, billing method and what to check before moving.`,
+    quickAnswer: `The right Tabbly alternative depends on what you need beyond a low per-minute rate. Tabbly lists ₹4.5 a minute pay as you go, ₹3 for enterprise volumes, and billing by the second, as checked on 6 December 2026. Sarvam AI lists ₹3.50 with whole-pulse billing, Edesy starts at ₹4, Bolna at ₹5.52 and Ringg AI at ₹6 with telephony bundled. Gnani.ai suits enterprises that want deployment in their own environment.`,
+    intro: [
+      'Tabbly bills by the second with no monthly minimum, which suits small teams and short calls such as order confirmations. Teams look at alternatives when volume grows, when they want a rate card with volume tiers, or when they need data kept in their own environment.',
+      'Details below come from each company’s own pages, read on 6 December 2026. The list is not ranked.',
+    ],
+    criteria: [
+      { t: 'How a call is billed', d: 'Per-second billing costs less on short calls than rounding up to a whole minute.' },
+      { t: 'Volume pricing', d: 'Check how the rate falls as your minutes grow and what the commitment is.' },
+      { t: 'Telephony and numbers', d: 'Compare the monthly cost of numbers and whether you can bring your own provider.' },
+      { t: 'Control and deployment', d: 'Ask where audio is stored and whether on-premise deployment is available.' },
+    ],
+    aperture: {
+      headline: 'If a platform does not fit your process',
+      why: [
+        'Builds custom voice agents and AI calling into a business’s own CRM, dialer and reporting, with transfer to a person.',
+        'Built the operating system with AI calling in five languages for Calling 24o7, a 700-person BPO.',
+        'Quoted after a short scoping call. Build, hosting and AI usage are stated separately.',
+      ],
+      bestFor: 'Teams whose calls must update their own systems.',
+      proof: [
+        'Calling 24o7: an operating system for a 700-person BPO with AI calling in five languages on approved workflows.',
+        'LiveDelite Interiors: one AI system answering Instagram DMs, WhatsApp and inbound calls, with every lead in one list.',
+      ],
+      timeline: 'Automations 2 to 3 days. Multi-agent systems under a week.',
+    },
+    vendors: [
+      { name: 'Bolna', url: 'https://www.bolna.ai', focus: 'A self-serve platform for building voice calling agents, with bundled models or your own keys.', bestFor: 'Developers and small teams that want to build and test agents themselves.', languages: 'Its pricing page says 22+ Indian languages, including Hinglish, Hindi, Tamil and Telugu.', pricing: 'Pay as you go from ₹5.52 a minute, down to ₹4.6 with larger top-ups. Pilot packs of $300 or $500 fix the rate at ₹3.83 to ₹4.25. Enterprise as low as ₹1.5 on committed volume.', source: 'https://www.bolna.ai/pricing' },
+      { name: 'Ringg AI', url: 'https://www.ringg.ai', focus: 'Voice agents sold as one flat fee per connected minute, with speech, voice, model and telephony bundled into the rate.', bestFor: 'Buyers who want one all-in rate instead of pricing components separately.', pricing: '₹6 per connected minute on pay as you go. Phone number ₹499 a month and advanced analytics ₹2 a call. On-prem deployment is listed for enterprise only.', source: 'https://www.ringg.ai/pricing' },
+      { name: 'Sarvam AI', url: 'https://www.sarvam.ai', focus: 'Voice agents in 11 Indian languages and English, with the models included in the rate.', bestFor: 'Teams that want an India-built voice agent with a clear rupee rate card.', languages: '11 Indian languages and English.', pricing: '₹3.50 a minute pay as you go, ₹3.25 Pro, ₹3.15 Growth and ₹3.00 Business, excluding GST. Growth needs a ₹49,999 monthly minimum that comes back as credits. Telephony is free if you bring your own provider; on a Sarvam number it is ₹0.20 per 30-second pulse plus ₹59 per number every 30 days.', source: 'https://www.sarvam.ai/products/voice-agents/pricing' },
+      { name: 'Edesy', url: 'https://edesy.in', focus: 'An AI sales caller that phones new leads within 30 to 60 seconds in Hindi, English and Hinglish, confirms cash on delivery orders and books demos or visits.', bestFor: 'Sales teams that mainly need fast first calls to inbound leads.', languages: 'Its page says 24+ languages, with Hindi, English and Hinglish on the same call.', pricing: 'From ₹4 a minute.', source: 'https://edesy.in/ai-sales-agent' },
+      { name: 'Gnani.ai', url: 'https://www.gnani.ai', focus: 'Voice and chat agents on its own speech and language models, deployed in its cloud, yours or air-gapped.', bestFor: 'Enterprises that want one vendor’s models inside their own environment.', languages: 'Its site lists 30 Indian languages plus English for its language model.', pricing: 'Not published; ask for a quote.', source: 'https://www.gnani.ai/' },
+    ],
+    choose: [
+      { h: 'Use your real call length', p: 'The cheapest rate depends on whether your calls are 20 seconds or 4 minutes, so price your own average.' },
+      { h: 'Ask what happens above your tier', p: 'Find the rate, minimum and concurrency limit at three times your current volume.' },
+      { h: 'Move one campaign first', p: 'Keep the current provider running while you test the new one on a small consented list.' },
+    ],
+    costNote: [
+      'Prices change often and exclude GST unless a page says otherwise. Confirm on the linked page before paying.',
+      'Use the AI calling cost calculator on this site with your own minutes. For a custom build, Aperture Studio quotes build, hosting and AI usage separately after scoping.',
+    ],
+    faqs: [
+      { q: 'What are the best Tabbly alternatives in India?', a: 'Bolna, Ringg AI, Sarvam AI and Edesy for per-minute voice agents, and Gnani.ai for enterprise deployment in your own environment.' },
+      { q: 'Is Tabbly cheaper than Bolna or Ringg AI?', a: 'On published pay-as-you-go rates checked on 6 December 2026, yes: Tabbly ₹4.5 against Bolna ₹5.52 and Ringg AI ₹6. Sarvam AI at ₹3.50 and Edesy from ₹4 are lower than Tabbly’s pay as you go.' },
+      { q: 'Does Tabbly charge for a full minute on short calls?', a: 'Its pricing page says billing is by the second on every plan, so a 20-second call is not billed as a full minute.' },
+      { q: 'When would I leave a self-serve platform for a custom build?', a: 'When calls must update your own CRM or dialer, follow rules specific to your business, or run inside your own environment.' },
+    ],
+  },
+
+  {
+    slug: 'edesy-alternatives-india',
+    checked: '6 December 2026',
+    host: 'apertureautomates.com',
+    path: '/edesy-alternatives-india',
+    keyword: 'edesy alternatives india',
+    neutral: true,
+    published: { iso: '2026-12-06', label: '6 December 2026' },
+    title: `Edesy Alternatives in India (${YEAR}): AI Calling Compared`,
+    h1: `Edesy alternatives for AI sales calling in India (${YEAR})`,
+    description: `Alternatives to Edesy for AI sales and lead calling in India: Bolna, Ringg AI, Sarvam AI, Tabbly and Gnani.ai, with published prices where stated, languages and what to check before moving.`,
+    quickAnswer: `The right Edesy alternative depends on the calls you run. Edesy’s page lists an AI sales caller from ₹4 a minute that calls new leads within 30 to 60 seconds and confirms cash on delivery orders, as checked on 6 December 2026. For a broader build-your-own platform, compare Bolna (from ₹5.52) and Tabbly (₹4.5). For a flat all-in rate, Ringg AI (₹6). For a rate card with plan tiers, Sarvam AI (₹3.50 down to ₹3.00). For enterprise deployment, Gnani.ai.`,
+    intro: [
+      'Edesy’s AI sales agent page describes calling web and ad leads quickly, qualifying them, confirming cash on delivery orders and booking demos, in Hindi, English and Hinglish. Teams look at alternatives when they need other call types, a published rate card, or a platform they build on themselves.',
+      'Details below come from each company’s own pages, read on 6 December 2026. The list is not ranked.',
+    ],
+    criteria: [
+      { t: 'Call types', d: 'Lead calling, order confirmation, collections, support and reminders need different scripts and integrations.' },
+      { t: 'Published pricing', d: 'Check whether the page shows a full rate card or only a starting rate.' },
+      { t: 'Integrations', d: 'Ask how leads arrive from your forms, ads and CRM and where call results are written back.' },
+      { t: 'Languages', d: 'Test the languages and mixed Hindi and English your callers use.' },
+    ],
+    aperture: {
+      headline: 'If a platform does not fit your process',
+      why: [
+        'Builds custom voice agents and AI calling into a business’s own CRM, dialer and reporting, with transfer to a person.',
+        'Built the operating system with AI calling in five languages for Calling 24o7, a 700-person BPO.',
+        'Quoted after a short scoping call. Build, hosting and AI usage are stated separately.',
+      ],
+      bestFor: 'Teams whose calls must update their own systems.',
+      proof: [
+        'Calling 24o7: an operating system for a 700-person BPO with AI calling in five languages on approved workflows.',
+        'LiveDelite Interiors: one AI system answering Instagram DMs, WhatsApp and inbound calls, with every lead in one list.',
+      ],
+      timeline: 'Automations 2 to 3 days. Multi-agent systems under a week.',
+    },
+    vendors: [
+      { name: 'Bolna', url: 'https://www.bolna.ai', focus: 'A self-serve platform for building voice calling agents, with bundled models or your own keys.', bestFor: 'Developers and small teams that want to build and test agents themselves.', languages: 'Its pricing page says 22+ Indian languages, including Hinglish, Hindi, Tamil and Telugu.', pricing: 'Pay as you go from ₹5.52 a minute, down to ₹4.6 with larger top-ups. Pilot packs of $300 or $500 fix the rate at ₹3.83 to ₹4.25. Enterprise as low as ₹1.5 on committed volume.', source: 'https://www.bolna.ai/pricing' },
+      { name: 'Ringg AI', url: 'https://www.ringg.ai', focus: 'Voice agents sold as one flat fee per connected minute, with speech, voice, model and telephony bundled into the rate.', bestFor: 'Buyers who want one all-in rate instead of pricing components separately.', pricing: '₹6 per connected minute on pay as you go. Phone number ₹499 a month and advanced analytics ₹2 a call. On-prem deployment is listed for enterprise only.', source: 'https://www.ringg.ai/pricing' },
+      { name: 'Sarvam AI', url: 'https://www.sarvam.ai', focus: 'Voice agents in 11 Indian languages and English, with the models included in the rate.', bestFor: 'Teams that want an India-built voice agent with a clear rupee rate card.', languages: '11 Indian languages and English.', pricing: '₹3.50 a minute pay as you go, ₹3.25 Pro, ₹3.15 Growth and ₹3.00 Business, excluding GST. Growth needs a ₹49,999 monthly minimum that comes back as credits. Telephony is free if you bring your own provider; on a Sarvam number it is ₹0.20 per 30-second pulse plus ₹59 per number every 30 days.', source: 'https://www.sarvam.ai/products/voice-agents/pricing' },
+      { name: 'Tabbly', url: 'https://www.tabbly.io', focus: 'Voice agents billed by the second, with numbers on Tabbly or your own.', bestFor: 'Small teams that want no monthly minimum.', languages: 'Its pricing page says 50+ languages with no language surcharge.', pricing: '₹4.5 a minute pay as you go and ₹3 a minute for enterprise volumes, billed by the second.', source: 'https://www.tabbly.io/pricing' },
+      { name: 'Gnani.ai', url: 'https://www.gnani.ai', focus: 'Voice and chat agents on its own speech and language models, deployed in its cloud, yours or air-gapped.', bestFor: 'Enterprises that want one vendor’s models inside their own environment.', languages: 'Its site lists 30 Indian languages plus English for its language model.', pricing: 'Not published; ask for a quote.', source: 'https://www.gnani.ai/' },
+    ],
+    choose: [
+      { h: 'Start from one call type', p: 'Pick the call you most want automated, such as a first call to a new lead, and test each option on it.' },
+      { h: 'Ask for the full price in writing', p: 'A starting rate is not a quote. Ask what a normal month costs including numbers and any minimums.' },
+      { h: 'Measure the outcome', p: 'Compare booked meetings or confirmed orders per rupee, not the rate per minute.' },
+    ],
+    costNote: [
+      'Prices change often and exclude GST unless a page says otherwise. Confirm on the linked page before paying.',
+      'Use the AI calling cost calculator or the COD return cost calculator on this site with your own numbers. For a custom build, Aperture Studio quotes build, hosting and AI usage separately after scoping.',
+    ],
+    faqs: [
+      { q: 'What are the best Edesy alternatives in India?', a: 'Bolna, Ringg AI, Sarvam AI and Tabbly for per-minute voice agents, and Gnani.ai for enterprise deployment in your own environment.' },
+      { q: 'Can AI calls confirm cash on delivery orders?', a: 'Edesy’s page describes calling cash on delivery customers to confirm orders before dispatch. Other platforms can be set up for the same call. Our COD return cost calculator shows whether the saving covers the cost.' },
+      { q: 'Is Edesy cheaper than Bolna or Ringg AI?', a: 'On published starting rates checked on 6 December 2026, yes: from ₹4 a minute against Bolna ₹5.52 and Ringg AI ₹6. Sarvam AI at ₹3.50 is lower.' },
+      { q: 'When is a custom build better than a platform?', a: 'When calls must update your own CRM, follow rules specific to your business, or hand over to your team in a way a standard setup cannot express.' },
+    ],
+  },
+
+  {
+    slug: 'gnani-ai-alternatives-india',
+    checked: '6 December 2026',
+    host: 'apertureautomates.com',
+    path: '/gnani-ai-alternatives-india',
+    keyword: 'gnani ai alternatives india',
+    neutral: true,
+    published: { iso: '2026-12-06', label: '6 December 2026' },
+    title: `Gnani.ai Alternatives in India (${YEAR}): Voice AI Compared`,
+    h1: `Gnani.ai alternatives for voice AI in India (${YEAR})`,
+    description: `Alternatives to Gnani.ai for voice AI in India: Bolna, Ringg AI, Sarvam AI, Tabbly and Edesy, with published prices where stated and what to check before choosing a platform.`,
+    quickAnswer: `The right Gnani.ai alternative depends on whether you need enterprise deployment or just a lower, published price. Gnani.ai publishes no price and says it deploys in its cloud, yours or air-gapped, as checked on 6 December 2026. Sarvam AI (₹3.50 a minute), Edesy (from ₹4), Tabbly (₹4.5), Bolna (₹5.52) and Ringg AI (₹6) publish rates you can budget from. For deployment inside your own environment with your own code, a custom build is the other route.`,
+    intro: [
+      'Gnani.ai describes itself as building its own speech and language models and running agents on them, with deployment in its cloud, the customer’s cloud or air-gapped. Its homepage lists no prices. Teams look at alternatives when they want a published rate, a self-serve start, or a build around their own systems.',
+      'Details below come from each company’s own pages, read on 6 December 2026. The list is not ranked.',
+    ],
+    criteria: [
+      { t: 'Published pricing', d: 'Platforms with a rate card let you budget before a sales call.' },
+      { t: 'Self-serve or sales-led', d: 'Check whether you can start and test an agent without a contract.' },
+      { t: 'Deployment', d: 'Ask where audio and transcripts are stored, and whether on-premise is offered.' },
+      { t: 'Models', d: 'Check whether the provider runs its own models or calls an outside one, and what that means for data.' },
+    ],
+    aperture: {
+      headline: 'If a platform does not fit your process',
+      why: [
+        'Builds custom voice agents and AI calling into a business’s own CRM, dialer and reporting, with transfer to a person.',
+        'Built the operating system with AI calling in five languages for Calling 24o7, a 700-person BPO.',
+        'Quoted after a short scoping call. Build, hosting and AI usage are stated separately.',
+      ],
+      bestFor: 'Teams whose calls must update their own systems.',
+      proof: [
+        'Calling 24o7: an operating system for a 700-person BPO with AI calling in five languages on approved workflows.',
+        'LiveDelite Interiors: one AI system answering Instagram DMs, WhatsApp and inbound calls, with every lead in one list.',
+      ],
+      timeline: 'Automations 2 to 3 days. Multi-agent systems under a week.',
+    },
+    vendors: [
+      { name: 'Bolna', url: 'https://www.bolna.ai', focus: 'A self-serve platform for building voice calling agents, with bundled models or your own keys.', bestFor: 'Developers and small teams that want to build and test agents themselves.', languages: 'Its pricing page says 22+ Indian languages, including Hinglish, Hindi, Tamil and Telugu.', pricing: 'Pay as you go from ₹5.52 a minute, down to ₹4.6 with larger top-ups. Pilot packs of $300 or $500 fix the rate at ₹3.83 to ₹4.25. Enterprise as low as ₹1.5 on committed volume.', source: 'https://www.bolna.ai/pricing' },
+      { name: 'Ringg AI', url: 'https://www.ringg.ai', focus: 'Voice agents sold as one flat fee per connected minute, with speech, voice, model and telephony bundled into the rate.', bestFor: 'Buyers who want one all-in rate instead of pricing components separately.', pricing: '₹6 per connected minute on pay as you go. Phone number ₹499 a month and advanced analytics ₹2 a call. On-prem deployment is listed for enterprise only.', source: 'https://www.ringg.ai/pricing' },
+      { name: 'Sarvam AI', url: 'https://www.sarvam.ai', focus: 'Voice agents in 11 Indian languages and English, with the models included in the rate.', bestFor: 'Teams that want an India-built voice agent with a clear rupee rate card.', languages: '11 Indian languages and English.', pricing: '₹3.50 a minute pay as you go, ₹3.25 Pro, ₹3.15 Growth and ₹3.00 Business, excluding GST. Growth needs a ₹49,999 monthly minimum that comes back as credits. Telephony is free if you bring your own provider; on a Sarvam number it is ₹0.20 per 30-second pulse plus ₹59 per number every 30 days.', source: 'https://www.sarvam.ai/products/voice-agents/pricing' },
+      { name: 'Tabbly', url: 'https://www.tabbly.io', focus: 'Voice agents billed by the second, with numbers on Tabbly or your own.', bestFor: 'Small teams that want no monthly minimum.', languages: 'Its pricing page says 50+ languages with no language surcharge.', pricing: '₹4.5 a minute pay as you go and ₹3 a minute for enterprise volumes, billed by the second.', source: 'https://www.tabbly.io/pricing' },
+      { name: 'Edesy', url: 'https://edesy.in', focus: 'An AI sales caller that phones new leads within 30 to 60 seconds in Hindi, English and Hinglish, confirms cash on delivery orders and books demos or visits.', bestFor: 'Sales teams that mainly need fast first calls to inbound leads.', languages: 'Its page says 24+ languages, with Hindi, English and Hinglish on the same call.', pricing: 'From ₹4 a minute.', source: 'https://edesy.in/ai-sales-agent' },
+    ],
+    choose: [
+      { h: 'Decide where the data must sit', p: 'If audio cannot leave your environment, narrow the list to options that deploy there before comparing price.' },
+      { h: 'Get one quote for your volume', p: 'Compare Gnani’s quote with the published rate times your minutes, with numbers and telephony added.' },
+      { h: 'Test on your own languages', p: 'Run real calls in the languages and accents your customers use.' },
+    ],
+    costNote: [
+      'Gnani.ai’s homepage publishes no price, so a comparison needs a quote. Other rates exclude GST unless a page says otherwise and change often.',
+      'Our self-hosted voice AI guide covers cost and trade-offs of running voice AI on your own servers. For a custom build, Aperture Studio quotes build, hosting and AI usage separately after scoping.',
+    ],
+    faqs: [
+      { q: 'What are the best Gnani.ai alternatives in India?', a: 'Bolna, Ringg AI, Sarvam AI, Tabbly and Edesy sell voice agents by the minute with published rates. For deployment inside your own environment, a custom build is another route.' },
+      { q: 'Does Gnani.ai publish its pricing?', a: 'Its homepage, read on 6 December 2026, lists no prices. Ask for a quote for your volume and languages.' },
+      { q: 'Can I run voice AI inside my own environment?', a: 'Gnani.ai says it can deploy in your cloud or air-gapped, and Ringg AI lists on-prem for enterprise plans. Some builders, including Aperture Studio, offer self-hosted voice AI.' },
+      { q: 'Which alternative has the lowest published rate?', a: 'Sarvam AI at ₹3.50 a minute pay as you go, then Edesy from ₹4 and Tabbly ₹4.5, as checked on 6 December 2026. Telephony and numbers may be extra.' },
+    ],
+  },
+
   // ───────────────────────────── EXOTEL AND KNOWLARITY ALTERNATIVES FOR AI CALLING (added 30 Nov 2026)
   {
     slug: 'exotel-knowlarity-alternatives-ai-calling',
