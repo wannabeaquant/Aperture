@@ -168,6 +168,10 @@ img { max-width: 100%; display: block; }
 .cur i { position: absolute; background: #fff; } .cur i:nth-child(1) { left: -9px; top: -1px; width: 18px; height: 2px; } .cur i:nth-child(2) { left: -1px; top: -9px; width: 2px; height: 18px; }
 .cur b { position: absolute; left: 14px; top: 8px; color: #fff; font-family: var(--mono); font-size: 11px; letter-spacing: .06em; font-weight: 500; white-space: nowrap; opacity: 0; transition: opacity .2s; }
 .cur.lbl b { opacity: 1; }
+.cur-p { position: absolute; left: 0; top: 0; width: 0; height: 0; transition: transform .22s cubic-bezier(.3,1.4,.5,1); }
+.cur.act .cur-p { transform: rotate(45deg) scale(1.5); }
+.cur.txt { opacity: 0; }
+@media (hover: hover) and (pointer: fine) { html.hascur, html.hascur * { cursor: none !important; } html.hascur input, html.hascur textarea { cursor: text !important; } html.hascur select { cursor: default !important; } }
 @media (hover: none) { .cur { display: none; } }
 
 
