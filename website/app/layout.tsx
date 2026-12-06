@@ -4,9 +4,7 @@ import './globals.css';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import Smooth from '@/components/Smooth';
-import Cursor from '@/components/Cursor';
-import Palette from '@/components/Palette';
-import Concierge from '@/components/Concierge';
+import Deferred from '@/components/Deferred';
 import Attribution from '@/components/Attribution';
 import JsonLd from '@/components/JsonLd';
 import { siteGraph } from '@/lib/schema';
@@ -44,12 +42,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <JsonLd data={siteGraph()} />
         <Smooth />
-        <Cursor />
         <Nav menus={navMenus()} />
         <main style={{ paddingTop: 56 }}>{children}</main>
         <Footer />
-        <Palette />
-        <Concierge />
+        <Deferred />
         <Attribution />
       </body>
     </html>
