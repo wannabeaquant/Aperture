@@ -138,7 +138,7 @@ export const steps = [
 
 export const founders = [
   { name: 'ATHARVA SINGH', email: 'atharvasingh0405@gmail.com', phone: '919990052074', phoneShow: '+91 99900 52074', slug: 'atharva-singh', photo: '/img/team/atharva-singh.jpg', linkedin: 'https://www.linkedin.com/in/atharva-singh-/' },
-  { name: 'SANIDHYA SHISHODIA', email: 'shishodiasanidhya@gmail.com', phone: '919368322072', phoneShow: '+91 93683 22072' },
+  { name: 'SANIDHYA SHISHODIA', email: 'shishodiasanidhya@gmail.com', phone: '919368322072', phoneShow: '+91 93683 22072', photo: '/img/team/sanidhya-shishodia.jpg' },
 ];
 
 /** Tools we actually build with (project code, plus founder confirmation 22 Nov 2026 that the team uses all major AI tools). */
