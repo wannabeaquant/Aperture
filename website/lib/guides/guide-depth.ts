@@ -50,6 +50,29 @@ export const guideDepth: Record<string, Depth> = {
     faqs: [],
   },
 
+  // ───────────────────────────── VOICE AI PRICING COMPARISON
+  'bolna-vs-ringg-vs-sarvam-pricing-india': {
+    updated: { iso: '2026-12-06', label: '6 December 2026' },
+    sections: [
+      {
+        h: 'What does 6,000 connected minutes cost?',
+        p: ['A campaign of 3,000 connected calls averaging 2 minutes uses 6,000 minutes. Using each company’s published starting rate, before GST:'],
+        table: {
+          head: ['Provider', 'Rate used', 'Calling cost', 'Also check'],
+          rows: [
+            ['Sarvam AI', '₹3.50 pay as you go', '₹21,000', 'Telephony free with your own provider; on a Sarvam number about ₹2,400 more before rounding, plus ₹59 a number'],
+            ['Edesy', 'From ₹4', '₹24,000', 'Page lists the starting rate only'],
+            ['Tabbly', '₹4.5 pay as you go', '₹27,000', 'Billed by the second, so short calls cost less'],
+            ['Bolna', '₹5.52 pay as you go', '₹33,120', '₹27,600 at ₹4.6 with larger top-ups; its FAQ says telephony and a platform fee are added per minute'],
+            ['Ringg AI', '₹6 connected minute', '₹36,000', 'Add ₹499 a month per phone number'],
+          ],
+        },
+        after: ['The ranking can change with telephony, minimums and how short calls are rounded. For your own numbers, use the AI calling cost calculator.'],
+      },
+    ],
+    faqs: [],
+  },
+
   // ───────────────────────────── WHATSAPP
   'best-whatsapp-chatbot-providers-india': {
     updated: NOV30,
