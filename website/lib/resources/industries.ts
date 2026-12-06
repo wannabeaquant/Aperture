@@ -329,6 +329,61 @@ export const INDUSTRIES: Industry[] = [
       { label: 'WhatsApp API cost calculator', href: '/tools/whatsapp-api-cost-calculator' },
     ],
   },
+  {
+    slug: 'marketing-agencies', wave: 2, name: 'Marketing agencies',
+    blurb: 'Client status answers, approval chasing and first-draft research for decks.',
+    title: 'AI Automation for Marketing Agencies in India',
+    h1: 'AI automation for marketing agencies',
+    keyword: 'ai automation for marketing agencies india',
+    description: 'How Indian marketing and creative agencies use AI to answer client status questions, chase approvals, keep follow-ups from slipping and draft research for decks. Built by Aperture Studio.',
+    answer: 'An agency loses hours to the same few things: clients asking where their work stands, approvals that stall, follow-ups nobody sent and research that has to be gathered before a deck can start. AI can take the repetitive part of each. A status assistant answers from your project tracker, a reminder flow chases approvals, and a research agent drafts a first pass with its sources for your team to edit.',
+    jobs: [
+      { t: 'Client status answers', d: 'The assistant answers "where is my deck?" and "when is the shoot?" on WhatsApp or email from your project tracker, and passes anything it cannot find to the account manager.' },
+      { t: 'Approval chasing', d: 'When a draft has been with a client for two days, a polite reminder goes out in the channel the client actually uses, and the account manager is told if there is still no reply.' },
+      { t: 'Follow-ups after calls', d: 'Meeting notes become a list of tasks with owners and dates, and the follow-up email is drafted for the account manager to send.' },
+      { t: 'First-draft research for decks', d: 'Given a brief, an agent gathers category facts, competitor positioning and recent campaigns, and returns a draft with the source of every claim. Your team checks and edits it.' },
+      { t: 'Weekly client updates', d: 'A short summary of what was done and what is next is drafted from the tracker each week, ready for review before it goes out.' },
+      { t: 'Reporting handoffs', d: 'Numbers from ad platforms and analytics are pulled into the report template, so the analyst spends the time on the commentary.' },
+    ],
+    flow: {
+      h: 'Example: a client asks for an update on a Friday evening',
+      steps: [
+        'The client messages the agency WhatsApp number asking whether the campaign deck is ready.',
+        'The assistant reads the project tracker, sees the deck is in internal review with a Monday delivery date, and replies with that.',
+        'It logs the question on the project so the account manager sees what the client asked.',
+        'If the client asks for something outside the tracker, such as a change in scope, the assistant says the account manager will reply and flags the message instead of answering.',
+        'On Monday the account manager starts with the context in front of them.',
+      ],
+    },
+    sections: [
+      { h: 'Where it fits in an agency', p: [
+        'Most agencies already keep projects somewhere: a tracker, a sheet, a board. The automation reads from that, so the team keeps working the way it does today. Nothing needs to be moved to a new tool for the assistant to be useful.',
+        'The agent drafts and the person decides. Client-facing messages that carry a commitment, a price or a change of scope go through your team before they go out.',
+      ] },
+      { h: 'Research drafts need a human check', p: [
+        'An AI research draft is a starting point. It saves the hours of searching and copying, but a person should confirm the figures and the framing before anything reaches a client. We build the agent to return the source beside each claim so that check is quick.',
+      ] },
+      { h: 'If you resell this to your own clients', p: [
+        'Some agencies want to offer automation to their clients without building a team for it. Aperture Studio works behind agencies in that way, with the agency holding the client relationship. See the studio page for how that works.',
+      ] },
+      { h: 'What we need from you to start', p: [
+        'Where projects and deadlines are tracked today, the channels clients use to message you, two or three examples of the questions asked most often, and your rules for what the assistant may answer on its own.',
+      ] },
+    ],
+    faqs: [
+      { q: 'Can an AI assistant answer client status questions for an agency?', a: 'Yes, when project status lives somewhere it can read, such as a tracker, a sheet or a board. It answers from that record and hands anything outside it to the account manager.' },
+      { q: 'Will it send things to clients without my team seeing them?', a: 'Only what you allow. Routine replies such as status can go out on their own. Anything with a price, a commitment or a scope change is drafted for your team to approve.' },
+      { q: 'Can it write research for our decks?', a: 'It can draft a first pass with the source of each claim. Your team should check the facts and the framing before it is used with a client.' },
+      { q: 'Which tools does it work with?', a: 'Aperture Studio builds on n8n and custom code and connects to tools that have an API or a way to export data. We confirm what connects during scoping.' },
+      { q: 'How long does it take to set up?', a: 'Aperture Studio confirms the timeline after a short scoping call. Simple automations typically ship in 2 to 3 days.' },
+    ],
+    related: [
+      { label: 'n8n automation services', href: '/services/n8n-automation-services' },
+      { label: 'AI agent development', href: '/services/ai-agent-development' },
+      { label: 'Working with Aperture as an agency partner', href: '/studio' },
+      { label: 'Automation savings calculator', href: '/tools/automation-savings-calculator' },
+    ],
+  },
 ];
 
 export const industryBySlug = (slug: string) => INDUSTRIES.find((i) => i.slug === slug);
