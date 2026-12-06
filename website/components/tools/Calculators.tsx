@@ -1,5 +1,6 @@
 'use client';
-import { useState } from 'react';
+import { useRef, useState } from 'react';
+import { track } from '@/lib/attrib';
 import { VOICE_RATES, WA_RATES, WA_FREE_SERVICE, GST, inr } from '@/lib/resources/rates';
 
 const num = (s: string) => { const n = parseFloat(s.replace(/,/g, '')); return Number.isFinite(n) && n > 0 ? n : 0; };
@@ -353,7 +354,17 @@ const MAP: Record<string, () => React.JSX.Element> = { 'ai-calling-cost-calculat
   'call-quality-coverage-calculator': QaCoverage, 'self-hosted-voice-ai-cost-calculator': SelfHostBreakEven };
 
 /** Renders the calculator for a tool page by slug. */
+/** Logs the inputs a visitor settles on (4 seconds after their last change), so we see the volumes buyers plan for. */
 export default function Calculator({ slug }: { slug: string }) {
   const C = MAP[slug];
-  return C ? <C /> : null;
+  const box = useRef<HTMLDivElement>(null), timer = useRef<ReturnType<typeof setTimeout>>(undefined), last = useRef('');
+  const onChange = () => {
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => {
+      const els = box.current ? [...box.current.querySelectorAll<HTMLInputElement | HTMLSelectElement>('input, select')] : [];
+      const text = els.map((e) => `${(e.getAttribute('aria-label') || e.closest('label')?.querySelector('span')?.textContent || e.closest('label')?.textContent || 'field').trim().slice(0, 40)}=${e instanceof HTMLInputElement && e.type === 'checkbox' ? (e.checked ? 'yes' : 'no') : e.value}`).join('; ');
+      if (text && text !== last.current) { last.current = text; track('tool', `${slug}: ${text}`); }
+    }, 4000);
+  };
+  return C ? <div ref={box} onChangeCapture={onChange}><C /></div> : null;
 }

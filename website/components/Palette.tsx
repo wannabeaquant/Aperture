@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { clients } from '@/lib/data';
+import { track } from '@/lib/attrib';
 
 const items = [
   { l: 'Home', h: '/', k: 'start landing' },
@@ -39,10 +40,19 @@ export default function Palette() {
     if (!open && d.open) d.close();
   }, [open]);
 
-  const go = (h: string) => { setOpen(false); if (h.startsWith('mailto')) location.href = h; else router.push(h); };
+  // A search is logged once, when the box closes: what was typed, how many results, and what was picked.
+  const logged = useRef('');
+  const log = (picked = '') => {
+    const t = q.trim();
+    if (t.length < 3 || logged.current === t) return;
+    logged.current = t;
+    track('search', `${t} | ${res.length} results${picked ? ` | picked ${picked}` : ''}`);
+  };
+
+  const go = (h: string) => { log(h.startsWith('mailto') ? 'email' : h); setOpen(false); if (h.startsWith('mailto')) location.href = h; else router.push(h); };
 
   return (
-    <dialog ref={ref} className="pal" data-lenis-prevent onClose={() => setOpen(false)} onClick={(e) => { if (e.target === ref.current) setOpen(false); }}>
+    <dialog ref={ref} className="pal" data-lenis-prevent onClose={() => { log(); setOpen(false); }} onClick={(e) => { if (e.target === ref.current) setOpen(false); }}>
       <input autoFocus placeholder="Jump to a page, a case study, a founder" value={q} aria-label="Search"
         onChange={(e) => { setQ(e.target.value); setI(0); }}
         onKeyDown={(e) => {

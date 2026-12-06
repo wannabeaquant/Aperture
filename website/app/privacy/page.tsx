@@ -14,7 +14,7 @@ import { ADDRESS_LINE, CONTACT_EMAIL } from '@/lib/site';
 // removed anywhere (site, CRM, Telegram assistant), update the matching section and UPDATED.
 
 const PATH = '/privacy';
-const UPDATED = '27 November 2026';
+const UPDATED = '7 December 2026';
 const TITLE = 'Privacy Policy';
 const DESC = 'How Aperture Studio collects, uses and protects personal data across this website, our outreach, client work and internal tools, including Google user data. Written plainly.';
 
@@ -55,7 +55,7 @@ function Row({ id, tone, children }: { id: Id; tone?: 'yl' | 'g'; children: Reac
 }
 
 const promises: [string, string, string][] = [
-  ['0', 'Cookies', 'No cookies, no analytics, no ad pixels, no session recording on this site.'],
+  ['0', 'Cookies', 'No cookies, ad pixels, third-party analytics or session recording on this site.'],
   ['0', 'Data sold', 'We never sell or rent personal data, and never use it for advertising.'],
   ['1', 'Message to stop', 'Say "stop" once, on any channel, and we never contact you again.'],
   ['30', 'Days, at most', 'To answer any request to see, correct or delete your data. Usually far sooner.'],
@@ -63,6 +63,7 @@ const promises: [string, string, string][] = [
 
 const collect: [string, string, string][] = [
   ['Website', 'When you send a brief or chat', 'The project form and the chat ask for your name or company, a WhatsApp number or email, and what you want built. The chat also sends us the conversation you had with it. We attach the page you were on and where the visit came from (the referring website and the first page you landed on).'],
+  ['Website', 'When you browse, search or use a calculator', 'We count page views on our own servers: the page, the referring website, the first page of the visit, the country, phone or desktop, and a random number for the browser tab, so we can see which pages lead to enquiries. We also keep what you type into the site search, the inputs you settle on in a calculator, and the questions you ask the chat, with email addresses and phone numbers removed. None of this records who you are: no IP address, cookie or device fingerprint is stored.'],
   ['Website', 'When you click to contact us', 'Clicking a call, WhatsApp, email or booking link is counted with the page and visit source, never with who you are. Calls you book go through Calendly, which collects your details on its own form under its own policy.'],
   ['Outreach', 'When we reach out to a business', 'Public business contact details: company name, website, business phone, city, business email, and the name and role of a contact person where they are listed publicly (the company site, a directory, Google Maps or LinkedIn).'],
   ['Outreach', 'When we speak to you', 'Short notes of the conversation, the outcome, and any follow-up, callback or meeting agreed. Calls are not recorded. A team member may dictate a voice note after a call; it is turned into text and kept as the call note.'],
@@ -102,6 +103,7 @@ const keep: [string, string, string][] = [
   ['24', 'Months', 'Enquiries, chats and outreach records, counted from our last contact, unless you become a client.'],
   ['8', 'Years', 'Invoices and client records, as long as Indian tax and accounting law requires.'],
   ['∞', 'Do-not-contact', 'If you ask us to stop, only your company name and number or email stay on this list, so we never contact you by mistake.'],
+  ['13', 'Months', 'Anonymous page views, searches, calculator inputs and chat questions, then deleted.'],
   ['0', 'Personal fields', 'In our anonymous enquiry counts and crawler logs, which we keep for reporting.'],
 ];
 
@@ -222,12 +224,13 @@ export default function Privacy() {
 
       <Row id="cookies">
         <div className="pv-cards">
-          <div><p className="mono">COOKIES</p><h3>None</h3><p>This site sets no cookies and runs no analytics, ad pixels or session recording.</p></div>
+          <div><p className="mono">COOKIES</p><h3>None</h3><p>This site sets no cookies and runs no third-party analytics, ad pixels or session recording.</p></div>
+          <div><p className="mono">VISIT COUNTS</p><h3>Anonymous, on our servers</h3><p>Page views, site searches, calculator inputs and chat questions are logged without an IP address, cookie or anything that identifies you, as set out under What we collect. Bots are left out.</p></div>
           <div><p className="mono">FONTS</p><h3>Self-hosted</h3><p>Fonts are served from our own domain, so no font provider sees your visit.</p></div>
-          <div><p className="mono">SESSION STORAGE</p><h3>One small note</h3><p>To credit an enquiry to the page that brought it, the site keeps your referring website and landing page in your browser&apos;s session storage. It holds nothing about who you are and is cleared when you close the tab.</p></div>
+          <div><p className="mono">SESSION STORAGE</p><h3>One small note</h3><p>To credit an enquiry to the page that brought it, the site keeps your referring website, landing page and a random tab number in your browser&apos;s session storage. It holds nothing about who you are and is cleared when you close the tab.</p></div>
           <div><p className="mono">EMBEDS</p><h3>No third-party widgets</h3><p>No embedded videos, maps, social feeds or ad scripts. Calendly and WhatsApp only open when you click their links.</p></div>
         </div>
-        <p className="pv-note">If we ever add analytics, we will update this page first and ask for consent where the law requires it.</p>
+        <p className="pv-note">If we ever add third-party analytics, we will update this page first and ask for consent where the law requires it.</p>
       </Row>
 
       <Row id="more">

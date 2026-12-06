@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { isEmail, normalisePhone } from '@/lib/contact';
-import { logLead, sourceLine } from '@/lib/leadlog';
+import { logAsk, logLead, sourceLine } from '@/lib/leadlog';
 
 export const runtime = 'nodejs';
 
@@ -82,7 +82,8 @@ export async function POST(req: NextRequest) {
   ].filter(Boolean).join('\n');
 
   const delivered = await notify(text, wa);
-  await logLead({ kind: kind === 'form_lead' ? 'form_lead' : 'chat_lead', page, src, services: services.join(', '), askedHuman, delivered });
+  await logLead({ kind: kind === 'form_lead' ? 'form_lead' : 'chat_lead', page, src, services: services.join(', '), askedHuman, delivered, summary });
+  if (kind === 'form_lead' && need) await logAsk('brief', need, page, src);
   if (!delivered) return NextResponse.json({ ok: false, reason: 'not_delivered' }, { status: 202 });
   return NextResponse.json({ ok: true, delivered });
 }

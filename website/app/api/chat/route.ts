@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { chunks } from '@/lib/data';
+import { logAsk } from '@/lib/leadlog';
 
 export const runtime = 'nodejs';
 
@@ -39,14 +40,18 @@ const FALLBACK = 'Happy to help with that. Tell me a bit about what you want aut
 
 export async function POST(req: NextRequest) {
   const ip = req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'local';
-  let body: { messages?: Msg[] };
+  let body: { messages?: Msg[]; page?: string; src?: string };
   try { body = await req.json(); } catch { return NextResponse.json({ ok: false }, { status: 400 }); }
   const msgs = (body.messages || []).filter((m) => m && typeof m.content === 'string' && m.content.trim()).slice(-10)
     .map((m) => ({ role: m.role === 'assistant' ? 'assistant' as const : 'user' as const, content: m.content.slice(0, 800) }));
   if (!msgs.length || msgs[msgs.length - 1].role !== 'user') return NextResponse.json({ ok: false }, { status: 400 });
 
+  // What visitors ask is the best signal of what buyers want: keep each question (contact details removed), not the replies.
+  const lim = limited(ip);
+  if (body.src !== 'skip' && !lim) await logAsk('chat', msgs[msgs.length - 1].content, String(body.page || ''), String(body.src || ''));
+
   const account = process.env.CF_ACCOUNT_ID, token = process.env.CF_API_TOKEN;
-  if (!account || !token || limited(ip)) return NextResponse.json({ ok: true, answer: FALLBACK, via: 'fallback' });
+  if (!account || !token || lim) return NextResponse.json({ ok: true, answer: FALLBACK, via: 'fallback' });
 
   try {
     const ctrl = new AbortController();

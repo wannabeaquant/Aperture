@@ -4,7 +4,7 @@ import Arr from '@/components/Arr';
 import { founders } from '@/lib/data';
 import { starter, waLink, normalisePhone, isEmail } from '@/lib/contact';
 import { BOOKING_URL } from '@/lib/site';
-import { firstTouch } from '@/lib/attrib';
+import { counted, firstTouch } from '@/lib/attrib';
 
 const WANTS_HUMAN = /price|pricing|cost|quote|budget|hire|talk|call me|whatsapp|contact|human|person|speak|reach|meet|book|demo|interested|start|proposal/i;
 
@@ -42,7 +42,7 @@ export default function Concierge() {
     setQ(''); setBusy(true);
     let reply: string;
     try {
-      const r = await fetch('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: history }) });
+      const r = await fetch('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: history, page: location.pathname, src: counted() ? firstTouch() : 'skip' }) });
       const d = await r.json();
       reply = d.answer || 'Sorry, I missed that. Could you say it another way?';
     } catch {
