@@ -16,6 +16,17 @@ import { page } from '@/lib/schema';
 import { abs, SITE_URL, BOOKING_URL, AUTHOR } from '@/lib/site';
 
 export const dynamicParams = false;
+
+/** The H1 states the phrase the page targets, set as two balanced poster lines. */
+function posterLines(phrase: string): string[] {
+  const w = phrase.toUpperCase().split(' ');
+  let best = 1, gap = Infinity;
+  for (let i = 1; i < w.length; i++) {
+    const d = Math.abs(w.slice(0, i).join(' ').length - w.slice(i).join(' ').length);
+    if (d < gap) { gap = d; best = i; }
+  }
+  return [w.slice(0, best).join(' '), w.slice(best).join(' ')];
+}
 export function generateStaticParams() { return landings.map((l) => ({ slug: l.slug })); }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -51,7 +62,7 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
       <JsonLd data={graph} />
       <Crumbs items={trail} right={l.keyword} />
       <div style={{ padding: 'clamp(28px,5vw,72px) var(--pad) clamp(20px,3vw,40px)' }}>
-        <Fit as="h1" now className="mega" max={200} lines={l.h1} />
+        <Fit as="h1" now className="mega" max={200} lines={posterLines(l.keyword)} />
         <p className="mono" style={{ marginTop: 18, opacity: 0.7 }}>{l.title}</p>
       </div>
       <Tape />
