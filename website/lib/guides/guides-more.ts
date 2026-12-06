@@ -1325,6 +1325,187 @@ export const moreGuides: Guide[] = [
     ],
   },
 
+  // ───────────────────────────── WHATSAPP PLATFORM ALTERNATIVES (added 6 Dec 2026)
+  {
+    slug: 'aisensy-alternatives-india',
+    checked: '6 December 2026',
+    host: 'apertureautomates.com',
+    path: '/aisensy-alternatives-india',
+    keyword: 'aisensy alternatives india',
+    neutral: true,
+    published: { iso: '2026-12-06', label: '6 December 2026' },
+    title: `AiSensy Alternatives in India (${YEAR}): WhatsApp Platforms Compared`,
+    h1: `AiSensy alternatives for WhatsApp in India (${YEAR})`,
+    description: `Alternatives to AiSensy for WhatsApp Business API in India: WATI, Interakt, Gallabox, Gupshup and Haptik, with published plan prices and what to check before moving.`,
+    quickAnswer: `The right AiSensy alternative depends on what you pay for today. AiSensy lists Basic at ₹1,500 a month with its own message rates and chatbot flows as a ₹2,500 add-on, as checked on 6 December 2026. WATI Growth is ₹2,699 and Gallabox Basic ₹2,999 a month billed quarterly. Interakt Growth is ₹2,799 a month with flows included. Gupshup shows no platform fee and bills usage. Haptik suits enterprises. If the bot must update your own systems, a custom build is the other route.`,
+    intro: [
+      'AiSensy sells WhatsApp broadcasts, a shared inbox and prepaid credits, with chatbot flows and its AI agent as paid add-ons. Teams look at alternatives when add-ons push the bill up, when they need more users in the inbox, or when they want the bot to work with their own systems.',
+      'Details below come from each company’s own pages, read on 6 December 2026. The list is not ranked.',
+    ],
+    criteria: [
+      { t: 'Plan fee and add-ons', d: 'Add chatbot flows, AI replies and extra users to the plan fee before comparing.' },
+      { t: 'Message rates', d: 'Compare each platform’s per-message rates with Meta’s own.' },
+      { t: 'Users included', d: 'Check how many people can use the inbox and what an extra login costs.' },
+      { t: 'Fit with your systems', d: 'Ask what the bot can read and update in your CRM or store.' },
+    ],
+    aperture: {
+      headline: 'If a platform does not fit your process',
+      why: [
+        'Builds chat and WhatsApp bots that answer questions, qualify people, update your own systems and bring in your team when needed.',
+        'AI automations typically ship in 2 to 3 days, confirmed after scoping.',
+        'Quoted after scoping. Meta message charges and model usage are separate from the build.',
+      ],
+      bestFor: 'Businesses whose bot must update their own systems.',
+      proof: [
+        'LiveDelite Interiors: one AI system answering Instagram DMs, WhatsApp and inbound calls, with every lead in one list.',
+        'InterioArty: Arty, a website assistant that qualifies leads and hands them to the team on WhatsApp.',
+      ],
+      timeline: 'Automations 2 to 3 days. Multi-agent systems under a week.',
+    },
+    vendors: [
+      { name: 'WATI', url: 'https://www.wati.io', focus: 'A shared team inbox with automation, AI agents and several messaging channels.', bestFor: 'Teams with several people on one number.', pricing: 'Growth ₹2,699 (3 users), Pro ₹5,799 and Business ₹16,799 (5 users each) a month, billed quarterly. Extra users ₹1,299 on Pro and ₹2,199 on Business. Template messages are charged separately.', source: 'https://www.wati.io/pricing/' },
+      { name: 'Interakt', url: 'https://www.interakt.shop', focus: 'WhatsApp and Instagram tools with a shared inbox, campaigns and chatbot flows.', bestFor: 'Small businesses and online sellers.', pricing: 'On monthly billing, Starter ₹999 (Instagram only), Growth ₹2,799 and Advanced ₹3,799, plus taxes, with unlimited agents. Quarterly Starter is ₹3,499 for WhatsApp or Instagram. Growth message rates: marketing ₹0.958, utility ₹0.150, authentication and service ₹0.128. AI agent add-on ₹3,000.', source: 'https://www.interakt.shop/pricing/' },
+      { name: 'Gallabox', url: 'https://gallabox.com', focus: 'AI agents and a shared inbox for capturing, qualifying and following up leads on WhatsApp, Instagram and web.', bestFor: 'Sales teams that qualify leads on WhatsApp.', pricing: 'Basic ₹2,999 (3 users, 500 AI credits), Essential ₹6,999 (6 users, 2,000 credits) and Advanced ₹16,999 (10 users, 8,000 credits) a month, billed quarterly. Extra users ₹1,200 and ₹1,500. WhatsApp conversation charges are billed separately.', source: 'https://gallabox.com/pricing' },
+      { name: 'Gupshup', url: 'https://www.gupshup.ai', focus: 'Pay for what you send from a prepaid wallet, with a bot builder, live agent dashboard and AI agents across WhatsApp, RCS, SMS and voice.', bestFor: 'Usage-based billing.', pricing: 'Pay as you go shows a ₹0 monthly platform fee, plus message charges and 18% GST. 1,000 AI messages free a month, then ₹1 each.', source: 'https://www.gupshup.ai/pricing' },
+      { name: 'Haptik', url: 'https://www.haptik.ai', focus: 'Enterprise AI agents for support, sales, bookings, lead qualification and voice, with a builder and a choice of AI models.', bestFor: 'Large businesses that want one enterprise platform across chat and voice.', languages: 'Its homepage says 100+ languages.', pricing: 'Not published; ask for a demo and quote.', source: 'https://www.haptik.ai/' },
+    ],
+    choose: [
+      { h: 'Count last month’s messages by type', p: 'Multiply each type by the platform’s rate and add the plan fee and add-ons.' },
+      { h: 'Test the handover', p: 'On a trial, send awkward questions and check a person receives the conversation with its history.' },
+      { h: 'Move templates carefully', p: 'List the approved templates and flows you rely on and move the busiest one first while the old setup keeps running.' },
+    ],
+    costNote: [
+      'Prices change often and exclude taxes unless a page says otherwise. Confirm on the linked page before paying.',
+      'Use the WhatsApp API cost calculator on this site with your own message counts. For a custom build, Aperture Studio quotes build, hosting and AI usage separately after scoping.',
+    ],
+    faqs: [
+      { q: 'What are the best AiSensy alternatives in India?', a: 'WATI, Interakt, Gallabox and Gupshup for self-serve WhatsApp, Haptik for enterprises, and a custom build if the bot must update your own systems.' },
+      { q: 'Is there a cheaper alternative to AiSensy?', a: 'On entry plans checked on 6 December 2026, AiSensy Basic at ₹1,500 a month is lower than WATI, Gallabox or Interakt Growth, but Interakt Starter at ₹3,499 a quarter works out lower per month and Gupshup shows no platform fee. Chatbot flows and AI replies cost extra on AiSensy.' },
+      { q: 'Does AiSensy charge more than Meta per message?', a: 'Its pricing page lists its own India rates, marketing ₹1.09 and ₹0.145 for utility, authentication and service, compared with Meta’s ₹0.8631 and ₹0.115 on the rate card we checked on 1 December.' },
+      { q: 'When is a custom WhatsApp bot better than a platform?', a: 'When the bot must follow steps specific to your business, update your own CRM or store, or hand over to your team under rules a standard flow builder cannot express.' },
+    ],
+  },
+
+  {
+    slug: 'wati-alternatives-india',
+    checked: '6 December 2026',
+    host: 'apertureautomates.com',
+    path: '/wati-alternatives-india',
+    keyword: 'wati alternatives india',
+    neutral: true,
+    published: { iso: '2026-12-06', label: '6 December 2026' },
+    title: `WATI Alternatives in India (${YEAR}): WhatsApp Platforms Compared`,
+    h1: `WATI alternatives for WhatsApp in India (${YEAR})`,
+    description: `Alternatives to WATI for WhatsApp Business API in India: AiSensy, Interakt, Gallabox, Gupshup and Haptik, with published plan prices, users included and what to check before moving.`,
+    quickAnswer: `The right WATI alternative depends on team size and bot needs. WATI Growth is ₹2,699 a month billed quarterly with 3 users, and template messages are charged separately, as checked on 6 December 2026. AiSensy Basic is ₹1,500 a month with 6 logins. Interakt Growth is ₹2,799 a month with unlimited agents. Gallabox Basic is ₹2,999 with 3 users and AI credits. Gupshup shows no platform fee. Haptik suits enterprises.`,
+    intro: [
+      'WATI is built around a shared team inbox, with automation, AI agents and several channels. Plans are billed quarterly and include a set number of users, with extra users charged on higher plans. Teams look at alternatives when they need more people in the inbox, a different billing cycle, or message rates published up front.',
+      'Details below come from each company’s own pages, read on 6 December 2026. The list is not ranked.',
+    ],
+    criteria: [
+      { t: 'Users and seats', d: 'Compare users included and the price of an extra login on each plan.' },
+      { t: 'Billing cycle', d: 'Check whether the price shown per month must be paid quarterly or yearly.' },
+      { t: 'Message charges', d: 'WATI charges template messages separately. Compare rates across platforms.' },
+      { t: 'AI and automation limits', d: 'Look at AI credits, agents and automation triggers per plan.' },
+    ],
+    aperture: {
+      headline: 'If a platform does not fit your process',
+      why: [
+        'Builds chat and WhatsApp bots that answer questions, qualify people, update your own systems and bring in your team when needed.',
+        'AI automations typically ship in 2 to 3 days, confirmed after scoping.',
+        'Quoted after scoping. Meta message charges and model usage are separate from the build.',
+      ],
+      bestFor: 'Businesses whose bot must update their own systems.',
+      proof: [
+        'LiveDelite Interiors: one AI system answering Instagram DMs, WhatsApp and inbound calls, with every lead in one list.',
+        'InterioArty: Arty, a website assistant that qualifies leads and hands them to the team on WhatsApp.',
+      ],
+      timeline: 'Automations 2 to 3 days. Multi-agent systems under a week.',
+    },
+    vendors: [
+      { name: 'AiSensy', url: 'https://aisensy.com', focus: 'A WhatsApp platform with broadcasts, a shared inbox and prepaid message credits. Chatbot flows and the AI agent are separate add-ons.', bestFor: 'A low starting plan fee.', pricing: 'Free plan without broadcasting. Basic ₹1,500 a month with 1 owner and 5 agents, extra agents ₹750. Marketing ₹1.09, utility, authentication and service ₹0.145. Chatbot flows ₹2,500 a month and AI agent ₹1,350 a month with 1,000 AI messages.', source: 'https://aisensy.com/pricing' },
+      { name: 'Interakt', url: 'https://www.interakt.shop', focus: 'WhatsApp and Instagram tools with a shared inbox, campaigns and chatbot flows.', bestFor: 'Small businesses and online sellers.', pricing: 'On monthly billing, Starter ₹999 (Instagram only), Growth ₹2,799 and Advanced ₹3,799, plus taxes, with unlimited agents. Quarterly Starter is ₹3,499 for WhatsApp or Instagram. Growth message rates: marketing ₹0.958, utility ₹0.150, authentication and service ₹0.128. AI agent add-on ₹3,000.', source: 'https://www.interakt.shop/pricing/' },
+      { name: 'Gallabox', url: 'https://gallabox.com', focus: 'AI agents and a shared inbox for capturing, qualifying and following up leads on WhatsApp, Instagram and web.', bestFor: 'Sales teams that qualify leads on WhatsApp.', pricing: 'Basic ₹2,999 (3 users, 500 AI credits), Essential ₹6,999 (6 users, 2,000 credits) and Advanced ₹16,999 (10 users, 8,000 credits) a month, billed quarterly. Extra users ₹1,200 and ₹1,500. WhatsApp conversation charges are billed separately.', source: 'https://gallabox.com/pricing' },
+      { name: 'Gupshup', url: 'https://www.gupshup.ai', focus: 'Pay for what you send from a prepaid wallet, with a bot builder, live agent dashboard and AI agents across WhatsApp, RCS, SMS and voice.', bestFor: 'Usage-based billing.', pricing: 'Pay as you go shows a ₹0 monthly platform fee, plus message charges and 18% GST. 1,000 AI messages free a month, then ₹1 each.', source: 'https://www.gupshup.ai/pricing' },
+      { name: 'Haptik', url: 'https://www.haptik.ai', focus: 'Enterprise AI agents for support, sales, bookings, lead qualification and voice, with a builder and a choice of AI models.', bestFor: 'Large businesses that want one enterprise platform across chat and voice.', languages: 'Its homepage says 100+ languages.', pricing: 'Not published; ask for a demo and quote.', source: 'https://www.haptik.ai/' },
+    ],
+    choose: [
+      { h: 'Match plan to headcount', p: 'List who needs inbox access and price each platform for exactly that number.' },
+      { h: 'Ask for the message rate', p: 'Ask for per-message rates in writing, since the plan fee is only part of the bill.' },
+      { h: 'Test the AI on your own questions', p: 'Run your most common and most awkward customer questions through each AI agent.' },
+    ],
+    costNote: [
+      'Prices change often and exclude taxes unless a page says otherwise. Confirm on the linked page before paying.',
+      'Use the WhatsApp API cost calculator on this site with your own message counts. For a custom build, Aperture Studio quotes build, hosting and AI usage separately after scoping.',
+    ],
+    faqs: [
+      { q: 'What are the best WATI alternatives in India?', a: 'AiSensy, Interakt, Gallabox and Gupshup for self-serve WhatsApp, Haptik for enterprises, and a custom build if the bot must update your own systems.' },
+      { q: 'Is Interakt cheaper than WATI?', a: 'Interakt Growth is ₹2,799 a month on monthly billing plus taxes, against WATI Growth at ₹2,699 billed quarterly, as checked on 6 December 2026. Interakt includes unlimited agents, while WATI Growth includes 3 users.' },
+      { q: 'How many users does WATI include?', a: 'Growth includes 3 users, and Pro and Business include 5. Extra users are ₹1,299 a month on Pro and ₹2,199 on Business.' },
+      { q: 'Does WATI include WhatsApp message charges?', a: 'No. Its pricing page says additional charges apply for template messages.' },
+    ],
+  },
+
+  {
+    slug: 'interakt-alternatives-india',
+    checked: '6 December 2026',
+    host: 'apertureautomates.com',
+    path: '/interakt-alternatives-india',
+    keyword: 'interakt alternatives india',
+    neutral: true,
+    published: { iso: '2026-12-06', label: '6 December 2026' },
+    title: `Interakt Alternatives in India (${YEAR}): WhatsApp Platforms Compared`,
+    h1: `Interakt alternatives for WhatsApp in India (${YEAR})`,
+    description: `Alternatives to Interakt for WhatsApp Business API in India: AiSensy, WATI, Gallabox, Gupshup and Haptik, with published plan prices and what to check before moving.`,
+    quickAnswer: `The right Interakt alternative depends on how you sell. Interakt lists Growth at ₹2,799 a month plus taxes with unlimited agents and chatbot flows, as checked on 6 December 2026. AiSensy Basic is ₹1,500 a month, WATI Growth ₹2,699 and Gallabox Basic ₹2,999 a month billed quarterly. Gupshup shows no platform fee and bills usage. Haptik suits enterprises. A custom build suits bots that must update your own systems.`,
+    intro: [
+      'Interakt combines WhatsApp and Instagram with a shared inbox, campaigns, chatbot flows and a sales CRM, with plans on monthly, quarterly or yearly billing. Teams look at alternatives when they need deeper AI, a different channel mix, or a bot built around their own systems.',
+      'Details below come from each company’s own pages, read on 6 December 2026. The list is not ranked.',
+    ],
+    criteria: [
+      { t: 'Channels', d: 'Check whether you need WhatsApp only, or also Instagram, web and voice.' },
+      { t: 'Billing period', d: 'A quarterly or yearly price shown per month must be paid for the whole period.' },
+      { t: 'AI add-ons', d: 'Compare what AI agents cost and what counts as one AI message or credit.' },
+      { t: 'Message rates', d: 'Compare each platform’s per-message rates with Meta’s.' },
+    ],
+    aperture: {
+      headline: 'If a platform does not fit your process',
+      why: [
+        'Builds chat and WhatsApp bots that answer questions, qualify people, update your own systems and bring in your team when needed.',
+        'AI automations typically ship in 2 to 3 days, confirmed after scoping.',
+        'Quoted after scoping. Meta message charges and model usage are separate from the build.',
+      ],
+      bestFor: 'Businesses whose bot must update their own systems.',
+      proof: [
+        'LiveDelite Interiors: one AI system answering Instagram DMs, WhatsApp and inbound calls, with every lead in one list.',
+        'InterioArty: Arty, a website assistant that qualifies leads and hands them to the team on WhatsApp.',
+      ],
+      timeline: 'Automations 2 to 3 days. Multi-agent systems under a week.',
+    },
+    vendors: [
+      { name: 'AiSensy', url: 'https://aisensy.com', focus: 'A WhatsApp platform with broadcasts, a shared inbox and prepaid message credits. Chatbot flows and the AI agent are separate add-ons.', bestFor: 'A low starting plan fee.', pricing: 'Free plan without broadcasting. Basic ₹1,500 a month with 1 owner and 5 agents, extra agents ₹750. Marketing ₹1.09, utility, authentication and service ₹0.145. Chatbot flows ₹2,500 a month and AI agent ₹1,350 a month with 1,000 AI messages.', source: 'https://aisensy.com/pricing' },
+      { name: 'WATI', url: 'https://www.wati.io', focus: 'A shared team inbox with automation, AI agents and several messaging channels.', bestFor: 'Teams with several people on one number.', pricing: 'Growth ₹2,699 (3 users), Pro ₹5,799 and Business ₹16,799 (5 users each) a month, billed quarterly. Extra users ₹1,299 on Pro and ₹2,199 on Business. Template messages are charged separately.', source: 'https://www.wati.io/pricing/' },
+      { name: 'Gallabox', url: 'https://gallabox.com', focus: 'AI agents and a shared inbox for capturing, qualifying and following up leads on WhatsApp, Instagram and web.', bestFor: 'Sales teams that qualify leads on WhatsApp.', pricing: 'Basic ₹2,999 (3 users, 500 AI credits), Essential ₹6,999 (6 users, 2,000 credits) and Advanced ₹16,999 (10 users, 8,000 credits) a month, billed quarterly. Extra users ₹1,200 and ₹1,500. WhatsApp conversation charges are billed separately.', source: 'https://gallabox.com/pricing' },
+      { name: 'Gupshup', url: 'https://www.gupshup.ai', focus: 'Pay for what you send from a prepaid wallet, with a bot builder, live agent dashboard and AI agents across WhatsApp, RCS, SMS and voice.', bestFor: 'Usage-based billing.', pricing: 'Pay as you go shows a ₹0 monthly platform fee, plus message charges and 18% GST. 1,000 AI messages free a month, then ₹1 each.', source: 'https://www.gupshup.ai/pricing' },
+      { name: 'Haptik', url: 'https://www.haptik.ai', focus: 'Enterprise AI agents for support, sales, bookings, lead qualification and voice, with a builder and a choice of AI models.', bestFor: 'Large businesses that want one enterprise platform across chat and voice.', languages: 'Its homepage says 100+ languages.', pricing: 'Not published; ask for a demo and quote.', source: 'https://www.haptik.ai/' },
+    ],
+    choose: [
+      { h: 'Price both billing periods', p: 'Work out the monthly and quarterly cost of each plan for your team.' },
+      { h: 'Check the AI line', p: 'A menu bot and an AI agent that writes replies are priced differently.' },
+      { h: 'Keep opt-ins and templates', p: 'List approved templates and consent records you must carry across before moving.' },
+    ],
+    costNote: [
+      'Prices change often and exclude taxes unless a page says otherwise. Confirm on the linked page before paying.',
+      'Use the WhatsApp API cost calculator on this site with your own message counts. For a custom build, Aperture Studio quotes build, hosting and AI usage separately after scoping.',
+    ],
+    faqs: [
+      { q: 'What are the best Interakt alternatives in India?', a: 'AiSensy, WATI, Gallabox and Gupshup for self-serve WhatsApp, Haptik for enterprises, and a custom build if the bot must update your own systems.' },
+      { q: 'How much does Interakt cost?', a: 'As checked on 6 December 2026: Starter ₹999 a month for Instagram only, Growth ₹2,799 and Advanced ₹3,799 a month on monthly billing, plus taxes. Quarterly Starter is ₹3,499 for WhatsApp or Instagram. Message charges and the ₹3,000 AI agent add-on are extra.' },
+      { q: 'Does Interakt include chatbot flows?', a: 'Growth adds FAQ automations and linear chatbot flows, and Advanced adds branching flows with API calls. The Starter plan does not include flows.' },
+      { q: 'Is there an Interakt alternative with no monthly fee?', a: 'Gupshup’s pay-as-you-go plan shows a ₹0 monthly platform fee plus message charges and GST. AiSensy has a free plan, but it does not include broadcasting.' },
+    ],
+  },
+
   // ───────────────────────────── EXOTEL AND KNOWLARITY ALTERNATIVES FOR AI CALLING (added 30 Nov 2026)
   {
     slug: 'exotel-knowlarity-alternatives-ai-calling',
