@@ -86,7 +86,7 @@ export const depth: Record<string, Depth> = {
     services: [
       { slug: 'multi-agent-system-development', label: 'Multi-agent system development' },
       { slug: 'ai-agent-development', label: 'AI agent development company in India' },
-      { slug: 'n8n-automation-services', label: 'n8n automation services' },
+      { slug: 'n8n-automation-services', label: 'n8n developers in India' },
     ],
   },
   interioarty: {

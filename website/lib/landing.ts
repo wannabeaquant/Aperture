@@ -52,7 +52,7 @@ export const landings: Landing[] = [
     title: 'n8n Automation Services and n8n Developers in India',
     description: 'n8n automation services from Aperture Studio: workflow design, AI agents inside n8n, self-hosting, and Zapier or Make migrations. Typical delivery 2 to 3 days.',
     h1: ['"N8N', 'AUTOMATION"'],
-    lead: 'We build n8n workflows for teams that have outgrown Zapier or want automation with real AI in it. That means workflow design, AI agent steps, integrations with your CRM and WhatsApp, error handling and monitoring, on n8n Cloud or self-hosted.',
+    lead: 'Our n8n developers in Gurugram, India build and maintain workflows for teams that have outgrown Zapier or want automation with real AI in it. That means workflow design, AI agent steps, integrations with your CRM and WhatsApp, error handling and monitoring, on n8n Cloud or self-hosted.',
     build: ['New n8n workflows end to end', 'AI agent and LLM steps inside n8n', 'CRM, WhatsApp, email and Sheets integrations', 'Self-hosted n8n with monitoring', 'Zapier and Make migrations', 'Retries, error alerts and logging'],
     how: [
       { t: 'Pick the workflow', d: 'We start with the one workflow that costs your team the most hours.' },

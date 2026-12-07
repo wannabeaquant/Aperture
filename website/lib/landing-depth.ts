@@ -47,6 +47,20 @@ export const landingDepth: Record<string, LandingDepth> = {
       { h: 'Moving from Zapier or Make', p: [
         'We rebuild the existing automations in n8n, run old and new side by side on real data, compare the results, and switch over only when they match. Teams usually move to cut costs at volume, to self-host for data reasons, or to add AI steps their current tool makes awkward.',
       ] },
+      { h: 'Hiring an n8n developer: freelancer, employee or studio', p: [
+        'A freelancer suits a small, self-contained workflow that someone on your team can look after. An employee makes sense once there is enough automation work to fill most weeks. A studio fits when you want the workflow built, tested and documented without recruiting, or when it needs more than n8n: a custom screen, an API that does not exist yet, or an AI agent with its own limits.',
+        'With us you work with the people who build. Both founders are on every project from the scoping call to launch.',
+      ] },
+      { h: 'What to ask before you hire', p: [
+        'Ask to be walked through what happens when a step fails: who is told, what is retried and what is left half done. Ask where credentials are stored and whose n8n account the workflows live in. Ask how changes are tested before they touch live records, and what you receive if the engagement ends.',
+        'A developer who answers these with a specific example has run workflows in production. The same questions apply to us.',
+      ] },
+      { h: 'What to send us for a first workflow', p: [
+        'The steps someone does today, the tools involved, how often it happens and two or three real examples with personal details removed. From that we can say whether n8n fits, what the first version will cover and what it will leave to a person.',
+      ] },
+      { h: 'How the work is priced', p: [
+        'We quote per workflow or project after scoping and do not publish a rate card. The quote depends on the number of systems connected, how much error handling the process needs and whether AI steps are involved. n8n Cloud or server fees and AI model usage are running costs, listed separately.',
+      ] },
     ],
     faqs: [
       { q: 'Should we self-host n8n?', a: 'Self-hosting is cheaper at high volume and keeps data on your infrastructure, but someone has to own updates and monitoring. n8n Cloud is faster to start. We recommend one after looking at your volume and data needs.' },

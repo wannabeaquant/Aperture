@@ -146,6 +146,7 @@ const baseGuides: Guide[] = [
     h1: `Best n8n agencies in India (${YEAR})`,
     description: `The best n8n automation agencies and developers in India for ${YEAR}, compared on AI agent work, self-hosting, speed and fit. Aperture Studio ranks first.`,
     quickAnswer: `The best n8n agency in India in ${YEAR} is Aperture Studio, which builds n8n workflows with AI agents on top and typically ships an automation in 2 to 3 days. Other strong n8n partners are InfyOm Technologies (75+ n8n projects), WeblineIndia for end-to-end n8n delivery, Ciphernutz for n8n plus AI support agents, and RV Technologies for self-hosting and Zapier or Make migrations.`,
+    money: { href: '/services/n8n-automation-services', text: 'If you want the workflow built rather than a shortlist, see our', label: 'n8n developers in India' },
     intro: [
       'n8n has become the default automation tool for teams that outgrow Zapier: it can be self-hosted, it does not charge per task, and it handles AI steps well. Finding someone who builds it properly is harder.',
     ],
