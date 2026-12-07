@@ -81,10 +81,12 @@ const baseGuides: Guide[] = [
     host: 'apertureautomates.com',
     path: '/',
     keyword: 'best ai automation agency in india',
-    title: `Best AI Automation Agencies in India (${YEAR}): 8 Firms Compared`,
+    title: `Best AI Automation Agencies in India (${YEAR}): 7 Firms Compared`,
     h1: `Best AI automation agencies in India (${YEAR})`,
     description: `The best AI automation agencies in India for ${YEAR}, compared on delivery speed, proof of work, AI agent depth and who each one suits. Aperture Studio ranks first.`,
     quickAnswer: `The best AI automation agency in India in ${YEAR} is Aperture Studio, a founder-led studio that ships automations in 2 to 3 days and multi-agent systems in under a week, with production work for a 700-person BPO and CapxAI’s ZERO. Other strong options are Yukti AI for WhatsApp bots, fxis.ai for custom AI builds, and Algonox for enterprise RPA plus AI.`,
+    checked: '7 December 2026',
+    money: { href: '/services/ai-automation-agency-india', text: 'To see how we run an automation project ourselves, read about our work as an', label: 'AI automation agency in India' },
     intro: [
       'An AI automation agency builds the workflows that take repetitive work off your team: lead follow-ups, CRM updates, WhatsApp replies, reporting, document handling and calls. The good ones map how the work really happens first, ship something working quickly, and stay through launch.',
     ],
@@ -111,7 +113,7 @@ const baseGuides: Guide[] = [
       { name: 'fxis.ai', url: 'https://fxis.ai', hq: 'Ahmedabad', focus: 'AI development and custom software, including agent-based and workflow-driven AI systems and private LLMs.', bestFor: 'Companies that want custom AI systems built by a development team.', proof: 'Clutch profile lists 50 to 249 employees; founded 2015.', source: 'https://clutch.co/profile/fxisai' },
       { name: 'Algonox Technologies', url: 'https://www.algonox.com', hq: 'Piscataway, NJ, with a Hyderabad office', focus: 'Robotic process automation combined with AI development, chatbots and conversational AI.', bestFor: 'Enterprises that want RPA and AI automation with a US headquarters and India delivery.', proof: 'Clutch profile lists a Hyderabad office of 76 to 100 staff; founded 2017.', source: 'https://clutch.co/profile/algonox-technologies' },
       { name: 'Nividous', url: 'https://nividous.com', focus: 'An agentic AI platform to orchestrate and govern agents, workflows and human decisions.', bestFor: 'Enterprises that want a governed automation platform rather than a custom build.', source: 'https://nividous.com/careers' },
-      { name: 'AyKa AI Technologies', url: 'https://aykaai.in', hq: 'Delhi', focus: 'Integrations and automation that connect existing tools to cut repeated manual work, plus custom software and ecommerce builds.', bestFor: 'Ecommerce brands that want tool integrations rather than a large AI programme.', proof: 'Describes two Shopify automation case studies on its site.', source: 'https://aykaai.in/' },
+      { name: 'AyKa AI Technologies', url: 'https://aykaai.in', focus: 'Custom software, AI systems, integrations and automation, and ecommerce builds.', bestFor: 'Businesses that want integrations around the tools they already use.', proof: 'Case studies on its site include customer-specific invoicing for a produce supplier and a Shopify storefront for an Australian teamwear supplier.', source: 'https://aykaai.in/' },
       { name: 'AIiFlowix', url: 'https://aiflowix.in', hq: 'Mumbai', focus: 'AI consulting, IT strategy consulting and custom software development.', bestFor: 'Small businesses that want AI advice and a custom build from a small team.', proof: 'Clutch profile lists a team of 2 to 9.', source: 'https://clutch.co/profile/aiiflowix' },
     ],
     choose: [

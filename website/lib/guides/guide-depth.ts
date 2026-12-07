@@ -255,7 +255,7 @@ export const guideDepth: Record<string, Depth> = {
 
   // ───────────────────────────── AI AUTOMATION AGENCIES
   'best-ai-automation-agencies-india': {
-    updated: NOV29,
+    updated: { iso: '2026-12-07', label: '7 December 2026' },
     sections: [
       {
         h: 'What Indian businesses automate first',
@@ -280,6 +280,32 @@ export const guideDepth: Record<string, Depth> = {
             ['Custom software', 'A CRM, portal or internal tool built for your process', 'Your process does not fit any off-the-shelf tool'],
           ],
         },
+      },
+      {
+        h: 'Which agency suits which job',
+        p: ['Start from the job you need done, then shortlist. These pairings follow what each firm says about its own work in the list above.'],
+        table: {
+          head: ['Your job', 'Firms to look at', 'What to ask them'],
+          rows: [
+            ['Follow-ups, WhatsApp and CRM updates for a small team', 'Aperture Studio, Yukti AI', 'Who builds it, and what runs in the first week'],
+            ['AI agents or multi-agent systems', 'Aperture Studio, fxis.ai', 'Which agent systems people already use in production'],
+            ['Enterprise RPA alongside AI', 'Algonox Technologies, Nividous', 'How approvals, audit logs and licences work'],
+            ['Connecting ecommerce and billing tools', 'AyKa AI Technologies', 'What happens when one of the connected tools fails'],
+            ['Advice first, then a small build', 'AIiFlowix', 'What you will have at the end if you stop after the advice'],
+          ],
+        },
+      },
+      {
+        h: 'What to send an AI automation agency before the first call',
+        p: ['A quote is only as good as the description behind it. Sending these to every agency on your shortlist also makes their answers comparable:'],
+        list: [
+          'The task, written as the steps a person takes today, including the cases that go wrong.',
+          'How often it happens in a week and how long it takes each time.',
+          'The tools involved, such as your CRM, WhatsApp number, dialer, accounting software and spreadsheets, and whether you can give API access.',
+          'Two or three real examples of inputs, with personal details removed.',
+          'Which steps may run on their own and which need a person to approve them.',
+          'The number you want to move, such as time to first reply or hours of data entry.',
+        ],
       },
       {
         h: 'Red flags when hiring an AI automation agency',
