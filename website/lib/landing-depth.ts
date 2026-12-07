@@ -178,7 +178,7 @@ export const landingDepth: Record<string, LandingDepth> = {
         'A custom CRM is built around how your team actually works, so the data is entered once and every report comes from it.',
       ] },
       { h: 'What we have built', p: [
-        'For Calling 24o7, a 700-person BPO, we built one operating system covering calling, CRM, workforce records, QA, incentives and client reporting. For PriBhum Nest we built a PG platform with a mobile app for owners and students, an admin panel and a Supabase backend for listings, bed availability, KYC, rewards and analytics. For FirstQA we redesigned their SaaS platform and added a client-facing test management dashboard.',
+        'For Calling 24o7, a 700-person BPO, we built one operating system covering calling, CRM, workforce records, QA, incentives and client reporting. For PriBhum Nest we built a PG platform with a mobile app for owners and students, an admin panel and a Supabase backend for listings, bed availability, KYC, rewards and analytics.',
       ] },
       { h: 'AI where it helps', p: [
         'Inside a CRM, AI is most useful for the slow parts: summarising calls, drafting follow-ups, scoring and routing leads, and flagging records that need attention. We add it to specific steps rather than everywhere.',

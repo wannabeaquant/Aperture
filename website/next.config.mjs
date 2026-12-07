@@ -7,7 +7,7 @@ export default {
   outputFileTracingRoot: root,
   async redirects() {
     // Directory crawlers look for an about page by name.
-    return [{ source: '/about', destination: '/studio', permanent: true }, { source: '/about-us', destination: '/studio', permanent: true }, { source: '/process', destination: '/studio', permanent: true }];
+    return [{ source: '/about', destination: '/studio', permanent: true }, { source: '/about-us', destination: '/studio', permanent: true }, { source: '/process', destination: '/studio', permanent: true }, { source: '/work/firstqa', destination: '/work', permanent: true }];
   },
   async headers() {
     // Only the direct .md addresses stay out of the index; the same text served at the page's own URL must not.

@@ -193,7 +193,6 @@ export const landings: Landing[] = [
     work: [
       { slug: 'calling-24o7', name: 'Calling 24o7', why: 'Dialer, CRM, workforce, QA, incentives and client reporting in one product for a 700-person BPO.' },
       { slug: 'pribhum-nest', name: 'PriBhum Nest', why: 'Admin panel and app for listings, enquiries, KYC and rewards.' },
-      { slug: 'firstqa', name: 'FirstQA', why: 'A client-facing test management dashboard and QA workflow tooling.' },
     ],
     timeline: 'Depends on the number of modules. A founder scopes it with you and we ship the first screens early.',
     faqs: [

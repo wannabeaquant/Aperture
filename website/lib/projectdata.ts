@@ -8,7 +8,7 @@ export const TITLE = 'What Businesses Hire an AI Studio to Build: Data From Our 
 export const DESC = 'What Aperture Studio has built across its published projects, grouped by type: operating software, lead assistants, agent systems, apps and websites, with timelines and labelled time-saving estimates.';
 
 export const groups: { t: string; d: string; slugs: string[] }[] = [
-  { t: 'Apps, portals and SaaS platforms', d: 'Customer apps, admin panels, borrower and student portals, and SaaS dashboards.', slugs: ['pribhum-nest', 'firstqa', 'rsvd-capital', 'luminar-fintech', 'roccs-academy'] },
+  { t: 'Apps, portals and SaaS platforms', d: 'Customer apps, admin panels, borrower and student portals, and SaaS dashboards.', slugs: ['pribhum-nest', 'rsvd-capital', 'luminar-fintech', 'roccs-academy'] },
   { t: 'Websites', d: 'Marketing sites, storefronts with payments, and community sites.', slugs: ['owasp', 'ch-plus-partners', 'vellar'] },
   { t: 'Operating software for calling floors', d: 'Dialer, CRM, QA, incentives and client reporting in one system, with AI calling.', slugs: ['calling-24o7', 'persuaders'] },
   { t: 'AI lead assistants', d: 'Assistants on the website, WhatsApp, Instagram and phone that qualify leads and hand them to the team.', slugs: ['interioarty', 'livedelite-interiors'] },

@@ -143,23 +143,6 @@ export const depth: Record<string, Depth> = {
       { slug: 'custom-crm-development', label: 'Custom CRM development company in India' },
     ],
   },
-  firstqa: {
-    challenge: 'FirstQA runs quality assurance for its clients. Its platform needed a clearer interface, parts of the QA workflow were repetitive manual work, and clients had no direct view of how their testing was going.',
-    how: [
-      { t: 'Platform redesign', d: 'We redesigned the SaaS platform interface so the team and clients can find and work through tests more easily.' },
-      { t: 'QA workflow automation', d: 'We built tooling that automates repetitive parts of the QA workflow, so testers spend their time on the testing itself.' },
-      { t: 'Client dashboard', d: 'A client-facing dashboard lets FirstQA’s own customers follow test management without asking for updates.' },
-    ],
-    outcome: 'FirstQA now has a redesigned platform, tooling that takes repetitive steps out of its QA workflow, and a dashboard its clients use to follow their tests. Both founders worked on it from scoping to launch.',
-    faqs: [
-      { q: 'What did Aperture Studio build for FirstQA?', a: 'A redesign of the SaaS platform, QA workflow automation tooling and a client-facing test management dashboard.' },
-      { q: 'Can you automate parts of a QA process?', a: 'Yes. We automate the repetitive, rule-based steps and keep people on the judgement calls, as we did for FirstQA.' },
-    ],
-    services: [
-      { slug: 'custom-crm-development', label: 'Custom CRM development' },
-      { slug: 'ai-automation-agency-india', label: 'AI automation' },
-    ],
-  },
   'rsvd-capital': {
     challenge: 'RSVD Capital is a microfinance company that needed a brand, a website that explains its lending clearly, and a way for borrowers to see where their application stands without calling the office.',
     how: [

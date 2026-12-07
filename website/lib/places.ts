@@ -49,7 +49,6 @@ export const placeLandings: Landing[] = [
     ],
     work: [
       { slug: 'zero-capxai', name: 'CapxAI', why: 'The mainnet product behind ZERO: agent workspace, orchestration, persistent outputs and controls.' },
-      { slug: 'firstqa', name: 'FirstQA', why: 'A redesigned SaaS platform, QA workflow automation and a client-facing test dashboard.' },
       { slug: 'aigtm-channel', name: 'AIGTM Channel', why: 'A multi-agent system that runs outbound email campaigns and qualifies replies.' },
     ],
     timeline: 'A multi-agent system typically has a first working version in under a week. Integrations with your own product depend on its APIs and are dated after scoping.',
@@ -106,7 +105,6 @@ export const placeLandings: Landing[] = [
     work: [
       { slug: 'calling-24o7', name: 'Calling 24o7', why: 'Calling, CRM, QA, incentives and client reporting for a 700-person BPO, in one system.' },
       { slug: 'persuaders', name: 'Persuaders', why: 'A 24/7 floor of 300 to 400 people serving more than fifteen enterprise partners.' },
-      { slug: 'firstqa', name: 'FirstQA', why: 'QA workflow tooling and a dashboard clients use to follow test management.' },
     ],
     timeline: 'Small automations take 2 to 3 days. Software for a calling floor or plant is moved over in stages, with dates set after a site visit or scoping call.',
     faqs: [
