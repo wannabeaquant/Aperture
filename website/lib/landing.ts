@@ -205,8 +205,8 @@ export const landings: Landing[] = [
   {
     slug: 'ai-calling-software',
     keyword: 'ai calling software in india',
-    title: 'AI Calling Software in India, in Hindi and Regional Languages',
-    description: 'AI calling for sales, collections, reminders and support in Hindi and regional languages, built into your CRM and dialer with transfer to a person. By Aperture Studio.',
+    title: 'AI Calling Software in India: Automated Calls in Hindi',
+    description: 'AI calling software for automated sales calls, telecalling, collections and reminders in Hindi and regional languages, connected to your CRM and dialer.',
     h1: ['"AI', 'CALLING"'],
     lead: 'We set up AI calling that makes and takes calls for approved workflows such as lead qualification, payment reminders, confirmations and support, in Hindi and regional languages, and transfers to a person when needed. It runs inside your CRM and dialer, with outcomes logged and reported.',
     build: ['Outbound qualification and reminders', 'Inbound answering and routing', 'Hindi, Hinglish and regional languages', 'Transfer to a person with context', 'CRM and dialer integration', 'Call outcomes and QA reporting'],

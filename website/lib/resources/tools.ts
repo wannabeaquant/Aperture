@@ -290,7 +290,7 @@ export const TOOLS: Tool[] = [
     slug: 'voice-ai-companies-india', wave: 1, kind: 'directory',
     name: 'Voice AI companies in India',
     blurb: '19 voice AI, AI calling and call centre software companies, with a source for every fact.',
-    title: 'Voice AI and AI Calling Companies in India: Directory',
+    title: 'Top Voice AI and AI Calling Companies in India: Directory',
     h1: 'Voice AI and AI calling companies in India',
     description: 'A directory of voice AI, AI calling and call centre software companies serving Indian businesses, with what each one offers, languages and published pricing where the company states it, and a source link for every entry.',
     answer: 'This directory lists the companies Aperture Studio has researched for its guides to voice AI and AI calling in India. Each entry says what the company offers and, where the company publishes them, its languages and prices, with a link to the page the facts came from. It is a reference list, not a ranking.',

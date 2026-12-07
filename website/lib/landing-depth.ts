@@ -218,6 +218,10 @@ export const landingDepth: Record<string, LandingDepth> = {
       { h: 'Which calls to hand to AI', p: [
         'AI calling works on approved, repeatable workflows: qualifying new leads, confirming orders and appointments, payment and renewal reminders, collecting feedback and answering common support questions. Calls that need negotiation, empathy or judgement stay with people, and the AI transfers them with the context it has gathered.',
       ] },
+      { h: 'Automated calling software and AI calling', p: [
+        'Older automated calling software plays a recorded message or an IVR menu and asks the caller to press keys. AI calling software holds a spoken conversation: it understands the answer, asks the next question and records the outcome.',
+        'For simple confirmations either approach can work. For qualifying leads, answering questions or telecalling where the customer talks back, the conversation is what makes the call useful, so that is where AI calling earns its cost.',
+      ] },
       { h: 'Languages and testing', p: [
         'Our AI calling covers approved workflows in five languages, including Hindi. Each workflow is tested with real calls in each language before it scales, and the script is adjusted based on what callers actually say.',
       ] },
@@ -230,6 +234,7 @@ export const landingDepth: Record<string, LandingDepth> = {
       { q: 'Can AI calling replace our agents?', a: 'It takes the repetitive calls so your agents spend their time on the ones that need a person. Most teams use both.' },
       { q: 'How do you measure if it works?', a: 'By outcomes per call, such as confirmations, qualified leads and payments promised, compared with your agents on the same workflow.' },
       { q: 'Does it work with our existing dialer?', a: 'Usually, yes. We connect to your telephony and CRM, or include a dialer if you need one.' },
+      { q: 'Can it be used for cold calling?', a: 'Promotional calls in India have to follow TRAI rules, including Do Not Disturb preferences and registered telemarketing numbers. We set up campaigns for enquiries, consented leads and existing customers, and agree anything beyond that with you before it goes live.' },
       { q: 'Is this an AI telecaller?', a: 'Yes, that is a common name for it. It calls leads or customers on an approved script, logs the outcome in your CRM and transfers the call when a person is needed.' },
     ],
   },

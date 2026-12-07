@@ -28,7 +28,7 @@ const organization = (): Node => ({
   '@type': ['Organization', 'ProfessionalService'],
   '@id': ORG,
   name: SITE_NAME,
-  alternateName: ['Aperture', 'Aperture Studios', 'Aperture CM', 'Aperture AI Studio', 'aperturecm.in'],
+  alternateName: ['Aperture', 'Aperture Studios', 'Aperture AI', 'Aperture CM', 'Aperture AI Studio', 'aperturecm.in'],
   url: abs('/'),
   logo: { '@type': 'ImageObject', '@id': `${SITE_URL}/#logo`, url: abs('/img/aperture-lockup.png'), caption: 'Aperture Studio' },
   image: abs('/opengraph-image'),
