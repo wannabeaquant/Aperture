@@ -43,7 +43,7 @@ export default function Contact() {
           {booking && (
             <a href={booking} target="_blank" rel="noreferrer" className="wa-card" style={{ background: 'var(--bl)', color: '#fff' }} data-cur="BOOK">
               <p className="mono">PREFER A TIME THAT SUITS YOU?</p>
-              <p className="big" style={{ fontSize: 'clamp(30px,3.4vw,52px)' }}>BOOK 15 MINUTES <Arr d="ne" /></p>
+              <p className="big" style={{ fontSize: 'clamp(30px,3.4vw,52px)' }}>BOOK 30 MINUTES <Arr d="ne" /></p>
             </a>
           )}
           <div style={{ border: '3px solid var(--k)', padding: 22 }}>
