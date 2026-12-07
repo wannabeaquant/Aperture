@@ -398,6 +398,8 @@ html:has(dialog[open]) { overflow: hidden; }
   .lp:not(:has(.lp-grid)) > :first-child { grid-column: 1; grid-row: 1 / span 40; position: sticky; top: 84px; margin-bottom: 0; }
   .lp:not(:has(.lp-grid)) > :nth-child(2) { margin-top: 0 !important; }
 }
+.lp-proof { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; font-family: var(--mono, ui-monospace, monospace); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; opacity: .75; }
+.lp-proof li::before { content: '+ '; }
 .lp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
 .lp-grid h2 { font-size: clamp(20px, 2vw, 28px); font-weight: 900; text-transform: uppercase; letter-spacing: -.02em; line-height: 1.05; margin: 8px 0; }
 .lp-grid p, .lp-faq p, .lp-time { font-size: 17px; line-height: 1.55; max-width: 76ch; }

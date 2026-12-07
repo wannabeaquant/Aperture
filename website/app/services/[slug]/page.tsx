@@ -14,6 +14,10 @@ import { landings } from '@/lib/landing';
 import { landingDepth } from '@/lib/landing-depth';
 import { page } from '@/lib/schema';
 import { abs, SITE_URL, BOOKING_URL, AUTHOR } from '@/lib/site';
+import { waLink } from '@/lib/contact';
+import { founders } from '@/lib/data';
+
+import { PROOF, AFTER, COST_NOTE, costOf } from '@/lib/after-booking';
 
 export const dynamicParams = false;
 
@@ -45,6 +49,8 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
   const d = landingDepth[l.slug];
   const faqs = [...l.faqs, ...(d?.faqs || [])];
   const city = cityOf(l);
+  const wa = waLink(founders[0].phone, `Hi Aperture Studio, I found your page on ${l.title}. I would like to talk about `);
+  const cost = costOf(l.slug);
   const trail: Crumb[] = isLocation(l)
     ? [{ name: 'Locations', href: '/locations' }, ...(city && city.slug !== l.slug ? [{ name: city.name, href: `/services/${city.slug}` }] : []), { name: l.place || city?.name || l.keyword, href: path }]
     : [{ name: 'Services', href: '/services' }, { name: l.title, href: path }];
@@ -73,8 +79,10 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
           <p className="lead">{l.lead}</p>
           <div className="cta-row" style={{ marginTop: 28 }}>
             <a href={BOOKING_URL} target="_blank" rel="noreferrer" className="btn k">Book a 30-min call</a>
+            <a href={wa} target="_blank" rel="noreferrer" className="btn">WhatsApp us</a>
             <ChatButton className="btn">Describe your project</ChatButton>
           </div>
+          <ul className="lp-proof">{PROOF.map((t) => (<li key={t}>{t}</li>))}</ul>
         </div>
         <ol className="built">{l.build.map((t, n) => (<li key={t}><span>0{n + 1}</span>{t}</li>))}</ol>
       </section>
@@ -98,10 +106,18 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
       </section>
 
       <section className="lp">
+        <p className="mono">AFTER YOU BOOK</p>
+        <div className="lp-grid">
+          {AFTER.map((h, n) => (<div key={h.t}><span className="mono">0{n + 1}</span><h2>{h.t}</h2><p>{h.d}</p></div>))}
+        </div>
+        <p className="lp-time" style={{ marginTop: 24 }}>{COST_NOTE} {cost.map((c, n) => (<span key={c.href}>{n > 0 && ' or the '}<Link className="ulink" href={c.href}>{c.label}</Link></span>))}.</p>
+      </section>
+
+      <section className="lp">
         <p className="mono">QUESTIONS</p>
         <div className="lp-faq">{faqs.map((f) => (<details key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>))}</div>
         {l.guide && <p className="lp-time">Comparing options? Read our guide: <a className="ulink" href={guideHref(l.guide.href)}>{l.guide.label}</a>.</p>}
-        <div className="cta-row" style={{ marginTop: 28 }}><a href={BOOKING_URL} target="_blank" rel="noreferrer" className="btn k">Book a 30-min call</a><ChatButton className="btn">Chat with a founder</ChatButton></div>
+        <div className="cta-row" style={{ marginTop: 28 }}><a href={BOOKING_URL} target="_blank" rel="noreferrer" className="btn k">Book a 30-min call</a><a href={wa} target="_blank" rel="noreferrer" className="btn">WhatsApp us</a><ChatButton className="btn">Chat with a founder</ChatButton></div>
       </section>
       {l.place && !FROZEN.has(l.slug) && <WhereWeWork slug={l.slug} place={l.place} />}
       {!FROZEN.has(l.slug) && <Author />}

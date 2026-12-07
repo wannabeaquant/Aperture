@@ -3,6 +3,7 @@
 import { clients, services, steps, founders, stack, chunks } from './data';
 import { landings } from './landing';
 import { landingDepth } from './landing-depth';
+import { AFTER, COST_NOTE, costOf } from './after-booking';
 import { depth } from './casedepth';
 import { ADDRESS_LINE, AUTHOR, BOOKING_URL, CONTACT_EMAIL, SITE_DESC, abs } from './site';
 import { FROZEN } from './frozen';
@@ -83,6 +84,8 @@ function landing(slug: string): string | null {
     ...(landingDepth[l.slug]?.sections || []).flatMap((sec) => [`## ${sec.h}`, '', ...sec.p.flatMap((x) => [x, ''])]),
     '## Related work', '', ...l.work.map((w) => `- [${w.name}](${abs(`/work/${w.slug}`)}): ${w.why}`), '',
     '## Timeline', '', l.timeline, '',
+    '## After you book', '', ...AFTER.map((h) => `- **${h.t}.** ${h.d}`), '',
+    `${COST_NOTE} ${costOf(l.slug).map((c) => `[${c.label}](${abs(c.href)})`).join(' or the ')}.`, '',
     '## Frequently asked questions', '', ...[...l.faqs, ...(landingDepth[l.slug]?.faqs || [])].flatMap((f) => [`### ${f.q}`, '', f.a, '']),
     ...(l.guide ? [`Related guide: [${l.guide.label}](${guideHref(l.guide.href)})`, ''] : []),
     ...(FROZEN.has(slug) ? [] : authorLine()),
