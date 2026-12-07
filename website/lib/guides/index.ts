@@ -203,6 +203,7 @@ const baseGuides: Guide[] = [
     h1: `Best AI agent development companies in India (${YEAR})`,
     description: `The best AI agent development companies in India for ${YEAR}, compared on shipped agent systems, multi-agent depth, speed and fit. Aperture Studio ranks first.`,
     quickAnswer: `The best AI agent development company in India in ${YEAR} is Aperture Studio, which built the agent product behind CapxAI’s ZERO and ships multi-agent systems in under a week. Other strong options are Intuz for agentic systems on LangGraph and CrewAI, Vegavid for multi-system enterprise agents, SoluLab for a published fixed price per agent, and Q3 Technologies for large enterprise teams.`,
+    money: { href: '/services/ai-agent-development', text: 'If you already know the job you want an agent to do, see how we work as an', label: 'AI agent development company in India' },
     intro: [
       'An AI agent is software that can decide what to do next, use your tools and data, and finish a task without someone guiding each step. Building one that works reliably in production is very different from a demo, and most lists of “top AI agent developers” do not separate the two.',
     ],

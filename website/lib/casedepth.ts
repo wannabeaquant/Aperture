@@ -66,7 +66,7 @@ export const depth: Record<string, Depth> = {
     ],
     services: [
       { slug: 'multi-agent-system-development', label: 'Multi-agent system development' },
-      { slug: 'ai-agent-development', label: 'AI agent development' },
+      { slug: 'ai-agent-development', label: 'AI agent development company in India' },
       { slug: 'ai-automation-agency-india', label: 'AI automation agency in India' },
     ],
   },
@@ -85,7 +85,7 @@ export const depth: Record<string, Depth> = {
     ],
     services: [
       { slug: 'multi-agent-system-development', label: 'Multi-agent system development' },
-      { slug: 'ai-agent-development', label: 'AI agent development' },
+      { slug: 'ai-agent-development', label: 'AI agent development company in India' },
       { slug: 'n8n-automation-services', label: 'n8n automation services' },
     ],
   },
@@ -140,7 +140,7 @@ export const depth: Record<string, Depth> = {
       { q: 'Who uses the platform?', a: 'Two roles: PG owners and students, with operations staff working in the admin panel.' },
     ],
     services: [
-      { slug: 'custom-crm-development', label: 'Custom CRM and internal tools' },
+      { slug: 'custom-crm-development', label: 'Custom CRM development company in India' },
     ],
   },
   firstqa: {
@@ -156,7 +156,7 @@ export const depth: Record<string, Depth> = {
       { q: 'Can you automate parts of a QA process?', a: 'Yes. We automate the repetitive, rule-based steps and keep people on the judgement calls, as we did for FirstQA.' },
     ],
     services: [
-      { slug: 'custom-crm-development', label: 'Custom CRM and internal tools' },
+      { slug: 'custom-crm-development', label: 'Custom CRM development' },
       { slug: 'ai-automation-agency-india', label: 'AI automation' },
     ],
   },
@@ -207,7 +207,7 @@ export const depth: Record<string, Depth> = {
       { q: 'Do you work with education businesses?', a: 'Yes. Coaching institutes and education businesses are among the sectors we build for.' },
     ],
     services: [
-      { slug: 'custom-crm-development', label: 'Custom CRM and internal tools' },
+      { slug: 'custom-crm-development', label: 'Custom CRM development in India' },
     ],
   },
   owasp: {

@@ -131,7 +131,7 @@ export const landings: Landing[] = [
     title: 'AI Agent Development Company in India',
     description: 'Custom AI agents and multi-agent systems that use your tools and data, stay inside limits you set, and ship in under a week. Built by Aperture Studio.',
     h1: ['"AI AGENT', 'DEVELOPMENT"'],
-    lead: 'We build AI agents that work with your own data and tools, remember context and stay inside the limits you set, and multi-agent systems where specialist agents plan a job, pass work along and check each other’s results. Multi-agent systems typically ship in under a week.',
+    lead: 'Aperture Studio is an AI agent development company in Gurugram, India. We build AI agents that work with your own data and tools, remember context and stay inside the limits you set, and multi-agent systems where specialist agents plan a job, pass work along and check each other’s results. Multi-agent systems typically ship in under a week.',
     build: ['Single-task agents for one job', 'Multi-agent systems with hand-offs', 'Tool use: CRM, email, Sheets, internal APIs', 'Memory and persistent outputs', 'Permissions, limits and human approval', 'Logs and monitoring'],
     how: [
       { t: 'One job first', d: 'We start with one well-defined job the agent can do reliably.' },
@@ -147,7 +147,7 @@ export const landings: Landing[] = [
       { q: 'What is the difference between a chatbot and an AI agent?', a: 'A chatbot answers questions. An agent takes actions: it looks things up, updates records, sends messages and finishes tasks within limits you set.' },
       { q: 'How fast can you build one?', a: fast },
       { q: 'Who owns the code and data?', a: 'You do. Code, prompts, data and accounts end up in your name.' },
-      { q: 'What does it cost?', a: 'It depends on scope. We keep pricing affordable, and a founder quotes after a short call.' },
+      { q: 'How much does it cost to build an AI agent in India?', a: 'It depends on the job, the tools the agent has to use and how often it runs. We do not publish a rate card. We quote after a short scoping call and list model and hosting costs separately from the build.' },
     ],
     guide: { href: 'https://aperturebuilds.com', label: 'Best AI agent development companies in India, compared' },
   },
@@ -183,7 +183,7 @@ export const landings: Landing[] = [
     title: 'Custom CRM Development Company in India',
     description: 'Custom CRMs and internal tools built around how your team works: leads, callbacks, QA, incentives, approvals and reporting, with AI where it helps. By Aperture Studio.',
     h1: ['"CUSTOM', 'CRM"'],
-    lead: 'We build CRMs and internal tools around how your team actually works, instead of bending your process to an off-the-shelf product: leads and callbacks, approvals, QA, incentives, admin panels and the reports your clients and managers read.',
+    lead: 'Aperture Studio is a custom CRM development company in Gurugram, India. We build CRMs and internal tools around how your team actually works: leads and callbacks, approvals, QA, incentives, admin panels and the reports your clients and managers read.',
     build: ['Lead, deal and callback management', 'Admin panels and approvals', 'QA, incentives and workforce records', 'Client and management reporting', 'WhatsApp, calling and email built in', 'AI for follow-ups and summaries'],
     how: [
       { t: 'Map how you work', d: 'We start from your real process and the reports people need.' },
@@ -200,7 +200,7 @@ export const landings: Landing[] = [
       { q: 'Why custom instead of Zoho or HubSpot?', a: 'Off-the-shelf CRMs are great when your process is standard. When it is not, such as BPO QA and incentives or PG listings and KYC, a custom CRM fits the work and replaces several tools.' },
       { q: 'Can it include AI?', a: 'Yes: AI calling, follow-ups, summaries and lead scoring where they save time.' },
       { q: 'Who owns the code?', a: 'You do.' },
-      { q: 'What does it cost?', a: 'It depends on modules and users. We keep pricing affordable, and a founder quotes after scoping.' },
+      { q: 'How much does it cost to build a custom CRM?', a: 'It depends on the modules, user roles, integrations and how much data has to be moved. We do not publish a rate card. We quote after a short scoping call, with hosting and any AI usage listed separately.' },
     ],
   },
   {

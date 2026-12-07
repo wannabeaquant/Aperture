@@ -110,8 +110,29 @@ export const landingDepth: Record<string, LandingDepth> = {
       { h: 'Controls come first', p: [
         'Agents fail in expensive ways when they can do too much. We design access rules, approval steps, spending limits and execution logs before adding capability, so you can see and stop what an agent is doing.',
       ] },
+      { h: 'Jobs an AI agent can take on', p: [
+        'Good first jobs are ones your team already does many times a week with the same tools: qualifying new enquiries and booking the next step, drafting follow-ups from CRM history, sorting support messages and preparing the reply, collecting research on a list of accounts, or checking records against each other and flagging the ones that do not match.',
+        'For calls, the same approach applies to a voice agent: it handles an agreed set of conversations and passes the rest to a person.',
+      ] },
+      { h: 'When you do not need an agent', p: [
+        'If the steps are the same every time, a fixed workflow in n8n or code is cheaper to run and easier to check. If people only need answers, a chatbot is enough. An agent is worth building when the next step depends on what it finds, and when someone can say clearly what it must never do on its own.',
+        'We say which of the three fits during scoping, before any build starts.',
+      ] },
+      { h: 'How an agent project runs', p: [
+        'We begin with one job and a written description of a correct result. We collect past examples of that job, including the awkward ones, and run the agent against them before it touches live work.',
+        'The first live version asks a person to approve actions that cost money, message a customer or change a record. Approvals come off one action at a time, once the logs show the agent has been getting that action right.',
+        'At handover the code, prompts, data and accounts are in your name, with notes on how to change the limits and how to stop the agent.',
+      ] },
+      { h: 'Tools and models', p: [
+        'We build with Claude, OpenAI, Gemini and Groq-hosted models, with FastAPI and Supabase for the services and data behind them, n8n where a workflow is the better fit, Playwright where an agent has to work through a website, and Pipecat for voice agents. The model is chosen per task, and we keep it replaceable.',
+      ] },
+      { h: 'What decides the cost and the timeline', p: [
+        'The number of systems the agent has to read from and write to, how many actions need approval screens, the volume of work, and how clean the underlying data is. Model usage and hosting are running costs, separate from the build. Multi-agent systems typically ship in under a week for a first working version.',
+      ] },
     ],
     faqs: [
+      { q: 'Can an AI agent work with our CRM and WhatsApp?', a: 'Usually, if the tool offers an API. The agent gets only the actions its job needs, such as reading a lead, adding a note or sending an approved WhatsApp message.' },
+      { q: 'Do we need a multi-agent system?', a: 'Often not at the start. One agent with one job is easier to test. We add agents when the work splits into separate roles, or when a second agent checking the first reduces errors.' },
       { q: 'Which AI models do you use?', a: 'We pick per task, working with Claude, OpenAI and Gemini models among others, and choose on quality, speed and cost for that job.' },
       { q: 'How long does a multi-agent system take?', a: 'Multi-agent systems typically ship in under a week for a first working version, then improve with real use.' },
       { q: 'Can an agent work with our internal data safely?', a: 'Yes, with scoped access: the agent sees only the data and tools its job needs, and every action is logged.' },
@@ -148,8 +169,31 @@ export const landingDepth: Record<string, LandingDepth> = {
       { h: 'AI where it helps', p: [
         'Inside a CRM, AI is most useful for the slow parts: summarising calls, drafting follow-ups, scoring and routing leads, and flagging records that need attention. We add it to specific steps rather than everywhere.',
       ] },
+      { h: 'What a custom CRM usually includes', p: [
+        'Most builds start with lead and customer records, the pipeline or stages your team already talks in, callbacks and tasks with an owner and a due time, and roles that decide who can see and change what.',
+        'Around that core we add what your process needs: approval steps, an admin panel, document or KYC collection, calling and WhatsApp history on the customer record, field or client logins, and reports for managers and clients. You take only the parts your team will use.',
+      ] },
+      { h: 'Custom CRM, off-the-shelf CRM, or both', p: [
+        'If your sales process is a standard pipeline, Zoho, HubSpot or LeadSquared will be quicker and we will say so. A custom build makes sense when you are paying for features nobody uses while the work that matters still lives in spreadsheets, or when per-user fees grow faster than the value.',
+        'There is also a middle route: keep the CRM you have and build the missing screen, automation or report around it through its API.',
+      ] },
+      { h: 'Integrations', p: [
+        'A CRM is only as good as what reaches it. We connect enquiry sources such as website forms, ad leads and marketplace leads, WhatsApp through the WhatsApp Business Platform, telephony and dialers, email, payments and Google Sheets, wherever the provider gives an API or webhook. Integrations are agreed during scoping, along with what happens when one of them is down.',
+      ] },
+      { h: 'How a custom CRM project runs', p: [
+        'Scoping covers who uses the system, what they enter, what they need back and which records have to move across. The screens your team uses all day are built first and shown early on real examples.',
+        'Before the old tool is switched off, existing data is mapped and imported and both run side by side until the numbers match. We stay for launch, training and the fixes that only show up once people use it.',
+      ] },
+      { h: 'What we build it with', p: [
+        'Web screens in Next.js, mobile apps in React Native and Expo, Supabase for data, sign-in and permissions, FastAPI for backend services, and n8n for scheduled jobs and hand-offs between tools.',
+      ] },
+      { h: 'What decides the cost and the timeline', p: [
+        'The number of modules and user roles, how many outside systems connect, how much old data has to be cleaned and moved, and whether you need a mobile app. We give a timeline after scoping and deliver in slices, so the first screens are in use before the last ones are built.',
+      ] },
     ],
     faqs: [
+      { q: 'Can a custom CRM connect to WhatsApp and our phone system?', a: 'Yes, where the provider offers an API or webhook. Messages and call outcomes are saved on the customer record so the next person sees the history.' },
+      { q: 'Can you extend our current CRM instead of replacing it?', a: 'Often, yes. If the CRM has an API we can add the missing screens, automations or reports around it.' },
       { q: 'Can you migrate our existing data?', a: 'Yes. We map your current spreadsheets or CRM into the new system and run both until the numbers match.' },
       { q: 'Will we own the code and data?', a: 'Yes. The system and its data are yours.' },
       { q: 'Do you build mobile apps too?', a: 'Yes, with React Native and Expo, when field teams or customers need one, as we did for PriBhum Nest.' },
