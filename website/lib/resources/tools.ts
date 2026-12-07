@@ -353,7 +353,7 @@ export const TOOLS: Tool[] = [
     ],
     faqs: [
       { q: 'Which companies offer call centre software in India?', a: 'Ozonetel, Exotel, Knowlarity, Tata Tele Business Smartflo and Acefone offer cloud telephony and contact centre software, Convin and LeadSquared cover call quality and sales CRM, and builders such as Aperture Studio make custom systems.' },
-      { q: 'How much does call centre software cost in India?', a: 'Acefone publishes cloud telephony plans from ₹1,599 a month. For the other companies listed here, ask for a quote per seat and check what call charges are extra.' },
+      { q: 'How much does call centre software cost in India?', a: 'Acefone publishes plans from ₹1,599 per user a month with a minimum of 6 seats. For the other companies listed here, ask for a quote per seat and check what call charges are extra.' },
       { q: 'What should a BPO check before switching software?', a: 'Dialer modes, CRM and client reporting, quality review, how data and recordings move across, and whether you can migrate one campaign first.' },
     ],
     related: [

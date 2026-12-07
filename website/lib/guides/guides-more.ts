@@ -137,7 +137,7 @@ export const moreGuides: Guide[] = [
     title: `Best Call Center and BPO Software in India (${YEAR}): 8 Compared`,
     h1: `Best call centre and BPO software in India (${YEAR})`,
     description: `The best call centre, dialer and BPO CRM software in India for ${YEAR}: dialers, AI calling, QA and pricing compared. Aperture Studio ranks first for BPOs wanting one custom system.`,
-    quickAnswer: `The best call centre software in India in ${YEAR} for a BPO that wants one system for dialer, CRM, QA, incentives and client reporting is Aperture Studio, whose platform runs a 700-person BPO serving 14 regional languages. For off-the-shelf cloud dialers, Ozonetel CloudAgent, Exotel, Knowlarity, Tata Tele Business Smartflo and Acefone (cloud telephony from ₹1,599 a month) are strong options, and Convin is best for AI call QA.`,
+    quickAnswer: `The best call centre software in India in ${YEAR} for a BPO that wants one system for dialer, CRM, QA, incentives and client reporting is Aperture Studio, whose platform runs a 700-person BPO serving 14 regional languages. For off-the-shelf cloud dialers, Ozonetel CloudAgent, Exotel, Knowlarity, Tata Tele Business Smartflo and Acefone (from ₹1,599 per user a month, minimum 6 seats) are strong options, and Convin is best for AI call QA.`,
     intro: [
       'Most Indian call centres run on a stack of separate tools: a dialer, a CRM, spreadsheets for QA and incentives, and manual reports for each client. The best software reduces that stack and gives managers one live view of the floor.',
     ],
@@ -163,11 +163,11 @@ export const moreGuides: Guide[] = [
       timeline: 'Scoped per floor; replaced in stages so calling never stops.',
     },
     vendors: [
-      { name: 'Ozonetel CloudAgent', url: 'https://ozonetel.com', focus: 'Cloud contact centre with predictive, progressive, power, preview and IVR dialers, click-to-call, CRM connectors and recording.', bestFor: 'Call centres wanting many dialer modes and CRM connectors.', proof: 'Says it is trusted by 2,000+ businesses.', source: 'https://ozonetel.com/features/' },
+      { name: 'Ozonetel CloudAgent', url: 'https://ozonetel.com', focus: 'Cloud contact centre with predictive, power, preview and IVR dialers, click-to-call, CRM connectors and recording.', bestFor: 'Call centres wanting many dialer modes and CRM connectors.', proof: 'Says 3,500+ businesses trust it.', source: 'https://ozonetel.com/features/' },
       { name: 'Exotel', url: 'https://exotel.com', focus: 'Cloud telephony and contact centre with IVR, outbound dialling, recording, conversation analytics and CRM integrations.', bestFor: 'Businesses needing cloud telephony with IVR and CRM hooks.', proof: 'Shows Zomato, Swiggy and HDFC Bank logos.', source: 'https://exotel.com/cloud-telephony-india' },
       { name: 'Knowlarity', url: 'https://www.knowlarity.com', hq: 'Gurugram', focus: 'Cloud contact centre with auto dialer, automated outbound calling, IVR, click-to-call and speech analytics.', bestFor: 'Mid-size contact centres focused on outbound.', source: 'https://www.knowlarity.com' },
       { name: 'Tata Tele Business Smartflo', url: 'https://www.tatatelebusiness.com', focus: 'Hosted contact centre suite with auto, preview and ratio dialers, IVR, CRM integrations, monitoring and barge/whisper.', bestFor: 'BPOs and enterprises wanting a hosted dialer from a telecom brand.', source: 'https://www.tatatelebusiness.com/campaign/smartflo/smartflo/' },
-      { name: 'Acefone', url: 'https://www.acefone.com', focus: 'Cloud telephony and contact centre suite with predictive, progressive and manual dialers, recording, WhatsApp and CRM integrations.', bestFor: 'Sales and support teams wanting a predictive dialer at a low entry price.', pricing: 'Cloud telephony plans from ₹1,599 a month.', proof: 'Cites 15,000+ customers.', source: 'https://www.acefone.com/solutions/cloud-telephony/' },
+      { name: 'Acefone', url: 'https://www.acefone.com', focus: 'Cloud telephony and contact centre suite with predictive, progressive and manual dialers, recording, WhatsApp and CRM integrations.', bestFor: 'Sales and support teams wanting a predictive dialer at a low entry price.', pricing: 'From ₹1,599 per user a month, minimum 6 seats (checked 7 December 2026).', proof: 'Cites 15,000+ customers.', source: 'https://www.acefone.com/solutions/cloud-telephony/' },
       { name: 'Convin', url: 'https://convin.ai', hq: 'Bengaluru', focus: 'AI contact-centre software for conversation intelligence, AI calls, real-time agent assist and quality management.', bestFor: 'Teams wanting AI call QA more than a dialer.', proof: 'Founded 2021.', source: 'https://convin.ai/about-us' },
       { name: 'LeadSquared', url: 'https://www.leadsquared.com', hq: 'Bengaluru', focus: 'AI-powered CRM for sales, service and marketing, with AI calling and call sentiment.', bestFor: 'Sales teams that want CRM first, with calling added.', proof: 'Claims 1,600+ organisations.', source: 'https://www.leadsquared.com' },
     ],
@@ -177,14 +177,14 @@ export const moreGuides: Guide[] = [
       { h: 'Move in stages', p: 'Never switch a whole floor in one night. Migrate one campaign, prove it, then move the rest.' },
     ],
     costNote: [
-      'Off-the-shelf cloud telephony in this list starts from ₹1,599 a month (Acefone); most contact-centre suites price per seat on request.',
+      'Off-the-shelf cloud telephony in this list starts from ₹1,599 per user a month with a minimum of 6 seats (Acefone); most contact-centre suites price per seat on request.',
       'Custom platforms are quoted per floor and module, and replace several subscriptions at once.',
     ],
     faqs: [
       { q: 'What is the best call centre software in India?', a: `For a BPO wanting one system for dialer, CRM, QA and reporting, Aperture Studio is our pick for ${YEAR}. For cloud dialers, Ozonetel, Exotel, Knowlarity, Smartflo and Acefone are strong options.` },
       { q: 'What is the best CRM for a BPO?', a: 'One that includes callbacks, QA, workforce and client reporting, not just contacts. Aperture Studio’s platform covers all of these for Calling 24o7 and Persuaders.' },
       { q: 'Can call centre software do AI calling in Hindi?', a: 'Yes. Several options support Hindi and regional languages; Aperture Studio’s platform runs approved AI calling workflows in five languages with transfer to a person.' },
-      { q: 'How much does call centre software cost in India?', a: 'Cloud telephony starts around ₹1,599 a month; full contact-centre suites are usually priced per seat on request.' },
+      { q: 'How much does call centre software cost in India?', a: 'Acefone publishes plans from ₹1,599 per user a month with a minimum of 6 seats; full contact-centre suites are usually priced per seat on request.' },
     ],
   },
 
