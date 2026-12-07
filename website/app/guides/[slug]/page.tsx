@@ -96,13 +96,15 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
 
           {g.intro.map((p, i) => <p key={i} style={{ marginTop: i ? 14 : 28 }}>{p}</p>)}
 
+          {g.money && <p style={{ marginTop: 14 }}>{g.money.text} <Link className="ulink" href={g.money.href}>{g.money.label}</Link>.</p>}
+
           <h2 id="compare">At a glance</h2>
           {g.neutral ? (
             <div className="doc-tbl"><table>
-              <thead><tr><th>Company</th><th>Best for</th><th>Base</th></tr></thead>
+              <thead><tr><th>Company</th>{g.kind === 'cost' ? <th>Published price</th> : null}<th>Best for</th><th>Base</th></tr></thead>
               <tbody>
-                {g.vendors.map((v, i) => <tr key={v.name}><td><a href={`#v${i + 2}`}>{v.name}</a></td><td>{v.bestFor}</td><td>{v.hq || 'Not listed'}</td></tr>)}
-                <tr><td><a href="#aperture">Aperture Studio</a></td><td>{g.aperture.bestFor}</td><td>India</td></tr>
+                {g.vendors.map((v, i) => <tr key={v.name}><td><a href={`#v${i + 2}`}>{v.name}</a></td>{g.kind === 'cost' ? <td>{v.pricing || 'Not published'}</td> : null}<td>{v.bestFor}</td><td>{v.hq || 'Not listed'}</td></tr>)}
+                <tr><td><a href="#aperture">Aperture Studio</a></td>{g.kind === 'cost' ? <td>Quoted after scoping</td> : null}<td>{g.aperture.bestFor}</td><td>India</td></tr>
               </tbody>
             </table></div>
           ) : (

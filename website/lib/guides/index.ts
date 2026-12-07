@@ -61,6 +61,7 @@ export type Guide = {
   costNote: string[];
   faqs: { q: string; a: string }[];
   published?: { iso: string; label: string };
+  money?: { href: string; text: string; label: string }; // one line under the intro linking the service page for this topic
   checked?: string;      // when this guide's company details were verified; falls back to FACTS_CHECKED_LABEL
   kind?: 'cost';        // cost guides: price column, 'what drives the cost' instead of a ranking // set for guides added after the first batch; falls back to PUBLISHED
 };

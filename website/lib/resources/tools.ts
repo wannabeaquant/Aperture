@@ -252,6 +252,7 @@ export const TOOLS: Tool[] = [
       { q: 'Has Aperture Studio built call quality review?', a: 'Yes. The platform it built for Calling 24o7 includes quality review linked to evidence from the call, alongside calling, CRM and client reporting.' },
     ],
     related: [
+      { label: 'AI call QA cost per agent in India', href: '/guides/ai-call-qa-cost-india' },
       { label: 'BPO CRM software', href: '/services/bpo-crm-software' },
       { label: 'Calling 24o7 case study', href: '/work/calling-24o7' },
       { label: 'Dialling time calculator', href: '/tools/telecaller-dialling-time-calculator' },

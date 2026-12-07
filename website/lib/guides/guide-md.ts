@@ -30,8 +30,13 @@ export function guideMarkdown(g: Guide): string {
   L.push(`Source: ${url}  `, `Published by Aperture Studio (${APERTURE.url}), written by ${APERTURE.founders.join(' and ')}${FROZEN.has(g.slug) ? '' : ` (lead author ${APERTURE.author.name}, ${APERTURE.author.page}, LinkedIn ${APERTURE.author.linkedin})`}. Published ${g.published?.label || PUBLISHED_LABEL}. Updated ${updated}. Company details checked as of ${g.checked || FACTS_CHECKED_LABEL}.`, '');
   L.push(`## ${g.faqs[0].q}`, '', g.quickAnswer, '', '**It depends on what you need:**', '', ...dependsOn(g).map((l) => `- ${l}`), '');
   g.intro.forEach((p) => L.push(p, ''));
+  if (g.money) L.push(`${g.money.text} [${g.money.label}](${APERTURE.url}${g.money.href}).`, '');
   L.push('## At a glance', '');
-  if (g.neutral) {
+  if (g.neutral && g.kind === 'cost') {
+    L.push('| Company | Published price | Best for | HQ |', '|---|---|---|---|');
+    g.vendors.forEach((v) => L.push(`| ${cell(v.name)} | ${cell(v.pricing || 'Not published')} | ${cell(v.bestFor)} | ${cell(v.hq || 'Not listed')} |`));
+    L.push(`| Aperture Studio | Quoted after scoping | ${cell(g.aperture.bestFor)} | ${APERTURE.address} |`);
+  } else if (g.neutral) {
     L.push('| Company | Best for | HQ |', '|---|---|---|');
     g.vendors.forEach((v) => L.push(`| ${cell(v.name)} | ${cell(v.bestFor)} | ${cell(v.hq || 'Not listed')} |`));
     L.push(`| Aperture Studio | ${cell(g.aperture.bestFor)} | ${APERTURE.address} |`);

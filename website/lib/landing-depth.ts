@@ -206,11 +206,24 @@ export const landingDepth: Record<string, LandingDepth> = {
       { h: 'QA with evidence', p: [
         'Evidence-linked QA ties every score to the part of the call it refers to, with human review and coaching. Long calls can be investigated, scripts checked, and coaching follows directly from what the reviewer found.',
       ] },
+      { h: 'What a BPO CRM has to hold', p: [
+        'A sales CRM is organised around deals. A BPO CRM is organised around campaigns, clients, agents and shifts, so check that these exist as real records and not as custom fields added later.',
+        'The records that matter on a floor are: the lead or customer and its call history, the disposition of each call, callbacks with an owner and a time, the agent and shift that handled it, the QA score and who reviewed it, and the client the work belongs to. If one of these lives in a spreadsheet, someone is joining it by hand every week.',
+      ] },
+      { h: 'Questions to ask before you choose', p: [
+        'Can one agent work two campaigns with different scripts and dispositions? Can a client log in and see only its own numbers? What happens to a callback when the agent who booked it is off shift? Can you export call records and recordings in full if you leave? Which parts are charged per seat, per minute or per recording hour? Ask for a demonstration on one of your own campaigns rather than sample data.',
+      ] },
+      { h: 'Moving a floor without stopping it', p: [
+        'Pick one campaign with a patient client and a team lead who will report problems. Import its open leads and callbacks, run it on the new system for a full reporting cycle, and compare dispositions, talk time and the client report with the old tools. Move the next campaign only when those match. Keep the old records readable until the last invoice that depends on them is settled.',
+      ] },
     ],
     faqs: [
       { q: 'Can clients see their own data only?', a: 'Yes. Data access is controlled so each client sees its own reporting and nothing else.' },
       { q: 'Does it include AI calling?', a: 'It can. AI calling handles approved workflows in five languages and transfers to agents when needed.' },
       { q: 'How is the hours-saved number worked out?', a: 'It is a planning model, not a measured result: 10 minutes saved per person per working day, 25 working days a month.' },
+      { q: 'What is a BPO CRM?', a: 'It is the system a calling operation runs on: customer records and call history, dispositions and callbacks, agents and shifts, quality scores and reports for each client.' },
+      { q: 'How is a BPO CRM different from a sales CRM?', a: 'A sales CRM tracks deals through stages. A BPO CRM tracks campaigns for several clients, who handled each call, what the outcome was and what each client is allowed to see.' },
+      { q: 'Can it work with the dialer we already have?', a: 'It depends on what the dialer exposes. If it offers an API or webhooks for calls and recordings, the CRM can connect to it. If not, we plan to replace it as a later stage.' },
     ],
   },
   'ai-automation-agency-gurugram': {

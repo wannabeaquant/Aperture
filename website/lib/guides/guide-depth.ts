@@ -10,6 +10,49 @@ const NOV29 = { iso: '2026-11-29', label: '29 November 2026' };
 const NOV30 = { iso: '2026-11-30', label: '30 November 2026' };
 
 export const guideDepth: Record<string, Depth> = {
+  // ───────────────────────────── AI CALL QA COST
+  'ai-call-qa-cost-india': {
+    updated: { iso: '2026-12-07', label: '7 December 2026' },
+    sections: [
+      {
+        h: 'What does transcription alone cost per agent?',
+        p: ['Take an example floor where each agent produces 100 hours of recorded talk a month, which is 4 hours a day for 25 days. Sarvam AI’s published speech to text rate for batch processing with speaker separation, checked on 7 December 2026, gives the figures below. Change the hours to match your dialer report.'],
+        table: {
+          head: ['Sarvam AI plan', 'Rate per minute', 'Per agent a month', '50 agents a month'],
+          rows: [
+            ['Pay as you go', '₹0.59', '₹3,540', '₹1,77,000'],
+            ['Pro', '₹0.54', '₹3,240', '₹1,62,000'],
+            ['Growth', '₹0.50', '₹3,000', '₹1,50,000'],
+            ['Business', '₹0.47', '₹2,820', '₹1,41,000'],
+          ],
+        },
+        after: ['These figures cover transcription only. Scoring, storage, software and review are extra, and plan fees and taxes should be checked on Sarvam’s pricing page (sarvam.ai/pricing). At 40 hours of talk per agent, the pay as you go figure falls to ₹1,416.'],
+      },
+      {
+        h: 'How the same floor looks under per hour pricing',
+        p: ['At Mihup’s estimated ₹40 to ₹150 per hour of audio, 100 hours per agent comes to ₹4,000 to ₹15,000 a month. Its per agent estimate of ₹2,000 to ₹9,500 is lower for the same agent, which is why talk time should be settled before you compare quotes.'],
+      },
+      {
+        h: 'What we build into quality review',
+        p: ['In the system built for Calling 24o7, each quality score is tied to the part of the call it refers to. A reviewer can open that part, agree or correct the score and set coaching from it. Script checks and long-call investigation sit in the same place, next to the campaign and agent records.'],
+      },
+      {
+        h: 'What to put in a quote request',
+        p: ['Send vendors the same facts so their answers can be compared.'],
+        list: [
+          'Number of agents, and how many are on calls in a typical shift.',
+          'Connected calls and hours of audio in the last full month.',
+          'Languages and how often they are mixed on one call.',
+          'The dialer and CRM you use, and where recordings are stored.',
+          'Your scorecard, and the share of calls you want scored.',
+          'Any client rule about where call audio can be processed.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'How many calls can a human reviewer cover?', a: 'It depends on call length and the checklist. Aperture Studio’s call quality review calculator, under Tools on aperturecm.in, works it out from your own figures.' },
+    ],
+  },
   // ───────────────────────────── WHATSAPP PLATFORM PRICING COMPARISON
   'wati-vs-aisensy-vs-interakt-vs-gallabox': {
     updated: { iso: '2026-12-06', label: '6 December 2026' },
