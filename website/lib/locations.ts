@@ -5,7 +5,7 @@ import { landings, type Landing } from './landing';
 export type City = { slug: string; name: string; match: RegExp; label: string };
 
 export const CITIES: City[] = [
-  { slug: 'ai-automation-agency-gurugram', name: 'Gurugram', match: /Gurugram|Gurgaon/, label: 'AI company in Gurgaon (Gurugram)' },
+  { slug: 'ai-automation-agency-gurugram', name: 'Gurugram', match: /Gurugram|Gurgaon/, label: 'AI automation agency and AI company in Gurgaon (Gurugram)' },
   { slug: 'ai-automation-agency-mumbai', name: 'Mumbai', match: /Mumbai/, label: 'AI automation agency in Mumbai' },
   { slug: 'ai-automation-agency-bangalore', name: 'Bengaluru', match: /Bengaluru|Bangalore/, label: 'AI automation agency in Bangalore' },
   { slug: 'ai-automation-agency-delhi', name: 'Delhi', match: /Delhi/, label: 'AI automation agency in Delhi' },
