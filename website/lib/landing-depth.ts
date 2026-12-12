@@ -303,8 +303,44 @@ export const landingDepth: Record<string, LandingDepth> = {
       { h: 'How fast it moves', p: [
         'Automations typically ship in 2 to 3 days, multi-agent systems in under a week and websites in 4 to 5 days. You see a working version early, while decisions are still cheap to change.',
       ] },
+      { h: 'Which work to automate first', p: [
+        'Most Gurugram teams that come to us have the same pattern. A lead arrives from an ad, a form or a WhatsApp message, someone copies it into a sheet or CRM, someone else remembers to follow up, and the manager builds a report on Monday from whatever got logged. Each step is small. Together they take several hours a week from the people you most want selling or serving customers.',
+        'A good first project is one you can describe in a sentence and check in a week: every new enquiry is qualified, saved to the CRM with an owner, and answered within minutes. Pick the step where a delay costs you a customer, and leave the rare, awkward cases with a person. Once that path works on real data, the next one is cheaper to add.',
+      ] },
+      { h: 'A worked example: outbound campaigns run by agents', p: [
+        'AIGTM Channel runs outbound email campaigns for its clients. Each campaign repeated the same chain of work: set up from a brief, write and send the sequence, run the follow-ups, read the replies and qualify the people who answer. Done by hand, that chain limited how many campaigns a small team could run.',
+        'We built a multi-agent system in which each agent has one job: preparing the campaign, sending and following up, handling replies, and qualifying the leads that respond. Qualified leads go to the team with the context they need for the next step. The same pattern applies to a Gurugram sales team with a steady flow of enquiries, even though the channel and the tools differ.',
+      ] },
+      { h: 'A worked example: answering website visitors on WhatsApp', p: [
+        'InterioArty is an interior design studio in Pune. Visitors to its website asked real questions, but answers depended on someone being free, and project details arrived in scattered messages. We built Arty, a website assistant that answers only from facts the studio has approved, collects the brief as the conversation goes, and captures nine lead fields.',
+        'The lead then reaches the team on WhatsApp with the brief already structured, and sits in a three-stage inbox they work through. Replies start in about 130 milliseconds, so the conversation feels immediate. For a service business in Gurgaon, the same idea means the first reply does not wait for someone to pick up their phone.',
+      ] },
+      { h: 'What we build with', p: [
+        'Workflows run on n8n where that is the right fit, and on custom code where it is not. The AI side uses Claude, OpenAI models, Gemini and Groq. Voice agents are built on Pipecat. Our software work uses Supabase, FastAPI, Next.js, and React Native with Expo for mobile apps, and Playwright for browser automation.',
+        'We choose the tool that suits the job and your existing systems, then explain the choice in plain terms. If a simple connection between two tools you already pay for solves the problem, we build that instead of something larger.',
+      ] },
+      { h: 'Voice AI that runs on your own servers', p: [
+        'Some Gurugram companies, especially in finance and calling operations, prefer not to send call audio to outside services. We can build voice AI that is self-hosted on your own servers or cloud, and we agree during scoping which parts run there. We do not promise a particular hardware setup or certification up front; those depend on your requirements and are confirmed in writing before the build starts.',
+      ] },
+      { h: 'How to choose an AI automation agency in Gurugram', p: [
+        'Whoever you pick, a few questions separate a team that ships from one that sells. Who will actually build your project, and will you speak to them before you sign? How soon will you see something running on your own data? What does the quote separate: build, hosting and the cost of AI usage? Who owns the code and the accounts at the end? What happens to a conversation or call when the AI cannot handle it?',
+        'Ask each agency for a project close to yours and what it did, in specifics. A vague answer to that question tells you more than any brochure. We are happy to be asked the same questions.',
+      ] },
+      { h: 'Agency, in-house hire or a tool', p: [
+        'A ready-made tool is usually the quickest answer when your process is standard and one product covers it. An in-house hire makes sense once automation is a continuing full-time workload. An agency fits the stretch in between: you need something specific built and running soon, without recruiting for it.',
+        'We scope the smallest system that solves the problem and quote it after a short call. We do not publish a rate card, because the cost depends on how many systems are connected and how much AI usage the work involves.',
+      ] },
+      { h: 'What happens after you get in touch', p: [
+        'You book a call or message us on WhatsApp. Both founders join the first conversation, and ask about the workflow as it really runs. If we proceed, you get a scoped plan and a quote, then a working first version in days.',
+        'We work from Gurugram and meet businesses in Gurugram and Delhi NCR in person when that helps. Most scoping happens on a call, which keeps the first step quick for both sides.',
+      ] },
     ],
     faqs: [
+      { q: 'How much does an AI automation agency in Gurugram charge?', a: 'It depends on how many systems are connected, how much AI usage the work involves and how long the build takes. We keep pricing affordable and do not publish a rate card. A founder quotes after a short scoping call, with build, hosting and AI usage stated separately.' },
+      { q: 'Which tools do you build with?', a: 'n8n for workflows where it fits, and custom code where it does not. For AI we use Claude, OpenAI models, Gemini and Groq, and Pipecat for voice agents. Software work uses Supabase, FastAPI, Next.js, and React Native with Expo.' },
+      { q: 'Will AI replace my team?', a: 'The systems we build take the repeated steps, such as follow-ups, data entry and first-round qualification. People keep the decisions and the conversations that need judgement, and the system hands over to them when it reaches that point.' },
+      { q: 'Can the voice AI run on our own servers?', a: 'Yes. We can build voice AI that is self-hosted on your own servers or cloud, and we agree during scoping which parts run there. AI calling in our BPO work covers approved workflows in five languages, including Hindi.' },
+      { q: 'Can we see something working before committing to a large build?', a: 'Yes. We build one working path on your real data early, usually within days for an automation, so you can judge the result before widening the scope.' },
       { q: 'Can we meet in person?', a: 'Yes. We are in Gurugram and can meet businesses in Gurugram and Delhi NCR. Most work happens on calls and WhatsApp.' },
       { q: 'Do you only work with Gurugram companies?', a: 'No. We work across India, including Pune and Hyderabad.' },
       { q: 'What size of business do you work with?', a: 'From single studios such as InterioArty to operations such as Calling 24o7, a 700-person BPO.' },
