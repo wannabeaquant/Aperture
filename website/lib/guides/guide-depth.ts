@@ -340,8 +340,35 @@ export const guideDepth: Record<string, Depth> = {
 
   // ───────────────────────────── AI AGENT DEVELOPMENT
   'best-ai-agent-development-companies-india': {
-    updated: NOV29,
+    updated: { iso: '2026-12-14', label: '14 December 2026' },
     sections: [
+      {
+        h: 'Shortlist by the job you need done',
+        p: ['Eight names is too many to call. Start with the line that matches your situation and talk to two of them. These pairings follow what each firm says about itself on its own site.'],
+        table: {
+          head: ['Your situation', 'Start with', 'Ask them'],
+          rows: [
+            ['You want one agent doing a real job within days, built by the founders', 'Aperture Studio', 'Which actions the agent takes on its own and which wait for approval'],
+            ['Your team has already chosen LangGraph, CrewAI or AutoGen', 'Intuz, Vegavid', 'How they test a change before it reaches the live agent'],
+            ['You need a price range before the first call', 'SoluLab', 'What a second workflow adds to the published range'],
+            ['A large programme that needs many engineers', 'Q3 Technologies, eSparkBiz', 'Who leads the build and how long that person stays on it'],
+            ['A smaller custom agent around the systems you already run', 'IMG Global Infotech, Promatics', 'Who maintains it after launch and what that costs each month'],
+          ],
+        },
+      },
+      {
+        h: 'Three agent builds from our own work',
+        p: ['These are systems we built, described by the job each one does and the limit placed on it. Use them as a yardstick: any company on your shortlist should be able to describe its own work at this level.'],
+        table: {
+          head: ['Client', 'The job', 'The limit on it'],
+          rows: [
+            ['CapxAI (ZERO)', 'Specialist agents pick up tasks, run them in isolated environments, save what they produce and can raise follow-up tasks for each other', 'An agent asks for a task budget, rules or the CEO agent approve it, and spending is reconciled against receipts'],
+            ['AIGTM Channel', 'Agents set up outbound email campaigns, send and follow up, read replies and qualify the people who answer', 'Qualified leads go to the team with their context, inside limits the team sets'],
+            ['InterioArty', 'Arty answers website visitors, collects nine lead fields during the conversation and passes the lead to the studio on WhatsApp', 'It answers only from facts the studio has approved and hands anything else to a person'],
+          ],
+        },
+        after: ['ZERO is the one that shows why limits matter. Once an agent can spend money, the approval step and the record of what was spent are part of the product, not an extra.'],
+      },
       {
         h: 'Chatbot, workflow or AI agent: which do you need?',
         p: ['Many projects sold as “AI agents” are really chatbots or fixed workflows. That is fine if it fits, but you should know what you are buying:'],
@@ -387,6 +414,8 @@ export const guideDepth: Record<string, Depth> = {
       },
     ],
     faqs: [
+      { q: 'Which AI agent development company suits a small business in India?', a: 'A small, founder-led team usually fits best, because one job can be scoped, built and tested without a programme around it. Aperture Studio works this way from Gurugram. If you need a published price range before talking to anyone, SoluLab lists one for a single-workflow agent.' },
+      { q: 'How do I stop an AI agent from doing something costly on its own?', a: 'Give each action its own permission, cap amounts and recipients, and require a person to approve anything that spends money or cannot be undone. Keep a log of each request, approval and result so it can be checked later.' },
       { q: 'Are AI agents safe to use with customer data?', a: 'They can be, with the right controls: limited tool permissions, approval for sensitive actions, logs of every decision, and data kept in systems you own. Ask the developer to show these controls before launch.' },
       { q: 'Which framework is best for building AI agents?', a: 'There is no single best one. LangGraph, CrewAI, AutoGen and the OpenAI Agents SDK are common choices, and some agents are built directly on model APIs or n8n. Choose a team that can explain the trade-off for your task and keep you free to change models.' },
       { q: 'Can an AI agent work with my existing CRM and WhatsApp?', a: 'Yes. Agents use the same APIs your tools already offer, such as Zoho, HubSpot, Salesforce and the WhatsApp Business Platform, so they work inside your current setup.' },
