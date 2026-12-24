@@ -43,6 +43,7 @@ export const INTEGRATIONS: Integration[] = [
     ],
     sources: [
       { label: 'Zoho CRM help: webhooks', url: 'https://help.zoho.com/portal/en/kb/crm/automate-business-processes/actions/articles/webhooks-workflow' },
+      { label: 'FactoryJet: AI automation with Tally and Zoho', url: 'https://factoryjet.com/ai-automation' },
     ],
     faqs: [
       { q: 'Can an AI agent call leads as soon as they enter Zoho CRM?', a: 'Yes. A Zoho workflow rule sends a webhook when the lead is created, which starts the call or message within minutes.' },
