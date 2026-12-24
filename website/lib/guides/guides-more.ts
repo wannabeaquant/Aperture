@@ -1574,7 +1574,7 @@ export const moreGuides: Guide[] = [
   // ───────────────────────────── HAPTIK ALTERNATIVES (added 30 Nov 2026)
   {
     slug: 'haptik-alternatives-india',
-    checked: '30 November 2026',
+    checked: '24 December 2026',
     host: 'apertureautomates.com',
     path: '/haptik-alternatives-india',
     keyword: 'haptik alternatives for whatsapp chatbot india',
@@ -1586,7 +1586,7 @@ export const moreGuides: Guide[] = [
     quickAnswer: `If you want a WhatsApp chatbot you can set up yourself with published prices, compare AiSensy, Interakt, WATI and Gallabox. If you also want calling and a business phone number in the same suite, look at MyOperator. If the bot has to follow your own process and update your own systems, consider a custom build, which Aperture Studio offers. Haptik is aimed at enterprise conversational AI, and a smaller team may need less than that.`,
     intro: [
       'Haptik, from Jio Haptik, builds enterprise conversational AI agents. If what you need is a WhatsApp bot that answers common questions, captures leads and passes people to the team, a narrower tool may be enough.',
-      'Platform prices below are those on each company’s own pages, checked on 30 November 2026. Meta’s message charges are separate from, or added to, platform fees, and prices change.',
+      'Platform prices below are those on each company’s own pages, checked on 24 December 2026. Meta’s message charges are separate from, or added to, platform fees, and prices change.',
     ],
     criteria: [
       { t: 'Total monthly cost', d: 'Add the plan, chatbot or AI add-ons, extra users, message charges and tax.' },
@@ -1973,10 +1973,10 @@ export const moreGuides: Guide[] = [
     kind: 'cost',
     neutral: true,
     published: { iso: '2026-12-07', label: '7 December 2026' },
-    title: `AI Call QA Cost in India (${YEAR}): Per Agent Pricing for BPOs`,
+    title: `AI Call QA Cost in India (${YEAR}): Per Agent and Per Call`,
     h1: `AI call QA cost per agent in India (${YEAR})`,
-    description: `What AI call quality review costs a BPO in India: the published per agent estimate, transcription cost worked out per agent, and which vendors show a price.`,
-    quickAnswer: `Mihup, an Indian speech analytics vendor, estimates that enterprise speech analytics in India costs ₹2,000 to ₹9,500 per agent a month, or ₹40 to ₹150 per hour of audio (published 24 September 2026). It is that company’s market estimate, not a rate card. None of the quality review vendors below showed a rupee price for its own product when we checked on 7 December 2026, so get a written quote in the unit you can check against your own call logs.`,
+    description: `What AI call quality review costs a BPO in India: the published per agent estimate, transcription cost per agent and per call, a worked example for one lakh calls a month, and which vendors show a price.`,
+    quickAnswer: `Mihup, an Indian speech analytics vendor, estimates that enterprise speech analytics in India costs ₹2,000 to ₹9,500 per agent a month, or ₹40 to ₹150 per hour of audio (published 24 September 2026). It is that company’s market estimate, not a rate card. None of the quality review vendors below showed a rupee price for its own product when we checked on 7 December 2026, so get a written quote in the unit you can check against your own call logs. For a floor of 1,00,000 four minute calls a month, speech to text alone comes to ₹1,88,000 to ₹2,36,000 at Sarvam AI’s published rates (checked 24 December 2026).`,
     intro: [
       'AI call QA transcribes recorded calls, scores them against your checklist and passes the ones that need attention to a reviewer. Vendors bill it per agent, per hour or minute of audio, or as one quote for the whole floor.',
       'The unit matters more than the headline figure. A floor with long talk time per agent and a floor where agents mostly dial unanswered numbers can pay very different amounts for the same quote.',

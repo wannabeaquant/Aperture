@@ -12,7 +12,7 @@ const NOV30 = { iso: '2026-11-30', label: '30 November 2026' };
 export const guideDepth: Record<string, Depth> = {
   // ───────────────────────────── AI CALL QA COST
   'ai-call-qa-cost-india': {
-    updated: { iso: '2026-12-07', label: '7 December 2026' },
+    updated: { iso: '2026-12-24', label: '24 December 2026' },
     sections: [
       {
         h: 'What does transcription alone cost per agent?',
@@ -27,6 +27,23 @@ export const guideDepth: Record<string, Depth> = {
           ],
         },
         after: ['These figures cover transcription only. Scoring, storage, software and review are extra, and plan fees and taxes should be checked on Sarvam’s pricing page (sarvam.ai/pricing). At 40 hours of talk per agent, the pay as you go figure falls to ₹1,416.'],
+      },
+      {
+        h: 'What does one lakh calls a month cost?',
+        p: ['Take an example floor that records 1,00,000 connected calls a month with an average length of 4 minutes, which is 4,00,000 minutes of audio. The 4 minutes is an assumption, so replace it with the average from your dialer report. Sarvam AI’s published rate for batch speech to text with speaker separation, checked on 24 December 2026, gives the figures below.'],
+        table: {
+          head: ['Sarvam AI plan', 'Rate per minute', 'Per 4 minute call', '1,00,000 calls a month'],
+          rows: [
+            ['Pay as you go', '₹0.59', '₹2.36', '₹2,36,000'],
+            ['Pro', '₹0.54', '₹2.16', '₹2,16,000'],
+            ['Growth', '₹0.50', '₹2.00', '₹2,00,000'],
+            ['Business', '₹0.47', '₹1.88', '₹1,88,000'],
+          ],
+        },
+        after: [
+          'Sarvam’s pricing page lists monthly plan fees of ₹9,999 for Pro, ₹49,999 for Growth and ₹1,99,999 for Business, and says each fee comes back in full as credits. These figures cover transcription only.',
+          'Scoring and sentiment analysis run on the transcript and are priced by tokens used, which makes them a much smaller line. As an example, assume 3,000 tokens in and 500 tokens out for each call. This is an assumption, and Hindi and Hinglish text uses more tokens per word, so measure your own. At Sarvam’s introductory rate for its 105B model of ₹10 per million input tokens and ₹25 per million output tokens, that comes to about ₹0.04 a call, or ₹4,250 for 1,00,000 calls.',
+        ],
       },
       {
         h: 'How the same floor looks under per hour pricing',
@@ -50,6 +67,7 @@ export const guideDepth: Record<string, Depth> = {
       },
     ],
     faqs: [
+      { q: 'How much does AI call QA cost for one lakh calls a month?', a: 'On an example of 4 minute calls, transcription alone is ₹1,88,000 to ₹2,36,000 a month at Sarvam AI’s published rates, which is ₹1.88 to ₹2.36 a call. Scoring and sentiment analysis add a few thousand rupees at the example token counts above. Software, connections to your dialer and CRM, and reviewer time are extra.' },
       { q: 'How many calls can a human reviewer cover?', a: 'It depends on call length and the checklist. Aperture Studio’s call quality review calculator, under Tools on aperturecm.in, works it out from your own figures.' },
     ],
   },
