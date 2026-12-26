@@ -13,7 +13,7 @@ import { guideHref } from '@/lib/guides';
 import { landings } from '@/lib/landing';
 import { landingDepth } from '@/lib/landing-depth';
 import { page } from '@/lib/schema';
-import { abs, SITE_URL, BOOKING_URL, AUTHOR } from '@/lib/site';
+import { abs, seoTitle, SITE_URL, BOOKING_URL, AUTHOR } from '@/lib/site';
 import { waLink } from '@/lib/contact';
 import { founders } from '@/lib/data';
 
@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const l = landings.find((x) => x.slug === slug);
   if (!l) return {};
   const url = `/services/${l.slug}`;
-  return { title: l.title, description: l.description, alternates: { canonical: url, types: { 'text/markdown': `${url}.md` } }, openGraph: { url, title: l.title, description: l.description, images: ['/opengraph-image'] }, twitter: { card: 'summary_large_image', images: ['/opengraph-image'] } };
+  return { title: seoTitle(l.title), description: l.description, alternates: { canonical: url, types: { 'text/markdown': `${url}.md` } }, openGraph: { url, title: l.title, description: l.description, images: ['/opengraph-image'] }, twitter: { card: 'summary_large_image', images: ['/opengraph-image'] } };
 }
 
 export default async function LandingPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -96,6 +96,7 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
         <section className="lp" key={sec.h}>
           <h2 className="lp-h2">{sec.h}</h2>
           {sec.p.map((para) => (<p className="lp-time" key={para.slice(0, 40)} style={{ marginTop: 12 }}>{para}</p>))}
+          {sec.table && <div className="doc-tbl" style={{ marginTop: 20 }}><table><thead><tr>{sec.table.head.map((h) => <th key={h}>{h}</th>)}</tr></thead><tbody>{sec.table.rows.map((r) => <tr key={r[0]}>{r.map((c, i) => <td key={i}>{i === 0 ? <b>{c}</b> : c}</td>)}</tr>)}</tbody></table></div>}
         </section>
       ))}
 

@@ -81,7 +81,7 @@ function landing(slug: string): string | null {
     l.lead, '',
     '## What we build', '', ...l.build.map((b) => `- ${b}`), '',
     '## How we work', '', ...l.how.map((h) => `- **${h.t}.** ${h.d}`), '',
-    ...(landingDepth[l.slug]?.sections || []).flatMap((sec) => [`## ${sec.h}`, '', ...sec.p.flatMap((x) => [x, ''])]),
+    ...(landingDepth[l.slug]?.sections || []).flatMap((sec) => [`## ${sec.h}`, '', ...sec.p.flatMap((x) => [x, '']), ...(sec.table ? [`| ${sec.table.head.join(' | ')} |`, `|${sec.table.head.map(() => '---').join('|')}|`, ...sec.table.rows.map((r) => `| ${r.join(' | ')} |`), ''] : [])]),
     '## Related work', '', ...l.work.map((w) => `- [${w.name}](${abs(`/work/${w.slug}`)}): ${w.why}`), '',
     '## Timeline', '', l.timeline, '',
     '## After you book', '', ...AFTER.map((h) => `- **${h.t}.** ${h.d}`), '',

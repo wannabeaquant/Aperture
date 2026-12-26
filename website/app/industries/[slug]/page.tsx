@@ -1,3 +1,4 @@
+import { seoTitle } from '@/lib/site';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -11,7 +12,7 @@ export const generateStaticParams = () => INDUSTRIES.filter(isLive).map((i) => (
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const i = industryBySlug((await params).slug);
   if (!i) return {};
-  return { title: { absolute: `${i.title} | Aperture Studio` }, description: i.description, alternates: { canonical: `/industries/${i.slug}`, types: { 'text/markdown': `/industries/${i.slug}.md` } } };
+  return { title: seoTitle(i.title), description: i.description, alternates: { canonical: `/industries/${i.slug}`, types: { 'text/markdown': `/industries/${i.slug}.md` } } };
 }
 
 export default async function IndustryPage({ params }: { params: Promise<{ slug: string }> }) {

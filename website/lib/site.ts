@@ -26,6 +26,10 @@ export const ADDRESS_LINE = `${ADDRESS.city}, ${ADDRESS.region}, India`;
 export const CONTACT_EMAIL = 'info@aperturecm.in';
 export const BOOKING_URL = process.env.NEXT_PUBLIC_BOOKING_URL || 'https://calendly.com/aperture_inc/30min';
 
+/** Page title with the brand at the end, or without it when that would run past 65 characters: Bing flags long titles,
+ *  and Google shows the site name on its own line anyway. */
+export const seoTitle = (t: string) => ({ absolute: t.length + SITE_NAME.length + 3 > 65 ? t : `${t} | ${SITE_NAME}` });
+
 export const abs = (p = '/') => `${SITE_URL}${p === '/' ? '' : p}`;
 
 const title = (s: string) => s.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase());

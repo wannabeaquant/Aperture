@@ -5,7 +5,7 @@
 import { placeDepth } from './places';
 
 export type LandingDepth = {
-  sections: { h: string; p: string[] }[];
+  sections: { h: string; p: string[]; table?: { head: string[]; rows: string[][] } }[];
   faqs: { q: string; a: string }[];
 };
 
@@ -15,6 +15,21 @@ export const landingDepth: Record<string, LandingDepth> = {
       { h: 'Who this is for', p: [
         'Indian businesses where a few people spend hours a day on the same steps: copying enquiries into a CRM, chasing leads on WhatsApp, calling to confirm, and building the same report every Monday. Sales teams, clinics, real estate developers, interior studios, BPOs, D2C brands and service businesses are the usual fit.',
         'If a task follows rules most of the time and needs judgement some of the time, it is a good candidate. The rules become a workflow, and the judgement becomes an AI step with clear limits and a person to hand over to.',
+      ] },
+      { h: 'AI automation services we offer', p: [
+        'Most projects combine two or three of these. We start with the one that saves the most time, then add the next.',
+      ], table: { head: ['Service', 'What it does for the team', 'Where it is running'], rows: [
+        ['Lead follow-up', 'Replies to each enquiry, asks the first questions and assigns an owner', 'LiveDelite Interiors: Instagram, WhatsApp and phone in one lead list'],
+        ['AI calling', 'Makes and answers routine calls, then transfers when needed', 'Calling 24o7: a 700-person BPO, with AI calling in five languages'],
+        ['Website and WhatsApp assistants', 'Answer from approved facts and collect the brief', 'InterioArty: a website assistant that hands leads over on WhatsApp'],
+        ['Multi-agent systems', 'Several AI agents share a longer job, with limits and records', 'AIGTM Channel: outbound email campaigns and reply sorting'],
+        ['Custom CRM and internal tools', 'Put records, tasks and reports in one place', 'PriBhum Nest: listings, enquiries and KYC for PG owners and students'],
+      ] } },
+      { h: 'AI automation for small businesses', p: [
+        'A business with five people does not need an AI strategy. It needs the enquiry that came at 9 pm answered, the quotation chased on the third day, and the payment reminder sent without anyone remembering. One such automation is a sensible first project, and it shows whether the next one is worth paying for.',
+      ] },
+      { h: 'Agency, freelancer or a tool you set up yourself', p: [
+        'If one person on your team enjoys tools like Zapier or n8n and the steps are simple, start there. A freelancer is a good choice for one well-described workflow. An AI automation company makes sense when several systems are involved, when the AI speaks to customers, or when somebody has to be responsible if it stops working.',
       ] },
       { h: 'What usually gets automated first', p: [
         'Lead handling is the most common starting point: a form, an ad lead or a WhatsApp message arrives, gets qualified, lands in the CRM with the right owner, and gets a follow-up on time without anyone remembering to send it.',
@@ -29,6 +44,7 @@ export const landingDepth: Record<string, LandingDepth> = {
       ] },
     ],
     faqs: [
+      { q: 'How do I choose an AI automation company in India?', a: 'Ask to see a system that a client uses today, who will build yours, what it costs to run each month and whose name the accounts are in. A company that starts by asking how your team does the work now is usually a better choice than one that starts with a tool.' },
       { q: 'Do I need to change my CRM or tools?', a: 'Usually not. We connect to what you already use, such as your CRM, Google Sheets, WhatsApp and email. If a tool is the real bottleneck, we say so and suggest an option.' },
       { q: 'What happens when the AI is not sure?', a: 'It hands over. Every automation we build has a clear point where a person takes the conversation or approves the step, so customers are never stuck with a bot.' },
       { q: 'Can you work with teams outside Delhi NCR?', a: 'Yes. We are based in Gurugram and work with businesses across India, including Pune and Hyderabad. Scoping and reviews happen on calls and WhatsApp.' },
@@ -128,6 +144,16 @@ export const landingDepth: Record<string, LandingDepth> = {
         'Good first jobs are ones your team already does many times a week with the same tools: qualifying new enquiries and booking the next step, drafting follow-ups from CRM history, sorting support messages and preparing the reply, collecting research on a list of accounts, or checking records against each other and flagging the ones that do not match.',
         'For calls, the same approach applies to a voice agent: it handles an agreed set of conversations and passes the rest to a person.',
       ] },
+      { h: 'What an agent can do, team by team', p: [
+        'The useful question for each job is which steps the agent may finish alone and which wait for a person. This is how we usually split them at the start.',
+      ], table: { head: ['Team', 'What the agent does', 'What waits for a person'], rows: [
+        ['Sales', 'Reads new enquiries, asks the qualifying questions, updates the CRM and offers a slot', 'Prices, discounts and any promise about delivery'],
+        ['Marketing', 'Prepares an outbound campaign, sends approved emails, follows up and sorts replies', 'The contact list and the first version of each message'],
+        ['Support', 'Finds the answer in your documents and drafts the reply, with links to what it used', 'Refunds, complaints and anything your documents do not cover'],
+        ['Finance', 'Matches invoices, payments and orders, and lists the ones that disagree', 'Every payment and every change to a record'],
+        ['Operations', 'Collects updates from several tools and prepares the daily report', 'Changes to a schedule, a vendor or a customer order'],
+        ['Calling', 'Handles agreed calls such as confirmations and first questions', 'Negotiation, complaints and callers who ask for a person'],
+      ] } },
       { h: 'When you do not need an agent', p: [
         'If the steps are the same every time, a fixed workflow in n8n or code is cheaper to run and easier to check. If people only need answers, a chatbot is enough. An agent is worth building when the next step depends on what it finds, and when someone can say clearly what it must never do on its own.',
         'We say which of the three fits during scoping, before any build starts.',
@@ -137,6 +163,18 @@ export const landingDepth: Record<string, LandingDepth> = {
         'The first live version asks a person to approve actions that cost money, message a customer or change a record. Approvals come off one action at a time, once the logs show the agent has been getting that action right.',
         'At handover the code, prompts, data and accounts are in your name, with notes on how to change the limits and how to stop the agent.',
       ] },
+      { h: 'AI agent deployment', p: [
+        'If you already have an agent that works in a demo, we can take it into daily use. That means giving it its own login with only the permissions it needs, moving keys and prompts out of personal accounts, adding retries and alerts for when a tool fails, and keeping a log your team can read.',
+        'We then release it in steps. It first runs beside your team without sending anything, then with approval on each action, and then alone on the cases it has handled correctly. You decide when it moves to the next step, and one switch stops it.',
+      ] },
+      { h: 'Custom agents for larger companies', p: [
+        'In a larger company the build is often quicker than the approvals, so we settle those first: who owns the agent, which systems it may read, which it may change, who sees the logs and who can switch it off. IT gets a list of every service the agent connects to and the access each one needs.',
+        'Our biggest system, for the 700-person BPO Calling 24o7, was built around the same rules. Each client sees only its own numbers, quality scores link to the part of the call they refer to, and the AI passes a call to a person whenever it needs to.',
+      ] },
+      { h: 'How to compare AI agent development companies', p: [
+        'Ask each company to show an agent that is in use, and to open its log. Ask what happens when the agent is unsure, who can change its instructions after handover, and whose name the accounts are in. Then ask for the build, hosting and model usage as three separate figures, because a low build price can hide a high monthly bill.',
+        'A large firm suits a programme with many departments and formal procurement. A small studio like ours suits one team with a clear job that needs to be working soon.',
+      ] },
       { h: 'Tools and models', p: [
         'We build with Claude, OpenAI, Gemini and Groq-hosted models, with FastAPI and Supabase for the services and data behind them, n8n where a workflow is the better fit, Playwright where an agent has to work through a website, and Pipecat for voice agents. The model is chosen per task, and we keep it replaceable.',
       ] },
@@ -145,6 +183,9 @@ export const landingDepth: Record<string, LandingDepth> = {
       ] },
     ],
     faqs: [
+      { q: 'Who can develop and maintain an AI agent for my company?', a: 'An in-house engineer, a freelancer or an agent development company can. The maintenance matters more than the build, because prompts, tools and models change. Aperture Studio builds the agent, keeps the code and accounts in your name, and can maintain it or train your team to do it.' },
+      { q: 'Do you offer AI agent deployment services?', a: 'Yes. We can deploy an agent we build or one you already have, with its own permissions, logs, alerts and a way to stop it.' },
+      { q: 'Do you work with companies outside Gurugram?', a: 'Yes. We work with companies across India on video calls and WhatsApp, and can meet in person in Delhi NCR.' },
       { q: 'Can an AI agent work with our CRM and WhatsApp?', a: 'Usually, if the tool offers an API. The agent gets only the actions its job needs, such as reading a lead, adding a note or sending an approved WhatsApp message.' },
       { q: 'Do we need a multi-agent system?', a: 'Often not at the start. One agent with one job is easier to test. We add agents when the work splits into separate roles, or when a second agent checking the first reduces errors.' },
       { q: 'Which AI models do you use?', a: 'We pick per task, working with Claude, OpenAI and Gemini models among others, and choose on quality, speed and cost for that job.' },
@@ -218,6 +259,23 @@ export const landingDepth: Record<string, LandingDepth> = {
       { h: 'Which calls to hand to AI', p: [
         'AI calling works on approved, repeatable workflows: qualifying new leads, confirming orders and appointments, payment and renewal reminders, collecting feedback and answering common support questions. Calls that need negotiation, empathy or judgement stay with people, and the AI transfers them with the context it has gathered.',
       ] },
+      { h: 'AI calling by type of business', p: [
+        'Most Indian teams start with one of these call types. The last column matters most, because it decides whether customers trust the call.',
+      ], table: { head: ['Business', 'Calls the AI agent makes or takes', 'When a person takes over'], rows: [
+        ['Real estate', 'Calls a new enquiry, asks budget, area and timeline, and books the site visit', 'Price negotiation and buyers ready to visit'],
+        ['Coaching and education', 'Calls admission enquiries, shares batch details and books a counselling slot', 'Course advice, fee concessions and parents with concerns'],
+        ['Lenders and insurance', 'Reminds customers about due dates and missing documents', 'Disputes, hardship and any change to terms'],
+        ['Clinics', 'Confirms and reschedules appointments', 'Anything about symptoms or treatment'],
+        ['E-commerce and D2C', 'Confirms cash on delivery orders and addresses', 'Refunds and complaints'],
+        ['BPOs', 'Handles the approved first part of a client process', 'Calls outside the script, with the details passed on'],
+      ] } },
+      { h: 'Ready-made platform or a calling agent built for you', p: [
+        'A ready-made AI calling platform gives you a voice, a phone line and a builder, usually priced by the minute. It suits a team that has someone to write scripts, connect the CRM and listen to calls every week.',
+        'We do that work for you. We write the script with your team, connect the phone line, dialer and CRM, test in each language and adjust after the first real calls. If a platform on its own would be enough, we will say so.',
+      ] },
+      { h: 'What to check before choosing an AI calling company', p: [
+        'Ask for a call to your own phone in the language your customers speak, on an ordinary mobile connection. Interrupt it, ask something off the script and ask for a person. Then check how it records the outcome, what a connected minute costs with the phone line included, and who changes the script after launch.',
+      ] },
       { h: 'Automated calling software and AI calling', p: [
         'Older automated calling software plays a recorded message or an IVR menu and asks the caller to press keys. AI calling software holds a spoken conversation: it understands the answer, asks the next question and records the outcome.',
         'For simple confirmations either approach can work. For qualifying leads, answering questions or telecalling where the customer talks back, the conversation is what makes the call useful, so that is where AI calling earns its cost.',
@@ -231,6 +289,9 @@ export const landingDepth: Record<string, LandingDepth> = {
       ] },
     ],
     faqs: [
+      { q: 'What does an AI calling agent cost in India?', a: 'There are three parts: the setup, the AI voice charged by the minute, and the phone line. Our AI calling cost calculator compares the per-minute prices that platforms publish. We quote the setup after a short call.' },
+      { q: 'Can AI calling agents handle admission enquiries?', a: 'Yes. The agent can call people who enquired, answer questions about batches, timings and fees from facts you approve, and book a counselling call. Counsellors speak to the people who are interested.' },
+      { q: 'Does the customer know it is an AI?', a: 'We recommend saying so at the start of the call and offering a person on request. Customers respond better when it is clear, and it avoids complaints later.' },
       { q: 'Can AI calling replace our agents?', a: 'It takes the repetitive calls so your agents spend their time on the ones that need a person. Most teams use both.' },
       { q: 'How do you measure if it works?', a: 'By outcomes per call, such as confirmations, qualified leads and payments promised, compared with your agents on the same workflow.' },
       { q: 'Does it work with our existing dialer?', a: 'Usually, yes. We connect to your telephony and CRM, or include a dialer if you need one.' },
@@ -243,6 +304,16 @@ export const landingDepth: Record<string, LandingDepth> = {
       { h: 'What an AI front desk covers', p: [
         'Missed calls and slow replies lose enquiries, especially after hours. An AI receptionist answers calls, WhatsApp and Instagram at any hour, answers common questions from approved facts, takes the enquiry details, and books or qualifies where it can.',
         'Anything it cannot handle goes to your team with the details already captured.',
+      ] },
+      { h: 'AI receptionist, IVR or answering service', p: [
+        'Each of these answers the phone, but they leave your team with different amounts of work afterwards.',
+      ], table: { head: ['Option', 'What the caller gets', 'What your team gets'], rows: [
+        ['IVR menu', 'Options to press, then a queue or voicemail', 'A missed call list with no details'],
+        ['Answering service', 'A person who takes a message', 'A message to call back, during the hours you pay for'],
+        ['AI receptionist', 'A conversation in Hindi or English, with answers from facts you approve', 'The enquiry, the answers and a booking or callback in one list'],
+      ] } },
+      { h: 'What an AI receptionist costs to run', p: [
+        'There are three running costs: call minutes, WhatsApp messages and the phone line. A small office with a few dozen calls a day has a very different bill from a clinic chain, so we ask for a week of call counts before quoting. The setup is quoted separately.',
       ] },
       { h: 'One list for every enquiry', p: [
         'For LiveDelite Interiors we built one AI system that answers Instagram DMs, WhatsApp and inbound calls, records every lead in a single list, and hands the conversation to the team whenever a person is needed. The team works from one list instead of three inboxes.',
@@ -336,6 +407,7 @@ export const landingDepth: Record<string, LandingDepth> = {
       ] },
     ],
     faqs: [
+      { q: 'I searched for an AI agency near me. Where are you?', a: 'Aperture Studio is in Gurugram (Gurgaon), Haryana. We can meet at your office anywhere in Delhi NCR, and we work with the rest of India on video calls and WhatsApp.' },
       { q: 'How much does an AI automation agency in Gurugram charge?', a: 'It depends on how many systems are connected, how much AI usage the work involves and how long the build takes. We keep pricing affordable and do not publish a rate card. A founder quotes after a short scoping call, with build, hosting and AI usage stated separately.' },
       { q: 'Which tools do you build with?', a: 'n8n for workflows where it fits, and custom code where it does not. For AI we use Claude, OpenAI models, Gemini and Groq, and Pipecat for voice agents. Software work uses Supabase, FastAPI, Next.js, and React Native with Expo.' },
       { q: 'Will AI replace my team?', a: 'The systems we build take the repeated steps, such as follow-ups, data entry and first-round qualification. People keep the decisions and the conversations that need judgement, and the system hands over to them when it reaches that point.' },

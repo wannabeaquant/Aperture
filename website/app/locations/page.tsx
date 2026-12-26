@@ -6,7 +6,7 @@ import { CITIES, areasOf } from '@/lib/locations';
 import { landings } from '@/lib/landing';
 import { abs } from '@/lib/site';
 
-const TITLE = 'Locations: AI Automation in Gurugram, Mumbai, Bengaluru, Delhi and Noida';
+const TITLE = 'Where Aperture Studio Works: Gurugram and Cities Across India';
 const DESC = 'Aperture Studio is based in Gurugram and builds AI automation, voice agents, chatbots and software for businesses across India. Pages for each city and business area we cover.';
 const trail = [{ name: 'Locations', href: '/locations' }];
 
@@ -33,10 +33,9 @@ export default function Locations() {
       <div className="hub">
         {CITIES.map((c) => (
           <section key={c.slug}>
-            <h2><Link href={`/services/${c.slug}`}>{c.name}</Link></h2>
+            <h2><Link href={`/services/${c.slug}`}>{c.label}</Link></h2>
             {lead(c.slug) && <p>{lead(c.slug)}</p>}
             <ul>
-              <li><Link href={`/services/${c.slug}`}>{c.label}</Link></li>
               {areasOf(c).map((a) => <li key={a.slug}><Link href={`/services/${a.slug}`}>{a.place}</Link></li>)}
             </ul>
           </section>

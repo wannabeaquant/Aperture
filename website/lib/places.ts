@@ -9,10 +9,10 @@ export const placeLandings: Landing[] = [
     slug: 'ai-automation-agency-mumbai',
     place: 'Mumbai',
     keyword: 'ai automation agency in mumbai',
-    title: 'AI Automation Agency in Mumbai',
-    description: 'AI automation, AI calling, chatbots and custom software for businesses in Mumbai. Built by Aperture Studio, a founder-led studio that works with Mumbai teams remotely.',
+    title: 'AI Automation Agency and AI Company for Mumbai',
+    description: 'AI automation, AI calling, WhatsApp chatbots and CRMs for businesses in Mumbai, built remotely by the two founders of Aperture Studio in 2 to 3 days.',
     h1: ['"MUMBAI', 'AI AGENCY"'],
-    lead: 'We build AI automation, AI calling, chatbots, CRMs and apps for businesses in Mumbai. Aperture Studio is a two-founder studio in Gurugram and works with Mumbai teams on video calls and WhatsApp. Automations typically ship in 2 to 3 days.',
+    lead: 'Aperture Studio is an AI automation agency that works with businesses in Mumbai. We build lead follow-up, AI calling, WhatsApp chatbots, CRMs and apps, and an automation typically ships in 2 to 3 days. We are based in Gurugram and work with Mumbai teams on video calls and WhatsApp.',
     build: ['Follow-up on property and loan enquiries', 'AI calling with transfer to your team', 'WhatsApp and website assistants', 'CRMs, portals and dashboards', 'Reporting across branches and brands', 'Websites, storefronts and apps'],
     how: [
       { t: 'Start on a video call', d: 'Both founders join and ask you to share the sheet, inbox or CRM where the work happens today.' },
@@ -21,6 +21,7 @@ export const placeLandings: Landing[] = [
     ],
     work: [
       { slug: 'vellar', name: 'Vellar', why: 'A clothing brand’s complete website with the payment gateway built in.' },
+      { slug: 'rsvd-capital', name: 'RSVD Capital', why: 'Brand, website and a borrower portal with application tracking for a microfinance company.' },
       { slug: 'luminar-fintech', name: 'Luminar Fintech', why: 'The interface for a retail trading platform, with live market data and trade execution.' },
       { slug: 'livedelite-interiors', name: 'LiveDelite Interiors', why: 'One AI system for Instagram, WhatsApp and phone enquiries, with every lead in one list.' },
     ],
@@ -65,9 +66,9 @@ export const placeLandings: Landing[] = [
     place: 'Delhi',
     keyword: 'ai automation agency in delhi',
     title: 'AI Automation Agency in Delhi',
-    description: 'AI automation, WhatsApp assistants, AI calling and custom CRMs for Delhi businesses, from a founder-led studio in Gurugram that can meet you in person.',
+    description: 'AI automation agency for Delhi businesses: WhatsApp assistants, AI calling, n8n workflows and CRMs, from a studio in Gurugram that can meet you in person.',
     h1: ['"DELHI AI', 'AUTOMATION"'],
-    lead: 'Aperture Studio builds WhatsApp assistants, AI calling, automation and custom CRMs for businesses in Delhi. We are next door in Gurugram, so scoping can happen at your shop, clinic, institute or office, or on a call.',
+    lead: 'Aperture Studio is an AI automation agency working with businesses in Delhi. We build WhatsApp assistants, AI calling, n8n workflows and custom CRMs. We are next door in Gurugram, so scoping can happen at your shop, clinic, institute or office, or on a call.',
     build: ['WhatsApp order and enquiry handling', 'Admission and appointment enquiries', 'AI calling for reminders and confirmations', 'Custom CRMs and stock or order panels', 'Quotation and payment follow-up', 'Websites with enquiry forms'],
     how: [
       { t: 'See the counter or the desk', d: 'We look at how orders and enquiries arrive, including the registers and personal phones nobody mentions.' },
@@ -314,6 +315,15 @@ export const placeDepth: Record<string, LandingDepth> = {
         'In finance and insurance, start with reminders and missing documents. The system tells the customer what is pending and your staff see only the files that need a decision.',
         'Fashion and D2C brands usually begin with order status, exchange requests and size questions, because those fill the inbox during every sale.',
       ] },
+      { h: 'Projects close to what Mumbai firms ask for', p: [
+        'For enquiries: LiveDelite Interiors was answering Instagram, WhatsApp and phone calls separately. One AI system now answers on all three at any hour, saves each lead in one list and passes the chat to the team when a person is needed.',
+        'For lenders: RSVD Capital, a microfinance company, has a website and a portal where borrowers follow their application, along with AI integration and workflow automation. For trading: we designed and built the screens of Luminar Fintech’s retail platform, covering live market data, the portfolio and placing a trade.',
+        'For calling teams: Calling 24o7, a 700-person BPO, runs its dialer, CRM, call quality and client reports on one system we built. Its AI calling works in five languages and transfers to a person when needed.',
+      ] },
+      { h: 'Which kind of AI company you need', p: [
+        'Searching for an AI company in Mumbai brings up three different businesses. Product companies sell a ready tool on a subscription, which is the right choice if your process already matches it. Large technology firms take on company-wide programmes. Agencies and studios connect AI to the tools and process you already have.',
+        'We are the third kind. If a ready-made product would do your job for less, we will tell you on the first call.',
+      ] },
       { h: 'Working with a studio outside the city', p: [
         'You get one WhatsApp group with both founders and a build link you can open at any time. We agree fixed review calls around your working day. If a project truly needs someone on site, we discuss travel before you commit.',
       ] },
@@ -325,6 +335,8 @@ export const placeDepth: Record<string, LandingDepth> = {
       ] },
     ],
     faqs: [
+      { q: 'What does an AI automation agency do for a Mumbai business?', a: 'It takes repeated work off your team: replying to enquiries, following up leads, making reminder calls, updating the CRM and preparing reports. We build the system, connect it to your tools and hand over the accounts in your name.' },
+      { q: 'What are AI calling rates in Mumbai?', a: 'They are the same as in the rest of India, because voice AI platforms charge by the minute and not by city. The phone line, the AI voice and the setup are usually separate costs. Our AI calling cost calculator compares published prices by provider.' },
       { q: 'Can one system cover several branches?', a: 'Yes. Each branch can see its own leads while the head office sees the whole city.' },
     ],
   },
@@ -374,6 +386,16 @@ export const placeDepth: Record<string, LandingDepth> = {
       { h: 'Clinics and salons', p: [
         'Appointment requests, reschedules and reminders can run on WhatsApp and calls. Anything about symptoms or treatment goes to your staff, and the assistant says so.',
       ] },
+      { h: 'Voice AI for calls in Hindi', p: [
+        'An AI voice agent can confirm appointments, remind customers about payments, ask new leads the first few questions and answer calls after closing time. It speaks from a script you approve and passes the call to your staff when someone asks for a person.',
+        'The largest calling system we have built is for Calling 24o7, a 700-person BPO. Its AI calling runs in five languages, including Hindi, in the same product as the dialer, CRM and call quality checks. A Delhi office with two telecallers needs far less than that, so we start with one type of call and listen to the recordings together.',
+      ] },
+      { h: 'n8n workflows for office work', p: [
+        'Much of the work in a Delhi office is copying: from IndiaMART or a website form to a sheet, from the sheet to WhatsApp, and from WhatsApp to the accountant. We connect these steps in n8n, either on its cloud plan or on a server you control. A new enquiry gets a reply, an owner and a follow-up date, and you get an alert if a step fails.',
+      ] },
+      { h: 'Choosing an AI agency in Delhi', p: [
+        'Meet the person who will build it, since many agencies pass the work on. Ask to see a system that a client uses today. Get the running costs in writing, including WhatsApp messages, call minutes and AI usage, and check that the WhatsApp number and the accounts are registered to your business. If you leave the agency, those should stay with you.',
+      ] },
       { h: 'What we ask you for', p: [
         'A price list or fee sheet, a week of typical messages with personal details removed, the name of the person who approves answers, and the phone number you want to use.',
       ] },
@@ -382,6 +404,8 @@ export const placeDepth: Record<string, LandingDepth> = {
       ] },
     ],
     faqs: [
+      { q: 'Do you offer n8n automation services in Delhi?', a: 'Yes. We build new n8n workflows, add AI steps to them, move automations over from Zapier or Make, and set up self-hosted n8n with alerts.' },
+      { q: 'How long does an automation take?', a: 'A single automation usually takes 2 to 3 days to build. A custom CRM or calling system takes longer, and we give the date with the quote.' },
       { q: 'Which parts of Delhi do you cover?', a: 'All of it, including Nehru Place, Okhla, Connaught Place, Saket and Pitampura.' },
     ],
   },

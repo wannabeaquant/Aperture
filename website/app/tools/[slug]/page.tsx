@@ -1,3 +1,4 @@
+import { seoTitle } from '@/lib/site';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import ResourcePage from '@/components/ResourcePage';
@@ -15,7 +16,7 @@ export const generateStaticParams = () => TOOLS.filter(isLive).map((t) => ({ slu
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const t = toolBySlug((await params).slug);
   if (!t) return {};
-  return { title: { absolute: `${t.title} | Aperture Studio` }, description: t.description, alternates: { canonical: `/tools/${t.slug}` } };
+  return { title: seoTitle(t.title), description: t.description, alternates: { canonical: `/tools/${t.slug}` } };
 }
 
 const CHECKED: Record<string, string> = {

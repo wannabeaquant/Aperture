@@ -19,7 +19,7 @@ const agents = [{ href: '/guides/ai-agent-development-cost-india', label: 'guide
 const calling = [{ href: '/guides/ai-voice-agent-cost-india', label: 'guide to AI voice agent cost in India' }, { href: '/tools/ai-calling-cost-calculator', label: 'AI calling cost calculator' }];
 const COST: Record<string, { href: string; label: string }[]> = {
   'n8n-automation-services': [{ href: '/guides/n8n-automation-cost-india', label: 'guide to n8n automation cost in India' }, automation[1]],
-  'ai-agent-development': agents, 'multi-agent-system-development': agents, 'ai-automation-agency-bangalore': [...agents, automation[0]],
+  'ai-agent-development': agents, 'multi-agent-system-development': agents, 'ai-automation-agency-mumbai': [automation[0], calling[1]], 'ai-automation-agency-bangalore': [...agents, automation[0]],
   'ai-voice-agent-development': calling, 'ai-calling-software': calling, 'ai-receptionist': calling, 'ai-calling-crm-for-bpo': calling,
   'bpo-crm-software': [{ href: '/tools/call-centre-software-india', label: 'call centre software price list' }, { href: '/guides/ai-call-qa-cost-india', label: 'guide to AI call QA cost in India' }],
   'custom-crm-development': [{ href: '/tools/automation-savings-calculator', label: 'automation savings calculator' }],

@@ -22,10 +22,10 @@ export const landings: Landing[] = [
   {
     slug: 'ai-automation-agency-india',
     keyword: 'ai automation agency in india',
-    title: 'AI Automation Agency in India',
-    description: 'Aperture Studio is a founder-led AI automation agency in India. We automate follow-ups, CRM updates, WhatsApp, calls and reporting, and typically ship in 2 to 3 days.',
+    title: 'AI Automation Agency in India: Services for Businesses',
+    description: 'AI automation company in India. Aperture Studio automates lead follow-up, CRM updates, WhatsApp, calls and reports, and typically ships in 2 to 3 days.',
     h1: ['"AI AUTOMATION', 'AGENCY, INDIA"'],
-    lead: 'We are a two-founder AI automation agency in India. We take the repetitive work off your team: lead follow-ups, CRM updates, WhatsApp and Instagram replies, calls, document handling and reporting. A working automation usually reaches you in 2 to 3 days.',
+    lead: 'Aperture Studio is an AI automation agency in India, run by two founders. We take the repetitive work off your team: lead follow-ups, CRM updates, WhatsApp and Instagram replies, calls, document handling and reporting. A working automation usually reaches you in 2 to 3 days.',
     build: ['Lead capture, qualification and follow-up', 'CRM updates and data entry', 'WhatsApp and Instagram replies', 'AI calling and call summaries', 'Daily and weekly reporting', 'n8n and custom workflows with AI steps'],
     how: [
       { t: 'Map the real work', d: 'We start from how the task is done today, awkward edge cases included, and agree what a good result looks like.' },
@@ -204,11 +204,11 @@ export const landings: Landing[] = [
   },
   {
     slug: 'ai-calling-software',
-    keyword: 'ai calling software in india',
-    title: 'AI Calling Software in India: Automated Calls in Hindi',
-    description: 'AI calling software for automated sales calls, telecalling, collections and reminders in Hindi and regional languages, connected to your CRM and dialer.',
+    keyword: 'ai calling agents in india',
+    title: 'AI Calling Company in India: AI Calling Agents and Software',
+    description: 'AI calling agents for Indian businesses: lead calls, reminders, confirmations and support in Hindi and regional languages, connected to your CRM and dialer.',
     h1: ['"AI', 'CALLING"'],
-    lead: 'We set up AI calling that makes and takes calls for approved workflows such as lead qualification, payment reminders, confirmations and support, in Hindi and regional languages, and transfers to a person when needed. It runs inside your CRM and dialer, with outcomes logged and reported.',
+    lead: 'Aperture Studio is an AI calling company in Gurugram, India. We build AI calling agents that call your leads and customers or answer your phone in Hindi and regional languages, and transfer to a person when needed. The agent works with your CRM and dialer, and every call is recorded and reported.',
     build: ['Outbound qualification and reminders', 'Inbound answering and routing', 'Hindi, Hinglish and regional languages', 'Transfer to a person with context', 'CRM and dialer integration', 'Call outcomes and QA reporting'],
     how: [
       { t: 'Approved workflows only', d: 'We script the calls the AI handles and route everything else to people.' },
@@ -231,7 +231,7 @@ export const landings: Landing[] = [
   {
     slug: 'ai-receptionist',
     keyword: 'ai receptionist india',
-    title: 'AI Receptionist in India for Calls, WhatsApp and Instagram',
+    title: 'AI Receptionist in India for Calls and WhatsApp',
     description: 'An AI front desk that answers calls, WhatsApp and Instagram any hour, captures every enquiry in one list and hands over to your team. Built by Aperture Studio.',
     h1: ['"AI', 'RECEPTIONIST"'],
     lead: 'We build an AI front desk that answers your calls, WhatsApp and Instagram at any hour, captures every enquiry in one list, books or qualifies where it can, and hands the conversation to your team whenever a person is needed.',
@@ -282,9 +282,9 @@ export const landings: Landing[] = [
     slug: 'ai-automation-agency-gurugram',
     keyword: 'ai automation agency gurugram',
     title: 'AI Automation Agency and Software Company in Gurugram (Gurgaon)',
-    description: 'Aperture is an affordable, founder-led AI automation and software studio in Gurugram (Gurgaon). AI agents, voice agents, WhatsApp bots, CRMs and websites, with automations typically live in 2 to 3 days.',
+    description: 'AI automation agency in Gurugram (Gurgaon). Aperture Studio builds AI agents, voice agents, WhatsApp bots and CRMs. Automations take 2 to 3 days.',
     h1: ['"GURUGRAM', 'AI STUDIO"'],
-    lead: 'Aperture is a two-founder AI automation and software studio based in Gurugram (Gurgaon), Haryana. We build automations, AI agents, voice agents, WhatsApp bots, CRMs and websites for businesses in Gurugram, across Delhi NCR and the rest of India. You get senior people on every project, work that ships in days, and pricing kept affordable.',
+    lead: 'Aperture Studio is a two-founder AI automation and software studio based in Gurugram (Gurgaon), Haryana. We build automations, AI agents, voice agents, WhatsApp bots, CRMs and websites for businesses in Gurugram, across Delhi NCR and the rest of India. You get senior people on every project, work that ships in days, and pricing kept affordable.',
     build: ['AI automation and workflows', 'AI agents and multi-agent systems', 'Voice agents in Hindi and regional languages', 'WhatsApp and website assistants', 'CRM and internal tools', 'Websites, web and mobile apps'],
     how: [
       { t: 'Talk to the builders', d: 'Both founders join the scoping call, so the people who hear your problem are the people who build the fix.' },

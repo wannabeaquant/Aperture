@@ -1,3 +1,4 @@
+import { seoTitle } from '@/lib/site';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import ResourcePage from '@/components/ResourcePage';
@@ -10,7 +11,7 @@ export const generateStaticParams = () => INTEGRATIONS.filter(isLive).map((i) =>
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const i = integrationBySlug((await params).slug);
   if (!i) return {};
-  return { title: { absolute: `${i.title} | Aperture Studio` }, description: i.description, alternates: { canonical: `/integrations/${i.slug}`, types: { 'text/markdown': `/integrations/${i.slug}.md` } } };
+  return { title: seoTitle(i.title), description: i.description, alternates: { canonical: `/integrations/${i.slug}`, types: { 'text/markdown': `/integrations/${i.slug}.md` } } };
 }
 
 export default async function IntegrationPage({ params }: { params: Promise<{ slug: string }> }) {
