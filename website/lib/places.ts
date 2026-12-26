@@ -37,10 +37,10 @@ export const placeLandings: Landing[] = [
     slug: 'ai-automation-agency-bangalore',
     place: 'Bengaluru',
     keyword: 'ai automation agency in bangalore',
-    title: 'AI Automation and AI Agent Company in Bangalore',
-    description: 'AI agents, internal automation and product builds for startups and companies in Bangalore (Bengaluru). Aperture Studio ships a first version early and works remotely.',
+    title: 'AI Automation Agency and AI Agent Company in Bangalore',
+    description: 'Aperture Studio is an AI automation agency for startups and companies in Bangalore (Bengaluru): AI agents, lead follow-up, WhatsApp assistants and internal tools, built remotely by two founders.',
     h1: ['"BANGALORE', 'AI BUILDS"'],
-    lead: 'Aperture Studio builds AI agents, automations and software for startups and companies in Bangalore (Bengaluru). You work directly with two founders based in Gurugram. We are most useful when your engineers are busy with the product and the internal work around it is still manual.',
+    lead: 'Aperture Studio is an AI automation agency working with startups and companies in Bangalore (Bengaluru). We build AI agents, automate lead follow-up and support, and make the internal tools around them. You work directly with two founders based in Gurugram, whether or not you have engineers of your own.',
     build: ['AI agents that use your tools and data', 'Multi-agent systems with approval steps', 'Support and onboarding assistants', 'Sales and outbound automation', 'Admin panels and internal tools', 'Product screens, web and mobile apps'],
     how: [
       { t: 'Agree the limits', d: 'We write down what the agent may read, what it may change and what a person has to approve.' },
@@ -340,12 +340,26 @@ export const placeDepth: Record<string, LandingDepth> = {
       { h: 'Keeping agents under control', p: [
         'Every agent has an allowed list of tools, spending limits and a log of what it did. Actions that cost money, message a customer or delete data wait for a person until you decide otherwise.',
       ] },
+      { h: 'If you have no engineering team', p: [
+        'Property firms, clinics, institutes and service companies in Bangalore usually start with enquiries. An enquiry from an ad, your website or WhatsApp is answered from facts you approve, asked the few questions your salesperson would ask, and saved in your CRM or a sheet with an owner. If the person wants a call, it goes on the calendar.',
+        'We set up the accounts in your name, and agree before the build who on your side can change the answers and messages.',
+      ] },
+      { h: 'Two agent systems we have built', p: [
+        'For CapxAI we built the product behind ZERO, a company meant to be run by AI agents. Agents pick up tasks from queues, run them in isolated environments and save what they produce. An agent that needs money requests a budget for the task, the rules or a lead agent approve it, and every expense is recorded for a person to audit.',
+        'For AIGTM Channel we built agents that run outbound email campaigns. They prepare the campaign from a brief, send the emails and follow-ups, sort the replies and pass qualified leads to the team. The two projects share the same basics: one job per agent, written limits and a record of each step.',
+      ] },
+      { h: 'Agent, workflow or chatbot: which one you need', p: [
+        'A workflow is enough when the steps never change, such as copying a form entry to the CRM and sending a confirmation. A chatbot fits when customers ask similar questions and the answers can be approved in advance. An agent is worth the extra testing when the next step depends on what it finds, for example reading a ticket, checking the account and then choosing which tool to use.',
+        'Many requests for an agent turn out to need a workflow with one AI step. It costs less to run and is easier to check, so we suggest it when it does the job.',
+      ] },
       { h: 'Example: support tickets at a SaaS company', p: [
         'Say a ten-person startup has two engineers answering support. An agent reads each new ticket, searches the docs and past answers, checks the account’s plan and drafts a reply with links to what it used. The engineer edits or sends it. Bug reports are grouped, so five customers with one problem become one issue with five examples. After two weeks you compare drafts sent unchanged with drafts rewritten, and decide whether any ticket type is safe to answer without review. Until then nothing reaches a customer without a person’s approval.',
       ] },
     ],
     faqs: [
       { q: 'Do you build MVPs for early startups?', a: 'Yes. We have built a mainnet product, a SaaS redesign and mobile apps. We will tell you if a simple prototype would answer your question for less.' },
+      { q: 'How much do AI automation agencies in Bangalore charge?', a: 'Quotes vary with the number of systems to connect, the amount of AI usage and who maintains it afterwards. We do not publish a rate card. A founder quotes after a short call and lists the build, hosting and AI usage as separate costs, so you can compare it with other quotes line by line.' },
+      { q: 'Do you build AI agents for companies in Bangalore?', a: 'Yes. We develop single agents and multi-agent systems, connect them to your tools through their APIs, and agree which actions need a person’s approval before anything goes live.' },
       { q: 'Can the voice agent speak Kannada?', a: 'We would test it on real calls first. Today’s live deployment covers five languages, including Hindi.' },
     ],
   },
