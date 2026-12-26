@@ -17,9 +17,9 @@ export async function POST(req: NextRequest) {
   const kind = String(b.kind || '');
   const page = String(b.page || '').slice(0, 120);
   const src = String(b.src || '').slice(0, 300);
+  if (classify(req.headers.get('user-agent') || '')) return new NextResponse(null, { status: 204 });
   if (CLICKS.has(kind)) await logLead({ kind, page, src });
   else if (kind === 'view' || ASKS.has(kind)) {
-    if (classify(req.headers.get('user-agent') || '')) return new NextResponse(null, { status: 204 });
     if (kind === 'view') {
       const mobile = /Mobi|Android/i.test(req.headers.get('user-agent') || '');
       await logVisit(page, src, req.headers.get('x-vercel-ip-country') || '', mobile ? 'mobile' : 'desktop');
