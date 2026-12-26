@@ -1,6 +1,6 @@
 # Aperture Studio
 
-> Aperture Studio is a two-founder AI automation and software studio based in Gurugram, India. It builds voice agents, AI automation, multi-agent systems, websites and apps. Typical timelines: automations two to three days, websites four to five days, multi-agent systems under a week, confirmed after scoping. Pricing is not published.
+> Aperture Studio is a two-founder AI automation and software studio based in Gurugram, India. It builds voice agents, AI automation, multi-agent systems, websites and apps. Typical timelines: automations two to three days, websites four to five days, multi-agent systems under a week, confirmed after scoping. AI calling starts from ₹2 a minute; other work is quoted after a short call.
 
 ## Pages
 - [Services](https://www.aperturecm.in/services): voice agents, AI automation, AI workflows, AI agents, multi-agent systems, chat and WhatsApp bots, websites, web and mobile apps, CRM and internal tools, integrations, dashboards.

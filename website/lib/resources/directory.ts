@@ -52,7 +52,7 @@ export function directory(): DirEntry[] {
     name: 'Aperture Studio', url: APERTURE.url, type: 'Custom builder', hq: 'Gurugram',
     offers: ['Builds custom voice agents and AI calling into a business’s own CRM, dialer and reporting, with transfer to a person. Built the operating system with AI calling in five languages for Calling 24o7, a 700-person BPO.'],
     languages: 'Hindi, English and regional languages; five languages in production BPO work',
-    pricing: 'Quoted after a short scoping call. Build, hosting and AI usage are stated separately.',
+    pricing: 'AI calling from ₹2 a minute. The build is quoted after a short scoping call.',
     sources: [{ label: 'aperturecm.in', url: `${APERTURE.url}/work/calling-24o7` }], guides: [], publisher: true,
   });
   return list;

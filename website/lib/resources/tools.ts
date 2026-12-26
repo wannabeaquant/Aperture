@@ -24,7 +24,7 @@ export const TOOLS: Tool[] = [
   {
     slug: 'ai-calling-cost-calculator', wave: 1, kind: 'calculator',
     name: 'AI calling cost calculator',
-    blurb: 'Monthly AI calling cost from your call volume, compared across six published per-minute rates.',
+    blurb: 'Monthly AI calling cost from your call volume, compared across seven published per-minute rates.',
     title: 'AI Calling Cost Calculator for India: Monthly Cost by Provider',
     h1: 'AI calling cost calculator',
     description: 'Work out what AI calling would cost each month in India. Enter your call volume and call length and compare the per-minute rates Sarvam AI, Tabbly, Edesy, Bolna and Ringg AI publish.',
@@ -37,14 +37,14 @@ export const TOOLS: Tool[] = [
     ],
     sources: voiceSources,
     example: { h: 'Worked example: 3,000 connected calls', p: [
-      '3,000 connected calls averaging 2 minutes use 6,000 minutes. At ₹3.5 a minute that is ₹21,000, or ₹24,780 with 18% GST. At ₹4.5 it is ₹27,000, and at ₹6 it is ₹36,000, both before GST.',
+      '3,000 connected calls averaging 2 minutes use 6,000 minutes. At ₹3.5 a minute that is ₹21,000, or ₹24,780 with 18% GST. At ₹4.6 it is ₹27,600, and at ₹6 it is ₹36,000, both before GST.',
       'The ₹3.5 rate is Sarvam AI’s pay as you go price, which excludes telephony. At the listed ₹0.20 per 30-second pulse, the phone line adds about ₹2,400 on 6,000 minutes, before number rental and GST.',
     ] },
     faqs: [
-      { q: 'How much does AI calling cost per minute in India?', a: `Published rupee rates checked in ${VOICE_CHECKED} run from ₹3 a minute (Sarvam AI Business, excluding GST and telephony) to ₹6 per connected minute (Ringg AI), with Edesy from ₹4, Tabbly ₹4.5 and Bolna from ₹5.52 on pay as you go.` },
+      { q: 'How much does AI calling cost per minute in India?', a: `Published rupee rates checked in ${VOICE_CHECKED} run from ₹3 a minute (Sarvam AI Business, excluding GST and telephony) to ₹6 per connected minute (Ringg AI), with Bolna from ₹3.68, Edesy from ₹4 and Tabbly about ₹4.6 on pay as you go.` },
       { q: 'How many minutes does an AI calling campaign use?', a: 'Multiply the calls that connect by the average length of a connected call. A campaign of 3,000 connected calls averaging 2 minutes uses 6,000 minutes. Your own call logs give the most reliable average.' },
       { q: 'Is the cheapest rate the cheapest option?', a: 'Not always. A low rate that excludes telephony, numbers and GST can cost more than a higher rate that includes them. Compare the full monthly figure.' },
-      { q: 'Does Aperture Studio charge per minute?', a: 'Aperture Studio builds custom voice agents and quotes build, hosting and AI usage as separate numbers after a short scoping call, so they can be compared with a platform rate.' },
+      { q: 'Does Aperture Studio charge per minute?', a: 'Yes. Our calling rates start from ₹2 a minute, depending on call volume and languages. We quote build, hosting and AI usage as separate numbers after a short scoping call, so they can be compared with a platform rate.' },
     ],
     related: [
       { label: 'AI voice agent cost in India: per-minute prices', href: '/guides/ai-voice-agent-cost-india' },

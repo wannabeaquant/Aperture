@@ -1,5 +1,6 @@
 // Markdown versions of the main pages: the same facts as the HTML (from data.ts and landing.ts), in the format
 // AI assistants quote most reliably. Served at <path>.md, to `Accept: text/markdown`, and to AI fetchers (middleware).
+import { mediaMarkdown } from './work-media';
 import { clients, services, steps, founders, stack, chunks } from './data';
 import { landings } from './landing';
 import { landingDepth } from './landing-depth';
@@ -22,7 +23,7 @@ const contact = () => [
   `- Email: ${CONTACT_EMAIL}`,
   `- Book a 30-minute call: ${BOOKING_URL}`,
   `- Location: ${ADDRESS_LINE} (service-area business, works with clients across India)`,
-  '- Pricing: affordable for Indian businesses, quoted after a short scoping call (no published rate card).',
+  '- Pricing: affordable for Indian businesses. AI calling starts from ₹2 a minute. Other work is quoted after a short scoping call.',
   '',
 ];
 const authorLine = () => [`Written by [${AUTHOR.name}](${abs(AUTHOR.page)}), co-founder of Aperture Studio${AUTHOR.linkedin ? ` ([LinkedIn](${AUTHOR.linkedin}))` : ''}.`, ''];
@@ -81,6 +82,7 @@ function landing(slug: string): string | null {
     l.lead, '',
     '## What we build', '', ...l.build.map((b) => `- ${b}`), '',
     '## How we work', '', ...l.how.map((h) => `- **${h.t}.** ${h.d}`), '',
+    ...mediaMarkdown(l.slug, abs),
     ...(landingDepth[l.slug]?.sections || []).flatMap((sec) => [`## ${sec.h}`, '', ...sec.p.flatMap((x) => [x, '']), ...(sec.table ? [`| ${sec.table.head.join(' | ')} |`, `|${sec.table.head.map(() => '---').join('|')}|`, ...sec.table.rows.map((r) => `| ${r.join(' | ')} |`), ''] : [])]),
     '## Related work', '', ...l.work.map((w) => `- [${w.name}](${abs(`/work/${w.slug}`)}): ${w.why}`), '',
     '## Timeline', '', l.timeline, '',

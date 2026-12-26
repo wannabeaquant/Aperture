@@ -7,6 +7,8 @@ import Tape from '@/components/Tape';
 import JsonLd from '@/components/JsonLd';
 import ChatButton from '@/components/ChatButton';
 import Author, { FROZEN } from '@/components/Author';
+import WorkSnippets from '@/components/WorkSnippets';
+import { mediaFor } from '@/lib/work-media';
 import Crumbs, { crumbSchema, type Crumb } from '@/components/Crumbs';
 import { CITIES, areasOf, cityOf, isLocation } from '@/lib/locations';
 import { guideHref } from '@/lib/guides';
@@ -86,6 +88,8 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
         </div>
         <ol className="built">{l.build.map((t, n) => (<li key={t}><span>0{n + 1}</span>{t}</li>))}</ol>
       </section>
+
+      {mediaFor(l.slug).length > 0 && <section className="lp"><WorkSnippets slug={l.slug} /></section>}
 
       <section className="lp">
         <p className="mono">HOW WE WORK</p>

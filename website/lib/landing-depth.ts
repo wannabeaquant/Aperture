@@ -103,7 +103,7 @@ export const landingDepth: Record<string, LandingDepth> = {
     faqs: [
       { q: 'Will customers know they are talking to AI?', a: 'We recommend the agent says so at the start. It builds trust, and customers who want a person can ask for one at any point.' },
       { q: 'How long does a voice agent take to build?', a: 'A first working flow can be tested within days. Going live depends on testing with real callers in each language, which we do before scaling up.' },
-      { q: 'What does a voice agent cost to run?', a: 'Running cost depends on call minutes, the voice and language models used and telephony charges. We quote the build after scoping and state running costs separately.' },
+      { q: 'What does a voice agent cost to run?', a: 'Our calling rates start from ₹2 a minute. The rate depends on call minutes, the voice and language models used and telephony. We quote the build after scoping and state running costs separately.' },
     ],
   },
   'whatsapp-chatbot-development': {

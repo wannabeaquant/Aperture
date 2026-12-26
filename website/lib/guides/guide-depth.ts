@@ -113,7 +113,7 @@ export const guideDepth: Record<string, Depth> = {
 
   // ───────────────────────────── VOICE AI PRICING COMPARISON
   'bolna-vs-ringg-vs-sarvam-pricing-india': {
-    updated: { iso: '2026-12-06', label: '6 December 2026' },
+    updated: DEC26,
     sections: [
       {
         h: 'What does 6,000 connected minutes cost?',
@@ -122,9 +122,10 @@ export const guideDepth: Record<string, Depth> = {
           head: ['Provider', 'Rate used', 'Calling cost', 'Also check'],
           rows: [
             ['Sarvam AI', '₹3.50 pay as you go', '₹21,000', 'Telephony free with your own provider; on a Sarvam number about ₹2,400 more before rounding, plus ₹59 a number'],
+            ['Bolna, Value models', '₹3.68 pay as you go', '₹22,080', 'Its FAQ says telephony and a platform fee are added per minute'],
             ['Edesy', 'From ₹4', '₹24,000', 'Page lists the starting rate only'],
-            ['Tabbly', '₹4.5 pay as you go', '₹27,000', 'Billed by the second, so short calls cost less'],
-            ['Bolna', '₹5.52 pay as you go', '₹33,120', '₹27,600 at ₹4.6 with larger top-ups; its FAQ says telephony and a platform fee are added per minute'],
+            ['Tabbly', '$0.05, about ₹4.6', '₹27,600', 'Billed by the second, so short calls cost less'],
+            ['Bolna, Standard models', '₹5.52 pay as you go', '₹33,120', 'As above'],
             ['Ringg AI', '₹6 connected minute', '₹36,000', 'Add ₹499 a month per phone number'],
           ],
         },
@@ -477,8 +478,41 @@ export const guideDepth: Record<string, Depth> = {
 
   // ───────────────────────────── VOICE AGENTS
   'best-ai-voice-agents-india': {
-    updated: NOV29,
+    updated: DEC26,
     sections: [
+      {
+        h: 'AI calling agent prices in India compared',
+        p: ['Each figure comes from the company’s own site, checked on 26 December 2026. GST is extra, and what a minute includes differs, so read the last column with the price.'],
+        table: {
+          head: ['Company', 'Published price', 'Indian languages', 'What to know'],
+          rows: [
+            ['Aperture Studio', 'From ₹2 a minute; build quoted after a short call', 'Five live in its BPO deployment', 'Built into your CRM, dialer and hand-off rules'],
+            ['Sarvam AI', '₹3.50 a minute, ₹3.00 on Business', '11, plus English', 'Phone line charged separately; calls round up to a full minute'],
+            ['Bolna', 'From ₹3.68 a minute, ₹5.52 with Standard models', '22+', 'Its FAQ says telephony and a platform fee are added per minute'],
+            ['Ringg AI', '₹6 a connected minute', 'Hindi, Tamil, Telugu, Kannada and more', 'Telephony included; numbers cost ₹499 a month'],
+            ['telecaller.ai', '₹19,999 a month for 1,500 minutes', '10+', 'Managed service with a 3-month minimum'],
+            ['SquadStack.ai', 'Quoted; describes ₹2 to ₹5 a minute as typical in India', '9', 'Sells to large sales and collections teams'],
+            ['Gnani.ai', 'Not published', '18+', 'Private cloud, on-premise and air-gapped options'],
+            ['MyOperator', 'Ask for the AI plan price', 'Hindi, Hinglish and 9 more', 'Part of its business phone suite'],
+          ],
+        },
+        after: ['To turn a per-minute rate into a monthly bill, use the AI calling cost calculator with your own call volume and average call length.'],
+      },
+      {
+        h: 'Which AI calling agent fits your business?',
+        p: [],
+        table: {
+          head: ['Your situation', 'Start with'],
+          rows: [
+            ['You want calls handled inside your own CRM and dialer, and no one in-house to build it', 'A custom build, such as Aperture Studio’s'],
+            ['You have a developer and want to test this week', 'Bolna or Sarvam AI, both pay as you go'],
+            ['You want one rate that includes the phone line', 'Ringg AI'],
+            ['You are a bank, insurer or lender with strict data rules', 'Gnani.ai, Sarvam AI Enterprise or a self-hosted build'],
+            ['You already run on a business phone or contact-centre suite', 'MyOperator or Ozonetel'],
+            ['You run a large outbound sales floor', 'SquadStack.ai, or a custom build if the calls must follow your own process'],
+          ],
+        },
+      },
       {
         h: 'How an AI calling agent works',
         p: [

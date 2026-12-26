@@ -3,13 +3,14 @@
 
 export type VoiceRate = { id: string; name: string; plan: string; inr: number; note: string; source: string };
 
-export const VOICE_CHECKED = 'November 2026';
+export const VOICE_CHECKED = 'December 2026';
 export const VOICE_RATES: VoiceRate[] = [
   { id: 'sarvam-payg', name: 'Sarvam AI', plan: 'Pay as you go', inr: 3.5, note: 'Excludes GST. Telephony extra: ₹0.20 per 30-second pulse and ₹59 per number per 30 days.', source: 'https://www.sarvam.ai/products/voice-agents/pricing' },
   { id: 'sarvam-business', name: 'Sarvam AI', plan: 'Business', inr: 3.0, note: 'Excludes GST. Telephony extra, as above.', source: 'https://www.sarvam.ai/products/voice-agents/pricing' },
-  { id: 'tabbly', name: 'Tabbly', plan: 'Pay per minute', inr: 4.5, note: 'No monthly minimum. ₹3 a minute for enterprise volumes.', source: 'https://www.tabbly.io/pricing' },
+  { id: 'tabbly', name: 'Tabbly', plan: 'Pay per minute', inr: 4.6, note: 'Published as $0.05 a minute, converted at ₹92 to the dollar. No monthly minimum. $0.04 for enterprise volumes.', source: 'https://www.tabbly.io/pricing' },
   { id: 'edesy', name: 'Edesy', plan: 'Starting rate', inr: 4, note: 'Published as “from ₹4 a minute”.', source: 'https://edesy.in/ai-sales-agent' },
-  { id: 'bolna', name: 'Bolna', plan: 'Pay as you go', inr: 5.52, note: 'Published as from ₹5.52 (6¢) a minute. Pilots from ₹3.83, enterprise as low as ₹1.5.', source: 'https://www.bolna.ai/pricing' },
+  { id: 'bolna', name: 'Bolna', plan: 'Pay as you go, Value models', inr: 3.68, note: 'Published as from ₹3.68 (4¢) a minute. Its FAQ says telephony and a platform fee are added per minute.', source: 'https://www.bolna.ai/pricing' },
+  { id: 'bolna-standard', name: 'Bolna', plan: 'Pay as you go, Standard models', inr: 5.52, note: 'Published as ₹5.52 (6¢) a minute. Pilots from ₹3.83, enterprise as low as ₹1.5.', source: 'https://www.bolna.ai/pricing' },
   { id: 'ringg', name: 'Ringg AI', plan: 'India rate', inr: 6, note: 'One flat fee per connected minute.', source: 'https://www.ringg.ai/pricing' },
 ];
 

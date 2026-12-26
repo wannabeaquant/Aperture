@@ -676,3 +676,18 @@ html:has(dialog[open]) { overflow: hidden; }
 .logos img.lg-rasen { max-height: 40px; } .logos img.lg-guc { max-width: 100%; }
 /* Light-on-dark logos keep their own colours on a dark plate. */
 .logos img.lg-owra { max-height: 84px; mix-blend-mode: normal; } .logos img.lg-dezinepro { mix-blend-mode: normal; background: #140f0d; padding: 10px 14px; max-height: 66px; max-width: 90%; }
+
+/* Snippets of our own work: call clips, screens, recordings */
+.snip-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); max-width: 1000px; gap: 20px; margin-top: 24px; align-items: start; }
+.snip-grid figure { margin: 0; border: 2px solid var(--k); padding: 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.snip-grid h3 { font-size: 20px; line-height: 1.2; font-weight: 800; margin: 0; }
+.snip-grid p { font-size: 16px; line-height: 1.5; margin: 0; }
+.snip-grid audio { width: 100%; }
+.snip-grid video { width: 100%; max-width: 260px; height: auto; margin: 0 auto; border: 1px solid var(--g2); }
+.snip-grid img { width: 100%; height: auto; display: block; border: 1px solid var(--g2); }
+.snip-grid summary { cursor: pointer; font-size: 15px; font-weight: 700; padding: 6px 0; }
+.snip-grid details p { font-size: 15px; margin-top: 8px; }
+.snip-grid figcaption { font-size: 14px; line-height: 1.4; opacity: .75; margin-top: auto; }
+/* On wide screens the heading sits left and the cards right, like every other section. */
+@media (min-width: 901px) { .lp > .snips { display: contents; } .lp > .snips > .lp-h2 { grid-column: 1; } .lp > .snips > .snip-grid { grid-column: 2; margin-top: 0; } }
+.doc-main .snips { margin: 28px 0; }

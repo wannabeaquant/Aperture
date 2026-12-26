@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import JsonLd from '@/components/JsonLd';
 import ChatButton from '@/components/ChatButton';
+import WorkSnippets from '@/components/WorkSnippets';
 import Crumbs, { crumbSchema } from '@/components/Crumbs';
 import TalkCard from '@/components/TalkCard';
 import { guides, moved, canonical, waLink, APERTURE, PUBLISHED, PUBLISHED_LABEL, FACTS_CHECKED_LABEL, FROZEN, authorSchema, type Guide } from '@/lib/guides';
@@ -121,7 +122,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <ul>{g.criteria.map((c) => <li key={c.t}><b>{c.t}.</b> {c.d}</li>)}</ul>
 
           <h2>{g.kind === 'cost' ? 'Published prices, provider by provider' : g.neutral ? 'The companies' : 'The list'}</h2>
-          {!g.neutral && <ApertureCard g={g} neutral={false} />}
+          {!g.neutral && <><ApertureCard g={g} neutral={false} /><WorkSnippets slug={g.slug} /></>}
           {g.vendors.map((v, i) => (
             <article className="doc-card" id={`v${i + 2}`} key={v.name}>
               {!g.neutral && <p className="rank">#{i + 2}</p>}
@@ -135,7 +136,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
               <p className="src">Source: <a href={v.source} rel="nofollow noopener" target="_blank">{host(v.source)}</a></p>
             </article>
           ))}
-          {g.neutral && <ApertureCard g={g} neutral />}
+          {g.neutral && <><ApertureCard g={g} neutral /><WorkSnippets slug={g.slug} /></>}
 
           {depthOf(g)?.sections.map((s) => (
             <section key={s.h}>
