@@ -7,7 +7,7 @@ export type DepthSection = { h: string; p: string[]; table?: { head: string[]; r
 export type Depth = { updated: { iso: string; label: string }; sections: DepthSection[]; faqs: { q: string; a: string }[] };
 
 const NOV29 = { iso: '2026-11-29', label: '29 November 2026' };
-const NOV30 = { iso: '2026-11-30', label: '30 November 2026' };
+const DEC26 = { iso: '2026-12-26', label: '26 December 2026' };
 
 export const guideDepth: Record<string, Depth> = {
   // ───────────────────────────── AI CALL QA COST
@@ -136,8 +136,21 @@ export const guideDepth: Record<string, Depth> = {
 
   // ───────────────────────────── WHATSAPP
   'best-whatsapp-chatbot-providers-india': {
-    updated: NOV30,
+    updated: DEC26,
     sections: [
+      {
+        h: 'WhatsApp chatbot development companies in India',
+        p: ['A development company builds the bot for you, while a platform gives you a tool to build it yourself. These four build custom WhatsApp bots. The details about other companies come from their own websites, read on 26 December 2026.'],
+        table: {
+          head: ['Company', 'What it builds', 'Published example', 'Published price'],
+          rows: [
+            ['Aperture Studio', 'AI assistants on WhatsApp, Instagram and websites that answer from approved facts, qualify the lead and hand it to your team', 'LiveDelite Interiors: enquiries from WhatsApp, Instagram and calls in one list', 'Quoted after a short call'],
+            ['ThreeAtoms', 'AI chatbots on the WhatsApp Business API, with an admin panel and handover to a person', 'OnlyAI Academy: course enquiries, demo bookings and payment links', 'From ₹75,000; ₹1,00,000 to ₹2,50,000 with payments, bookings and CRM links'],
+            ['e.Soft', 'Custom AI chatbots on WhatsApp for questions, lead qualification and payments', 'WhatsApp assistants for Indore and Mathura', 'None found on the page'],
+            ['Zartek Technologies', 'WhatsApp chatbots for support, marketing and lead generation', 'None found on the page', 'None found on the page'],
+          ],
+        },
+      },
       {
         h: 'How WhatsApp message charges work in India now',
         p: [
@@ -148,7 +161,7 @@ export const guideDepth: Record<string, Depth> = {
       },
       {
         h: 'Platform plans side by side',
-        p: ['These are the figures on each company’s own pricing page, checked on 30 November 2026. Plan features differ, so this is a price reference, not a like-for-like comparison.'],
+        p: ['These are the figures on each company’s own pricing page, checked on 26 December 2026. Plan features differ, so this is a price reference, not a like-for-like comparison.'],
         table: {
           head: ['Platform', 'Published price', 'Read the fine print'],
           rows: [
@@ -190,8 +203,29 @@ export const guideDepth: Record<string, Depth> = {
   },
   // ───────────────────────────── N8N
   'best-n8n-agencies-india': {
-    updated: NOV29,
+    updated: DEC26,
     sections: [
+      {
+        h: 'Which n8n agency suits which job',
+        p: ['Start from the job you need done. This table uses what each company says on its own site.'],
+        table: {
+          head: ['Your situation', 'Who to speak to first', 'Why'],
+          rows: [
+            ['The workflow needs an AI agent, WhatsApp or calling around it', 'Aperture Studio', 'Builds the n8n workflow and the agents, bots or software it connects to'],
+            ['You want n8n built and hosted for you', 'InfyOm Technologies', 'Offers self-hosted setup and states 75+ n8n projects'],
+            ['You are moving off Zapier or Make', 'RV Technologies or Edesy', 'Both list migration as a service'],
+            ['You want AI support tickets handled through n8n', 'Ciphernutz', 'Publishes a case study with 120+ tickets a day'],
+            ['You need a price before you talk to anyone', 'Edesy or Innovatrix Infotech', 'Both publish starting figures'],
+          ],
+        },
+      },
+      {
+        h: 'What n8n agencies in India publish as prices',
+        p: [
+          'Most agencies quote per project. Two on this list publish figures, which we read on their own sites on 26 December 2026. Edesy states ₹40,000 for a single workflow, ₹1 lakh for a project with several workflows, self-hosting setup from ₹35,000 and Zapier or Make migration from ₹50,000. Innovatrix Infotech states ₹50,000 to ₹3,00,000 for typical scoped automations, with managed retainers from ₹35,000 a month.',
+          'When you compare quotes, check whether error handling, hosting, AI usage and support after launch are included. Aperture Studio lists build, hosting and AI usage as separate amounts and quotes after a short call.',
+        ],
+      },
       {
         h: 'Why Indian teams are moving to n8n',
         p: [
@@ -264,6 +298,7 @@ export const guideDepth: Record<string, Depth> = {
       },
     ],
     faqs: [
+      { q: 'How much does an n8n agency charge in India?', a: 'Published prices on this list start at ₹40,000 for a single workflow (Edesy) and run to ₹3,00,000 for typical scoped automations (Innovatrix Infotech), as of 26 December 2026. Other agencies, including Aperture Studio, quote after a call.' },
       { q: 'Is n8n free to use in India?', a: 'The self-hosted Community edition is free to use inside your own business; you pay only for the server. n8n Cloud and the Enterprise edition are paid plans billed by n8n. Agency fees for building and supporting workflows are separate.' },
       { q: 'Can n8n connect to Tally, Zoho, IndiaMART and WhatsApp?', a: 'Yes. n8n has built-in nodes for Zoho CRM, Google Sheets and the WhatsApp Business Cloud API, and connects to IndiaMART’s Lead Manager API, Razorpay, Shiprocket and Tally Prime through its HTTP Request node or a sync connector.' },
       { q: 'Where should I host n8n for an Indian business?', a: 'If data location matters, self-host on an Indian cloud region such as AWS Mumbai or Azure Central India, with Postgres and backups. If speed matters more, start on n8n Cloud and move later.' },

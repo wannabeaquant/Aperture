@@ -42,7 +42,7 @@ export const moreGuides: Guide[] = [
       timeline: fast,
     },
     vendors: [
-      { name: 'Interakt', url: 'https://www.interakt.shop', focus: 'WhatsApp, Instagram and RCS platform for marketing, sales and support, with AI automation.', bestFor: 'Indian SMBs and D2C brands wanting low-cost WhatsApp campaigns and a shared inbox.', pricing: '₹999 a month Starter (Instagram only); ₹2,799 a month Growth; excluding taxes.', source: 'https://www.interakt.shop/pricing/' },
+      { name: 'Interakt', url: 'https://www.interakt.shop', focus: 'WhatsApp, Instagram and RCS platform for marketing, sales and support, with AI automation.', bestFor: 'Indian SMBs and D2C brands wanting low-cost WhatsApp campaigns and a shared inbox.', pricing: '₹2,799 a month Growth and ₹3,799 a month Advanced, excluding taxes.', source: 'https://www.interakt.shop/pricing/' },
       { name: 'WATI', url: 'https://www.wati.io', focus: 'WhatsApp Business API platform with a team inbox, no-code automation, broadcasts and AI agents.', bestFor: 'Growing teams that need a shared WhatsApp inbox.', pricing: '₹2,699 a month on Growth, billed quarterly.', proof: 'Names Vedantu and Habuild among customers.', source: 'https://www.wati.io/en/pricing' },
       { name: 'AiSensy', url: 'https://aisensy.com', focus: 'WhatsApp Business API platform with no-code chatbots, AI agents, broadcasts, payments and forms.', bestFor: 'D2C and ecommerce brands running broadcasts and automated support.', proof: 'Shows Bajaj Finance, Tata and Godrej logos.', source: 'https://aisensy.com/pricing' },
       { name: 'Gallabox', url: 'https://gallabox.com', focus: 'WhatsApp-focused AI agents that capture, qualify and convert leads across messaging and voice.', bestFor: 'Sales-led businesses qualifying leads on WhatsApp.', proof: 'Names Sotheby’s International Realty and PickYourTrail among customers.', source: 'https://gallabox.com/' },
@@ -61,6 +61,7 @@ export const moreGuides: Guide[] = [
     ],
     faqs: [
       { q: 'Which is the best WhatsApp chatbot in India?', a: `For a custom AI bot that qualifies leads, Aperture Studio is our pick for ${YEAR}. For self-serve platforms, Interakt, WATI and AiSensy are popular, and Gallabox suits sales teams.` },
+      { q: 'Which is the best WhatsApp chatbot development company in India?', a: 'For a custom bot that qualifies leads and passes them to your team, we would pick Aperture Studio, which built Arty for InterioArty and the WhatsApp, Instagram and call answering for LiveDelite Interiors. ThreeAtoms suits buyers who want a published starting price, and Zartek builds bots for support and marketing.' },
       { q: 'Do I need the WhatsApp Business API?', a: 'Yes, for automated bots. Platforms provide access, and custom builders set it up through a provider.' },
       { q: 'How much does a WhatsApp chatbot cost in India?', a: 'Platform plans in this guide run from about ₹2,700 a month on growth tiers, plus Meta’s per-message WhatsApp charges. Custom builds are quoted per project.' },
       { q: 'Can a WhatsApp bot use AI?', a: 'Yes. Modern bots use AI to understand free-text messages and answer from your own information, and hand off to a person when needed.' },
