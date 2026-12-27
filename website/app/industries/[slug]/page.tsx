@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import ResourcePage from '@/components/ResourcePage';
+import WorkSnippets from '@/components/WorkSnippets';
 import { INDUSTRIES, industryBySlug } from '@/lib/resources/industries';
 import { isLive } from '@/lib/resources/release';
 
@@ -20,11 +21,12 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
   if (!i || !isLive(i)) notFound();
   return (
     <ResourcePage path={`/industries/${i.slug}`} trail={[{ name: 'Industries', href: '/industries' }, { name: i.name, href: `/industries/${i.slug}` }]}
-      h1={i.h1} title={i.title} description={i.description} answer={i.answer} checked="December 2026" faqs={i.faqs} related={i.related} topic={i.keyword}>
+      h1={i.h1} title={i.title} description={i.description} answer={i.answer} checked="December 2026" faqs={i.faqs} related={i.related} sources={i.sources} topic={i.keyword}>
       <h2>What AI takes over</h2>
       {i.jobs.map((j) => <div key={j.t} className="doc-tip"><h3>{j.t}</h3><p>{j.d}</p></div>)}
       <h2>{i.flow.h}</h2>
       <ol className="doc-steps">{i.flow.steps.map((s) => <li key={s}>{s}</li>)}</ol>
+      <WorkSnippets slug={i.slug} />
       {i.sections.map((s) => (<section key={s.h}><h2>{s.h}</h2>{s.p.map((x) => <p key={x}>{x}</p>)}</section>))}
       {i.proof && (<>
         <h2>Related client work</h2>

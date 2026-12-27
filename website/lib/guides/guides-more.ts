@@ -1837,19 +1837,20 @@ export const moreGuides: Guide[] = [
   // ───────────────────────────── AI AUTOMATION FOR MICROFINANCE AND NBFCS (added 1 Dec 2026)
   {
     slug: 'best-ai-automation-microfinance-nbfc-india',
-    checked: '1 December 2026',
+    checked: '27 December 2026',
     host: 'apertureautomates.com',
     path: '/best-ai-automation-microfinance-nbfc-india',
     keyword: 'ai for nbfc',
     neutral: true,
+    money: { href: '/industries/lending-nbfc', text: 'For the calls, documents and loan system work we take on ourselves, see', label: 'AI calling and automation for NBFCs' },
     published: { iso: '2026-12-01', label: '1 December 2026' },
-    title: `AI for NBFCs and Microfinance in India (${YEAR}): Who Does What`,
-    h1: `AI automation for NBFCs and microfinance companies in India`,
-    description: `AI and automation options for Indian NBFCs and microfinance companies: collections voice agents, a collections platform, in-app agents and custom builds, and how to choose.`,
-    quickAnswer: `Start with the job, because NBFC "AI" products do different things. For voice agents on collection calls, look at Sarvam AI, Exotel and Caller Digital. For one system covering calling, field, legal and settlement work in collections, look at LeadSquared. For help inside your app during onboarding and applications, look at RevRag AI. For a portal, integrations and workflow automation built around your own process, consider a custom build, which Aperture Studio offers. Whatever you choose, have your compliance team approve scripts, data handling and hand-over rules before any borrower is contacted.`,
+    title: `AI for NBFC Collections and Calling in India (${YEAR}): Prices`,
+    h1: `AI for NBFCs in India (${YEAR}): collections calling and automation`,
+    description: `AI voice agents and automation for Indian NBFCs and microfinance companies, compared by job and price, with the RBI calling rules that start on 1 January 2027.`,
+    quickAnswer: `Start with the job, because NBFC "AI" products do different things. For voice agents on collection calls, look at Sarvam AI, Exotel and Caller Digital. For one system covering calling, field, legal and settlement work in collections, look at LeadSquared. For help inside your app during onboarding and applications, look at RevRag AI. For a portal, integrations and workflow automation built around your own process, consider a custom build, which Aperture Studio offers with AI calling from ₹2 a minute depending on volume and languages. From 1 January 2027, RBI’s amended rules allow recovery contact only between 8 am and 7 pm unless the borrower asks otherwise. Whatever you choose, have your compliance team approve scripts, data handling and hand-over rules before any borrower is contacted.`,
     intro: [
       'Lenders usually look at automation for a few jobs: following up applications, reminding borrowers about instalments, handling routine questions, and moving data between the loan system and the people who act on it.',
-      'Company details below come from each company’s own pages, checked on 1 December 2026. They are the companies’ descriptions of their products, not results we have tested.',
+      'Company details below come from each company’s own pages, checked on 27 December 2026. They are the companies’ descriptions of their products, not results we have tested.',
     ],
     criteria: [
       { t: 'Which job it does', d: 'Calling, collections case management, in-app help and workflow automation are separate purchases.' },
@@ -1859,11 +1860,11 @@ export const moreGuides: Guide[] = [
       { t: 'Languages', d: 'Test the languages your borrowers actually use, on real phone audio.' },
     ],
     aperture: {
-      headline: 'For portals, integrations and workflow automation built to your process',
+      headline: 'For calling, portals and workflow automation built to your process',
       why: [
         'For RSVD Capital, a microfinance company, Aperture Studio created the brand identity, built the marketing website and a borrower-facing loan management portal with application tracking, and did AI integration and workflow automation.',
         'Builds AI workflows that connect lead capture, qualification, approvals and CRM updates.',
-        'Pricing is affordable and quoted after scoping.',
+        'AI calling starts from ₹2 a minute, depending on volume and languages. The build is quoted after a short call.',
       ],
       bestFor: 'Lenders that need the work built around their own process.',
       proof: [
@@ -1875,7 +1876,7 @@ export const moreGuides: Guide[] = [
     vendors: [
       { name: 'Sarvam AI', url: 'https://www.sarvam.ai', focus: 'Voice agents for collections, from pre-due reminders to later stages. Its page describes promise-to-pay capture, dispute hand-off, call logs for audit, and India-region private cloud or on-premises deployment options.', bestFor: 'Multilingual collection calls with deployment choices.', languages: '22 Indian languages on the collections page.', source: 'https://www.sarvam.ai/solutions/collections' },
       { name: 'Exotel', url: 'https://exotel.com', focus: 'Describes an AI voicebot for NBFC collections with scripts by days past due, promise-to-pay tracking, payment link triggers, audit trails and hand-off to people.', bestFor: 'Lenders that want collection calls on a telephony company’s stack.', source: 'https://exotel.com/blog/debt-collection-voicebot-nbfcs/' },
-      { name: 'Caller Digital', url: 'https://caller.digital', focus: 'AI calling for uses including EMI reminders, with CRM integration and escalation to people. Its site describes outcome-based pricing.', bestFor: 'Teams that want a managed AI calling product.', pricing: 'Its site description says “From ₹8/call”.', source: 'https://caller.digital/' },
+      { name: 'Caller Digital', url: 'https://caller.digital', focus: 'AI calling for uses including EMI reminders, in Hindi, Hinglish and regional languages.', bestFor: 'Teams that want a managed AI calling product.', pricing: 'Its EMI reminder page estimates ₹4 to ₹9 for each completed call, including telephony.', source: 'https://caller.digital/use-cases/emi-payment-reminders' },
       { name: 'LeadSquared', url: 'https://www.leadsquared.com', focus: 'A collections platform for NBFCs covering calling, field visits, legal and settlement work and repossession, with reminders and promise-to-pay follow-up.', bestFor: 'Running the whole collections operation in one system.', source: 'https://www.leadsquared.com/debt-collection-platform/' },
       { name: 'RevRag AI', url: 'https://www.revrag.ai', focus: 'AI agents inside financial apps that guide users through steps such as onboarding and KYC, and continue by call or WhatsApp.', bestFor: 'Reducing drop-off in digital applications.', source: 'https://www.revrag.ai/' },
     ],
@@ -1887,7 +1888,7 @@ export const moreGuides: Guide[] = [
     ],
     costNote: [
       'Calling products may bill per minute, per call or per outcome, and platforms may bill per user or by contract. Ask each vendor to price your own monthly volume, including telephony, integration and tax.',
-      'Aperture Studio quotes custom work after scoping.',
+      'Aperture Studio’s calling rates start from ₹2 a minute, depending on volume and languages. Custom work is quoted after scoping.',
     ],
     faqs: [
       { q: 'How can an NBFC use AI?', a: 'Common uses include instalment reminders and collection calls, follow-up on applications, help inside the app during onboarding, and automating the movement of data between systems. Start with one job you can measure.' },
@@ -1895,6 +1896,72 @@ export const moreGuides: Guide[] = [
       { q: 'Has Aperture Studio worked with a microfinance company?', a: 'Yes. For RSVD Capital, Aperture Studio created the brand identity, built the marketing website and a borrower loan portal with application tracking, and did AI integration and workflow automation.' },
       { q: 'Should AI handle every collections call?', a: 'No. Keep disputes, hardship and sensitive cases with trained people, and agree those rules with your compliance team before launch.' },
       { q: 'What should we check about data?', a: 'Ask where data and recordings are stored, which outside services receive them, who has access, how long they are kept and how you can delete or export them.' },
+    ],
+  },
+
+  // ───────────────────────────── LOAN DSA CRM SOFTWARE (added 27 Dec 2026)
+  {
+    slug: 'best-loan-dsa-crm-software-india',
+    checked: '27 December 2026',
+    host: 'apertureautomates.com',
+    path: '/best-loan-dsa-crm-software-india',
+    keyword: 'loan dsa crm software',
+    kind: 'cost',
+    neutral: true,
+    published: { iso: '2026-12-27', label: '27 December 2026' },
+    money: { href: '/industries/loan-dsa', text: 'If you need calling, WhatsApp and payouts built around a dialer you already use, see our work for', label: 'loan DSAs' },
+    title: `Best Loan DSA CRM Software in India (${YEAR}): Prices Compared`,
+    h1: `Best loan DSA CRM software in India (${YEAR})`,
+    description: `Loan DSA CRM software in India compared by published price: DSACRM, DSA MITRA, SigmaDSA, MyLoanCRM and TeleCRM, plus when a custom build makes sense.`,
+    quickAnswer: `For a DSA that wants a free start with unlimited staff, look at DSACRM. DSA MITRA publishes the lowest yearly seat price we found, at ₹1,000 a year for a sales or telecalling seat, with a 10-seat minimum. SigmaDSA suits a smaller team that works from WhatsApp, from ₹899 a month. TeleCRM fits a team that mainly needs a mobile calling CRM. If you run a calling floor and want AI calling, WhatsApp, ads and payouts connected to your existing dialer, consider a custom build, which Aperture Studio offers. Prices were checked on 27 December 2026.`,
+    intro: [
+      'A loan DSA has to track the same borrower across several lenders, chase documents, and then collect a payout weeks after disbursal. A general sales CRM usually needs setting up for all three.',
+      'The details below come from each company’s own website, checked on 27 December 2026. We have not tested these products, and GST is extra.',
+    ],
+    criteria: [
+      { t: 'How it is billed', d: 'Some charge per user and some charge one price for the team. Work out the yearly cost for your real headcount.' },
+      { t: 'Files across lenders', d: 'One borrower may have applications with several banks and NBFCs, each at its own stage.' },
+      { t: 'Payouts and connectors', d: 'Check that it records the expected payout, the amount received and the share due to each connector.' },
+      { t: 'Calling and WhatsApp', d: 'Ask whether calling is a click-to-dial button, a dialer or an AI voice agent, and what the calls and messages cost on top.' },
+      { t: 'Moving your data', d: 'Ask how old leads and open files are imported, and how you export everything if you leave.' },
+    ],
+    aperture: {
+      headline: 'For DSAs with a calling floor that want one connected system',
+      why: [
+        'Builds AI calling, WhatsApp follow-up, lead tracking and payout tracking around the dialer and CRM a team already uses.',
+        'AI calling starts from ₹2 a minute, depending on volume and languages. The build is quoted after a short call.',
+        'A ready-made CRM is the cheaper choice for a small team that only needs lead and file tracking.',
+      ],
+      bestFor: 'Larger DSAs whose calling, ads and payouts sit in separate tools.',
+      proof: [
+        'Calling 24o7: calling, CRM, call quality and incentives in one system for a 700-person BPO, with AI calling live in five languages.',
+        'RSVD Capital: a loan management portal where a microfinance company’s borrowers follow their application.',
+      ],
+      timeline: 'Automations 2 to 3 days. Larger systems are scoped and delivered in stages.',
+    },
+    vendors: [
+      { name: 'DSACRM', url: 'https://dsacrm.com', focus: 'A CRM built for loan DSAs, covering enquiries, documents, lender selection, applications and connector payouts, with a WhatsApp inbox and SIM dialer on the paid plan.', bestFor: 'Teams that want one price however many staff they add.', pricing: 'Starter is free. Professional is ₹5,999 a month or ₹59,999 a year for the whole team. Enterprise is quoted.', source: 'https://dsacrm.com/pricing/' },
+      { name: 'DSA MITRA', url: 'https://www.dsamitra.com', focus: 'DSA software with lead and commission tracking, WhatsApp automation, HR for the sales team and an AI voice agent called Vaani that calls leads.', bestFor: 'Teams of 10 or more that want a low yearly seat price.', pricing: '₹1,000 a year per employee seat and ₹2,000 a year per admin seat, with a minimum of 10 seats.', source: 'https://www.dsamitra.com/' },
+      { name: 'SigmaDSA', url: 'https://sigmadsa.com', focus: 'A loan CRM where a DSA can run files from WhatsApp, with a bank statement analyser, document reminders and payout tracking.', bestFor: 'Smaller teams that work mostly from WhatsApp.', pricing: 'From ₹899 a month, with the final price set by the features chosen. A 15-day trial costs ₹99.', source: 'https://sigmadsa.com/pricing' },
+      { name: 'MyLoanCRM', url: 'https://myloancrm.com', focus: 'Lead capture, documents, loan application tracking and submission to several lenders, with payout management from the Premium plan.', bestFor: 'Teams that want fixed plans to choose from.', pricing: 'Monthly plans at ₹499, ₹999 and ₹1,499. The page does not say whether this is per user, so ask.', source: 'https://myloancrm.com/' },
+      { name: 'TeleCRM', url: 'https://telecrm.in', focus: 'A calling CRM with a page for loan and credit card DSAs: a one-click dialer, lead capture from forms, document storage, WhatsApp and field staff tracking.', bestFor: 'Telecalling teams that call from mobile phones.', pricing: '₹799 per user a month billed yearly, or ₹1,099 billed quarterly.', source: 'https://telecrm.in/pricing' },
+    ],
+    choose: [
+      { h: 'Price it for your own team', p: 'Per-user and per-team prices cross over quickly. Compare the yearly total at today’s headcount and at double that number.' },
+      { h: 'Run ten real files through the trial', p: 'Use files that are open with more than one lender, including one rejected and one part-disbursed case. Problems show up there first.' },
+      { h: 'Check the payout report', p: 'Ask to see a report of disbursed cases where the lender has not paid yet, and how it handles a payout that arrives short.' },
+      { h: 'Separate the CRM decision from calling', p: 'If your callers spend most of the day on first calls and repeat attempts, AI calling may save more than a new CRM. It can write its results into the CRM you already have.' },
+    ],
+    costNote: [
+      'Besides the subscription, budget for WhatsApp messages, call minutes, credit bureau reports and GST. Most of these are billed by usage.',
+      'Aperture Studio’s AI calling starts from ₹2 a minute. Custom work is quoted after scoping.',
+    ],
+    faqs: [
+      { q: 'Which CRM is best for a loan DSA in India?', a: 'It depends on team size. DSACRM has a free plan with unlimited staff, DSA MITRA has a low yearly seat price from 10 seats, and SigmaDSA suits smaller teams that work from WhatsApp. A larger DSA with its own calling floor may need a custom build.' },
+      { q: 'How much does loan DSA CRM software cost?', a: 'On 27 December 2026, published prices ran from a free plan (DSACRM Starter) and ₹1,000 a year per employee seat (DSA MITRA) to ₹5,999 a month for a whole team (DSACRM Professional). GST and usage charges are extra.' },
+      { q: 'Is there free loan DSA CRM software?', a: 'DSACRM lists a Starter plan as free. It leaves out features such as the WhatsApp inbox, SIM dialer and bureau checks, which are in the paid plan.' },
+      { q: 'Can a loan DSA CRM make AI calls?', a: 'DSA MITRA says its AI voice agent, Vaani, calls leads. You can also connect a separate AI calling agent to the CRM you use now.' },
+      { q: 'What should a DSA CRM track that a sales CRM does not?', a: 'The same borrower with several lenders at once, the document list for each loan type, the disbursed amount, the payout expected from each lender and the share owed to each connector.' },
     ],
   },
 

@@ -47,7 +47,7 @@ export const workMedia: WorkMedia[] = [
 const SETS: [RegExp, string[]][] = [
   [/n8n/, []],
   [/crm|call-center|call-qa|bpo|udyog/, ['agent-workspace', 'call-salary']],
-  [/calling|voice|receptionist|bolna|ringg|tabbly|edesy|gnani|exotel|microfinance/, ['call-salary', 'call-confidential']],
+  [/calling|voice|receptionist|bolna|ringg|tabbly|edesy|gnani|exotel|microfinance|lending|loan/, ['call-salary', 'call-confidential']],
   [/whatsapp|wati|aisensy|interakt|chatbot|yellow|haptik|real-estate/, ['whatsapp-real-estate']],
   [/interior|d2c/, []],
   [/agent|agenc|company|automation|golf-course/, ['whatsapp-real-estate', 'call-salary']],

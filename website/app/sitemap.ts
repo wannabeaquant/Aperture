@@ -50,10 +50,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry('/guides/methodology', '2026-12-05'),
     ...guides.filter(moved).map((g) => entry(`/guides/${g.slug}`, updatedOf(g).iso)),
     ...[['/tools', TOOLS], ['/industries', INDUSTRIES], ['/integrations', INTEGRATIONS]].flatMap(([base, items]) => {
-      const live = (items as { slug: string; wave: number }[]).filter(isLive);
+      const live = (items as { slug: string; wave: number; updated?: string }[]).filter(isLive);
       if (!live.length) return [];
       const first = releasedOn(live.reduce((a, b) => (a.wave < b.wave ? a : b)));
-      return [entry(base as string, first), ...live.map((x) => entry(`${base}/${x.slug}`, releasedOn(x)))];
+      return [entry(base as string, first), ...live.map((x) => entry(`${base}/${x.slug}`, x.updated ?? releasedOn(x)))];
     }),
     ...landings.map((l) => entry(`/services/${l.slug}`, SERVICE_DATES[l.slug] ?? (l.place ? '2026-12-02' : SERVICE))),
   ];

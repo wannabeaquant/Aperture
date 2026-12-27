@@ -4,6 +4,7 @@ import type { Faq } from './tools';
 
 export type Industry = {
   slug: string; wave: number; name: string; blurb: string;
+  updated?: string;                        // ISO date of the last real change, for the sitemap
   title: string; h1: string; description: string; keyword: string;
   answer: string;
   jobs: { t: string; d: string }[];        // the calls and messages AI takes over in this business
@@ -12,11 +13,12 @@ export type Industry = {
   proof?: { slug: string; name: string; why: string }[];
   faqs: Faq[];
   related: { label: string; href: string }[];
+  sources?: { label: string; href: string }[];
 };
 
 export const INDUSTRIES: Industry[] = [
   {
-    slug: 'real-estate', wave: 2, name: 'Real estate',
+    slug: 'real-estate', wave: 2, updated: '2026-12-27', name: 'Real estate',
     blurb: 'First calls to new enquiries, buyer qualification and site visit booking.',
     title: 'AI Calling and Automation for Real Estate in India',
     h1: 'AI calling and automation for real estate',
@@ -124,13 +126,13 @@ export const INDUSTRIES: Industry[] = [
     ],
   },
   {
-    slug: 'lending-nbfc', wave: 2, name: 'Lending and NBFCs',
-    blurb: 'Loan enquiry qualification, document chasing, status updates and reminders.',
-    title: 'AI Automation for NBFCs, Microfinance and Lending Companies in India',
-    h1: 'AI automation for lending and NBFCs',
+    slug: 'lending-nbfc', wave: 2, updated: '2026-12-27', name: 'Lending and NBFCs',
+    blurb: 'EMI reminder calls, loan enquiry qualification, document chasing and status updates.',
+    title: 'AI Calling and Automation for NBFCs and Lenders in India',
+    h1: 'AI calling and automation for NBFCs and lenders',
     keyword: 'ai automation for nbfc india',
-    description: 'How NBFCs, microfinance and lending companies in India use AI and workflow automation for loan enquiries, document collection, application status updates and EMI reminders. Built by Aperture Studio.',
-    answer: 'Lenders use AI and automation to move applications along without adding staff: qualifying loan enquiries, chasing missing documents, telling borrowers where their application stands and sending repayment reminders. Every script and calling rule follows what your compliance team approves.',
+    description: 'EMI reminder calls, loan enquiry calls, document collection and application updates for NBFCs and lenders in India, with AI calling from ₹2 a minute. Built by Aperture Studio.',
+    answer: 'Lenders use AI and automation to move applications along without adding staff: qualifying loan enquiries, chasing missing documents, telling borrowers where their application stands and calling borrowers before an EMI is due. Aperture Studio builds this around your loan system, with calling from ₹2 a minute depending on volume and languages. Every script and calling rule follows what your compliance team approves.',
     jobs: [
       { t: 'Loan enquiry qualification', d: 'New enquiries are called or messaged to confirm the loan type, amount, income type and location before a loan officer spends time on them.' },
       { t: 'Document collection', d: 'Borrowers are told exactly which documents are missing and reminded until they upload them, with the upload link in the message.' },
@@ -154,6 +156,15 @@ export const INDUSTRIES: Industry[] = [
         'Calls and messages to borrowers are regulated, and each lender has its own fair practices code. We build only to the scripts, calling hours and escalation rules your compliance team signs off, keep a record of every call and message, and leave decisions about credit and recovery with people.',
         'Borrower data stays in the systems you control. The assistant reads the application stage it needs and nothing more.',
       ] },
+      { h: 'RBI and TRAI rules that affect these calls', p: [
+        'RBI’s amended conduct rules for NBFCs apply from 1 January 2027. Staff and recovery agents may contact a borrower only between 8 am and 7 pm unless the borrower has asked otherwise. NBFCs must log the time and number of recovery calls and keep recordings for six months.',
+        'TRAI requires NBFCs to make service and transactional calls from 1600-series numbers. The deadlines were 1 February 2026 for NBFCs with assets above ₹5,000 crore and 1 March 2026 for the rest. Promotional calls must come from 140-series numbers.',
+        'We set the calling window, number series, recording notice and call log to the policy your compliance team gives us. This page is a summary, so check the source documents below.',
+      ] },
+      { h: 'What it costs compared with manual calling', p: [
+        'Reminder calls are usually already paid for, as salaries, dialer seats or an outside agency. Divide that monthly bill by the minutes spent connected to borrowers to get your current rate, then compare it with a per-minute quote for the same calls.',
+        'Our AI calling starts from ₹2 a minute, depending on volume and languages. The build and any hosting on your own servers are quoted separately.',
+      ] },
       { h: 'What we need from you to start', p: [
         'Your loan products and document checklists, the stages an application goes through, the approved wording for each message and call, the hours and channels allowed for reminders, and access to the loan portal or LOS where applications live.',
       ] },
@@ -161,17 +172,88 @@ export const INDUSTRIES: Industry[] = [
     proof: [
       { slug: 'rsvd-capital', name: 'RSVD Capital', why: 'Brand, website and a borrower-facing loan management portal with application tracking for a microfinance company, plus AI integration and workflow automation.' },
     ],
+    sources: [
+      { label: 'RBI: NBFC Responsible Business Conduct, Third Amendment Directions, 2026', href: 'https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT230A919C5A725694DD78C1C3640B455C4E9.PDF' },
+      { label: 'TRAI: direction on 1600-series numbers, 19 November 2025', href: 'https://www.trai.gov.in/sites/default/files/2025-11/Direction_19112025_0.pdf' },
+      { label: 'TRAI: how the 1600 and 140 series work, 10 July 2026', href: 'https://trai.gov.in/sites/default/files/2026-07/PR_No91of2026.pdf' },
+    ],
     faqs: [
       { q: 'Can AI make collection calls?', a: 'Aperture Studio builds reminder calls and messages only to scripts and hours your compliance team approves, and hands anything beyond a reminder to a person. Recovery decisions stay with your team.' },
+      { q: 'What time can an NBFC call a borrower about a repayment?', a: 'Under RBI’s rules, between 8 am and 7 pm, unless the borrower has expressly asked to be contacted at another time. The AI agent is set to call only inside the window you approve.' },
+      { q: 'How much does AI calling cost for an NBFC?', a: 'Our calling rates start from ₹2 a minute, depending on volume and languages. The build is quoted separately after a short call.' },
       { q: 'Can borrowers check application status on WhatsApp?', a: 'Yes. The assistant reads the current stage from your loan portal or LOS and replies on WhatsApp, so borrowers do not need to call the branch.' },
       { q: 'Where is borrower data stored?', a: 'In the systems you already control. The automation reads and writes only the fields each step needs.' },
       { q: 'Do you build the loan portal as well?', a: 'Yes. For RSVD Capital, Aperture Studio built the borrower-facing loan management portal with application tracking alongside the automation.' },
     ],
     related: [
-      { label: 'RSVD Capital case study', href: '/work/rsvd-capital' },
-      { label: 'Best AI automation companies for microfinance and NBFCs', href: '/guides/best-ai-automation-microfinance-nbfc-india' },
+      { label: 'AI calling and automation for loan DSAs', href: '/industries/loan-dsa' },
+      { label: 'AI calling software', href: '/services/ai-calling-software' },
+      { label: 'AI for NBFC collections: companies compared', href: '/guides/best-ai-automation-microfinance-nbfc-india' },
       { label: 'AI automation services', href: '/services/ai-automation-agency-india' },
       { label: 'Custom CRM development', href: '/services/custom-crm-development' },
+    ],
+  },
+  {
+    slug: 'loan-dsa', wave: 1, updated: '2026-12-27', name: 'Loan DSAs',
+    blurb: 'Lead calling, document follow-up on WhatsApp, lender file tracking and payouts.',
+    title: 'Loan DSA Software in India: AI Calling, WhatsApp and CRM',
+    h1: 'AI calling, WhatsApp and CRM for loan DSAs',
+    keyword: 'loan dsa software',
+    description: 'AI calling from ₹2 a minute, WhatsApp document follow-up and custom software for loan DSAs in India, connected to the dialer and CRM you already use. Built by Aperture Studio.',
+    answer: 'Loan DSAs use AI calling to reach every new enquiry, ask the first eligibility questions and pass interested borrowers to a loan officer. WhatsApp follow-up collects the documents, and one system tracks each file by lender until the payout arrives. Aperture Studio builds this around the dialer and CRM you already run, with calling from ₹2 a minute depending on volume and languages.',
+    jobs: [
+      { t: 'First call to every lead', d: 'The agent calls leads from your ads, website and referral partners, confirms the loan type, amount, city, employment and existing EMIs, and records the answers.' },
+      { t: 'Transfer of interested borrowers', d: 'A borrower who qualifies is transferred to a loan officer while still on the line, or booked for a callback with the answers already filled in.' },
+      { t: 'Document collection', d: 'WhatsApp messages list the documents still missing for that loan type and lender, and reminders stop when the file is complete.' },
+      { t: 'Lender file tracking', d: 'Each application shows its lender, stage, open queries and next action, so two people do not chase the same file.' },
+      { t: 'Old lead lists', d: 'Leads that went quiet are called again when a new product or lender fits them, if they have agreed to be contacted.' },
+      { t: 'Payout tracking', d: 'Disbursed cases are matched to the payout you expect from each lender and the share due to each connector, with unpaid items listed.' },
+    ],
+    flow: {
+      h: 'Example: a personal loan enquiry from a Facebook ad',
+      steps: [
+        'A salaried borrower fills in the ad form and the lead enters the CRM.',
+        'The AI agent calls, confirms the amount, city, monthly income and current EMIs, and answers basic questions from your approved script.',
+        'The borrower matches your rules for two lenders, so the call goes to a loan officer with the answers on screen.',
+        'WhatsApp asks for the salary slips and bank statement that are still missing.',
+        'The officer submits the file, and the borrower gets a message at each new stage.',
+        'After disbursal, the expected payout stays on the pending list until it is received.',
+      ],
+    },
+    sections: [
+      { h: 'What it costs compared with your calling team', p: [
+        'A DSA usually pays for calling already, through telecaller salaries, dialer seats or an outside calling team. To compare, divide that monthly bill by the minutes your callers spend connected to borrowers. That gives your current cost per connected minute.',
+        'Our AI calling starts from ₹2 a minute and the rate depends on volume and languages. As an example, 50,000 connected minutes a month at ₹2 is ₹1 lakh in calling charges. The build is quoted separately after a short call.',
+        'Most teams keep their best callers for borrowers who are ready to apply and give the AI the first calls, repeat attempts and reminders.',
+      ] },
+      { h: 'Ready-made DSA software or a custom build', p: [
+        'If you have a small team and need lead, file and payout tracking, a ready-made DSA CRM costs less and starts sooner. Our comparison of loan DSA CRMs lists published prices.',
+        'A custom build makes sense when you run a calling floor, already have a dialer you want to keep, or need WhatsApp, ads, calling and payouts to work from one set of records.',
+      ] },
+      { h: 'Calling rules to settle first', p: [
+        'TRAI requires promotional calls to come from 140-series numbers, with the sender registered with its telecom provider, and people who have blocked that category on DND do not receive them. Agree with each lender which calls you may make in its name, the approved script and how consent is recorded.',
+        'The agent follows the script, the calling hours and the do-not-call list you give it. It does not promise approval, a rate or an amount.',
+      ] },
+    ],
+    proof: [
+      { slug: 'calling-24o7', name: 'Calling 24o7', why: 'Calling, CRM, call quality and incentives in one system for a 700-person BPO, with AI calling live on approved workflows in five languages and transfer to a person.' },
+      { slug: 'rsvd-capital', name: 'RSVD Capital', why: 'A loan management portal for a microfinance company, where borrowers follow their application, along with the brand and website.' },
+    ],
+    sources: [
+      { label: 'TRAI: how the 1600 and 140 series work, 10 July 2026', href: 'https://trai.gov.in/sites/default/files/2026-07/PR_No91of2026.pdf' },
+    ],
+    faqs: [
+      { q: 'What is loan DSA software?', a: 'Software that helps a Direct Selling Agent manage borrower enquiries, documents, applications to several lenders, follow-ups and payouts. Some products add WhatsApp and AI calling.' },
+      { q: 'Can AI call personal loan and business loan leads?', a: 'Yes. The agent asks the questions your team asks first, such as loan type, amount, city, income and existing EMIs, then transfers interested borrowers to a loan officer.' },
+      { q: 'Does it work with the dialer we already have?', a: 'Usually, if your dialer supports SIP or offers an API. We check this on the first call before quoting.' },
+      { q: 'How much does AI calling cost for a loan DSA?', a: 'Our calling rates start from ₹2 a minute, depending on volume and languages. The build is quoted separately.' },
+      { q: 'Which languages can the agent speak?', a: 'Hindi, Hinglish, English and regional languages. Send us the languages your borrowers use and we will test them on real phone audio.' },
+    ],
+    related: [
+      { label: 'Best loan DSA CRM software compared', href: '/guides/best-loan-dsa-crm-software-india' },
+      { label: 'AI for NBFCs and lenders', href: '/industries/lending-nbfc' },
+      { label: 'AI calling software', href: '/services/ai-calling-software' },
+      { label: 'AI calling cost calculator', href: '/tools/ai-calling-cost-calculator' },
     ],
   },
   {

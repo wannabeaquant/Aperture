@@ -8,6 +8,7 @@ export type Depth = { updated: { iso: string; label: string }; sections: DepthSe
 
 const NOV29 = { iso: '2026-11-29', label: '29 November 2026' };
 const DEC26 = { iso: '2026-12-26', label: '26 December 2026' };
+const DEC27 = { iso: '2026-12-27', label: '27 December 2026' };
 
 export const guideDepth: Record<string, Depth> = {
   // ───────────────────────────── AI CALL QA COST
@@ -473,6 +474,65 @@ export const guideDepth: Record<string, Depth> = {
       { q: 'Are AI agents safe to use with customer data?', a: 'They can be, with the right controls: limited tool permissions, approval for sensitive actions, logs of every decision, and data kept in systems you own. Ask the developer to show these controls before launch.' },
       { q: 'Which framework is best for building AI agents?', a: 'There is no single best one. LangGraph, CrewAI, AutoGen and the OpenAI Agents SDK are common choices, and some agents are built directly on model APIs or n8n. Choose a team that can explain the trade-off for your task and keep you free to change models.' },
       { q: 'Can an AI agent work with my existing CRM and WhatsApp?', a: 'Yes. Agents use the same APIs your tools already offer, such as Zoho, HubSpot, Salesforce and the WhatsApp Business Platform, so they work inside your current setup.' },
+    ],
+  },
+
+  // ───────────────────────────── LENDING
+  'best-ai-automation-microfinance-nbfc-india': {
+    updated: DEC27,
+    sections: [
+      {
+        h: 'What AI collection calls cost in India',
+        p: ['These are prices or estimates from each company’s own site, checked on 26 and 27 December 2026. GST is extra. A per-call price and a per-minute price can only be compared once you know your average call length.'],
+        table: {
+          head: ['Company', 'Published price', 'What to know'],
+          rows: [
+            ['Aperture Studio', 'From ₹2 a minute', 'Depends on volume and languages; build quoted separately'],
+            ['Sarvam AI', '₹3.50 a minute, ₹3.00 on Business', 'Phone line charged separately; calls round up to a full minute'],
+            ['Bolna', 'From ₹3.68 a minute', 'Its FAQ says telephony and a platform fee are added'],
+            ['Caller Digital', 'Estimates ₹4 to ₹9 for each completed call', 'Includes telephony'],
+            ['Ringg AI', '₹6 a connected minute', 'Telephony included; numbers cost ₹499 a month'],
+          ],
+        },
+        after: [
+          'As an example, 50,000 connected minutes a month comes to ₹1 lakh at ₹2 a minute and ₹3 lakh at ₹6 a minute, before GST and any build cost.',
+          'Compare that with what you already spend. Add up salaries, dialer seats and agency bills for reminder calls, then divide by the minutes your team spends connected to borrowers.',
+        ],
+      },
+      {
+        h: 'RBI and TRAI rules for calls to borrowers',
+        p: ['RBI’s Third Amendment to its conduct directions for NBFCs, dated 6 August 2026, applies from 1 January 2027. These are the points that affect a calling system. This is a summary, so have your compliance team read the RBI and TRAI documents.'],
+        table: {
+          head: ['Rule', 'What the calling system needs'],
+          rows: [
+            ['Recovery contact only between 8 am and 7 pm, unless the borrower has expressly asked otherwise (RBI)', 'A fixed calling window, with exceptions recorded for each borrower'],
+            ['The time and number of recovery calls must be logged (RBI)', 'A log for every attempt, including unanswered calls'],
+            ['Recordings of recovery calls kept for six months, with reasonable precautions such as telling the borrower the call is recorded (RBI)', 'Searchable storage and a recording notice in the script'],
+            ['Dues discussed only with the borrower or guarantor (RBI)', 'An identity check before any amount is mentioned'],
+            ['Service and transactional calls by NBFCs made from 1600-series numbers (TRAI)', 'The right number series on the phone line. The deadlines were 1 February 2026 above ₹5,000 crore in assets and 1 March 2026 for others'],
+            ['Promotional calls made from 140-series numbers (TRAI)', 'Loan offers kept separate from reminder calls'],
+          ],
+        },
+      },
+      {
+        h: 'Which collection calls to give AI first',
+        p: [],
+        table: {
+          head: ['Call', 'AI or a person', 'Why'],
+          rows: [
+            ['Reminder before the EMI date', 'AI', 'Same script every time, high volume'],
+            ['Bounced payment in the first few days', 'AI, with transfer', 'Many borrowers only need a new payment date or a link'],
+            ['Promise to pay not kept', 'AI for one follow-up, then a person', 'The reason starts to matter more than the reminder'],
+            ['Dispute, hardship or a death in the family', 'A person', 'Needs judgement and care'],
+            ['Settlement or legal discussion', 'A person', 'Changes the borrower’s obligations'],
+          ],
+        },
+      },
+    ],
+    faqs: [
+      { q: 'What time can an NBFC call a borrower for loan recovery?', a: 'Between 8 am and 7 pm under RBI’s rules, unless the borrower or guarantor has expressly asked for contact at another time.' },
+      { q: 'Which AI voice bot handles collections in Hinglish?', a: 'Sarvam AI, Caller Digital and Aperture Studio all offer Hindi and Hinglish calling. Ask each for a test on your own script over a real phone line, because website demos use clean audio.' },
+      { q: 'How much does an AI collections call cost?', a: 'Published rates we checked in December 2026 run from ₹2 to ₹6 a minute, and one vendor estimates ₹4 to ₹9 for each completed call. Telephony, GST and setup may be extra.' },
     ],
   },
 
