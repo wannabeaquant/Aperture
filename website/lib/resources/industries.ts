@@ -78,11 +78,11 @@ export const INDUSTRIES: Industry[] = [
   {
     slug: 'education', wave: 2, name: 'Education and coaching',
     blurb: 'Admission enquiries, counselling and demo class bookings, fee reminders.',
-    title: 'AI Calling and Automation for Coaching Institutes, Schools and Edtech in India',
-    h1: 'AI calling and automation for education',
+    title: 'AI Calling for Coaching Institutes and Schools in India',
+    h1: 'AI calling for coaching institutes and schools',
     keyword: 'ai for coaching institutes india',
     description: 'How coaching institutes, schools and edtech companies in India use AI voice agents and WhatsApp automation for admission enquiries, counselling bookings, fee reminders and parent updates. Built by Aperture Studio.',
-    answer: 'Education businesses in India use AI mainly around admissions. A voice agent or WhatsApp assistant answers enquiries about courses, batches and fees, books counselling sessions and demo classes, and follows up with students and parents, while the counselling team handles the decision conversations.',
+    answer: 'Aperture Studio sets up AI calling for coaching institutes, schools and edtech companies in India. The agent calls every admission enquiry in Hindi, English or a regional language we have tested with you, and passes interested students to a counsellor. Calling starts from ₹2 a minute, depending on volume and languages. A voice agent or WhatsApp assistant answers enquiries about courses, batches and fees, books counselling sessions and demo classes, and follows up with students and parents, while the counselling team handles the decision conversations.',
     jobs: [
       { t: 'Admission enquiries', d: 'Students and parents ask about courses, batch timings, eligibility and fees on WhatsApp or by phone. The assistant answers from your prospectus and fee structure and records the enquiry.' },
       { t: 'Counselling and demo class booking', d: 'Interested students are offered counselling slots or a demo class, booked into the counsellor’s calendar and reminded before it starts.' },

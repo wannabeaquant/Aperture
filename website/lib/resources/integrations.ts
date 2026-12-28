@@ -61,11 +61,11 @@ export const INTEGRATIONS: Integration[] = [
   {
     slug: 'leadsquared', wave: 3, name: 'LeadSquared', vendor: 'LeadSquared', vendorUrl: 'https://www.leadsquared.com',
     blurb: 'Capture leads without duplicates, call them and log every conversation.',
-    title: 'LeadSquared Integration for AI Calling and WhatsApp Automation',
-    h1: 'LeadSquared integration for AI calling and automation',
+    title: 'AI Calling for LeadSquared: Call Every New Lead in Minutes',
+    h1: 'AI calling for LeadSquared',
     keyword: 'leadsquared ai calling integration',
-    description: 'Connect AI voice agents and WhatsApp assistants to LeadSquared: capture leads without duplicates, call them within minutes and log every conversation back as an activity. How it works and what Aperture Studio builds.',
-    answer: 'LeadSquared has a lead capture API that creates or updates a lead in one call and handles duplicates, and webhooks that fire on events in your account. An AI agent uses the webhook to start a call or message and the API to write the result back to the lead.',
+    description: 'An AI agent that calls new LeadSquared leads within minutes, including leads from Facebook ads, and logs each conversation on the lead. Calling from ₹2 a minute. Set up by Aperture Studio in India.',
+    answer: 'Aperture Studio sets up AI agents that call new LeadSquared leads within minutes, including leads from Facebook and Google ads, and log the outcome and summary on the lead. Calling starts from ₹2 a minute, depending on volume and languages, and the setup is quoted separately. LeadSquared has a lead capture API that creates or updates a lead in one call and handles duplicates, and webhooks that fire on events in your account. An AI agent uses the webhook to start a call or message and the API to write the result back to the lead.',
     how: [
       'LeadSquared’s Lead.Capture API combines create, update and create-or-update in one call, with a LeadUpdateBehavior setting that controls how existing leads are updated, so duplicates are handled without extra code.',
       'Webhooks are set up under My Account, Settings, API and Webhooks, or through the API, and call a URL when the chosen event happens.',
@@ -86,9 +86,10 @@ export const INTEGRATIONS: Integration[] = [
       { label: 'LeadSquared API: webhooks', url: 'https://apidocs.leadsquared.com/webhooks/' },
     ],
     faqs: [
+      { q: 'Who can set up AI calling for LeadSquared in India?', a: 'Aperture Studio does. We write the call script with you, connect the phone line and LeadSquared, test in the languages your leads speak and adjust the script after the first real calls.' },
       { q: 'Can an AI agent call LeadSquared leads automatically?', a: 'Yes. A webhook from LeadSquared starts the call when a lead is created or reaches a stage, and the outcome is written back to the lead.' },
       { q: 'Will it create duplicate leads?', a: 'Not if the capture uses LeadSquared’s Lead.Capture API with the duplicate behaviour you choose.' },
-      { q: 'Which industries use this most?', a: 'Education, real estate and lending teams in India commonly run on LeadSquared, and those are the flows we see most: admission enquiries, site visit booking and loan enquiries.' },
+      { q: 'Which industries use this most?', a: 'It suits teams that receive many enquiries and need a quick first call, such as admission enquiries in education, site visit booking in real estate and loan enquiries in lending.' },
     ],
     related: [
       { label: 'AI automation for education', href: '/industries/education' },
