@@ -11,6 +11,27 @@ const DEC26 = { iso: '2026-12-26', label: '26 December 2026' };
 const DEC27 = { iso: '2026-12-27', label: '27 December 2026' };
 
 export const guideDepth: Record<string, Depth> = {
+  // ───────────────────────────── AI CHATBOT COST
+  'ai-chatbot-cost-india': {
+    updated: { iso: '2026-12-28', label: '28 December 2026' },
+    sections: [
+      {
+        h: 'How much does a chatbot cost over a year?',
+        p: ['Monthly prices look small next to a one-time quote, so compare both over twelve months. These are the entry plans that include or add a WhatsApp chatbot, at the prices each company published when checked on 28 December 2026.'],
+        table: {
+          head: ['Plan', 'Listed price', 'Twelve months', 'Still to add'],
+          rows: [
+            ['WATI Growth', '₹2,699 a month, billed quarterly', '₹32,388', 'Template message charges, extra users'],
+            ['Interakt Growth', '₹2,799 a month plus taxes', '₹33,588 plus taxes', 'Meta message charges'],
+            ['Gallabox Basic', '₹2,999 a month, billed quarterly', '₹35,988', 'Meta message charges'],
+          ],
+        },
+        after: ['Gallabox also shows a lower yearly price, ₹2,399 a month billed annually. AiSensy’s ₹2,500 chatbot builder is an add-on, so add it to whichever AiSensy plan you choose. A custom build is paid once, then you pay for hosting, AI usage and message charges, so ask for the build and the running cost as two numbers and compare them with a row above.'],
+      },
+    ],
+    faqs: [],
+  },
+
   // ───────────────────────────── AI CALL QA COST
   'ai-call-qa-cost-india': {
     updated: { iso: '2026-12-24', label: '24 December 2026' },
