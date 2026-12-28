@@ -136,7 +136,7 @@ export const guideDepth: Record<string, Depth> = {
 
   // ───────────────────────────── VOICE AI PRICING COMPARISON
   'bolna-vs-ringg-vs-sarvam-pricing-india': {
-    updated: DEC26,
+    updated: DEC27,
     sections: [
       {
         h: 'What does 6,000 connected minutes cost?',
@@ -562,7 +562,7 @@ export const guideDepth: Record<string, Depth> = {
 
   // ───────────────────────────── VOICE AGENTS
   'best-ai-voice-agents-india': {
-    updated: DEC26,
+    updated: DEC27,
     sections: [
       {
         h: 'AI calling agent prices in India compared',
