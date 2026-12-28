@@ -91,6 +91,15 @@ export const landingDepth: Record<string, LandingDepth> = {
         'Voice agents work best on structured calls: lead qualification, appointment and order confirmations, payment and renewal reminders, feedback calls and first-line support. They follow an approved script and flow, understand free-form answers, and capture the outcome as structured data.',
         'For anything sensitive or outside the approved flow, the agent transfers the call to a person with context, so the customer does not repeat themselves.',
       ] },
+      { h: 'AI calling on your own CRM and dialer', p: [
+        'If you already run a CRM and a dialer, we build the calling agent on top of them, so your team keeps the same screens and reports. Most dialers can be connected if they support SIP or offer an API, and we check yours before quoting.',
+        'You do not have to move your team to another calling platform. There are still usage charges for the phone line, the voice and the language model, and we list those separately from the build.',
+      ], table: { head: ['What you already have', 'What we connect'], rows: [
+        ['A CRM such as Zoho or LeadSquared', 'New leads trigger a call, and the outcome and summary are saved to the same record'],
+        ['A dialer with SIP or an API', 'The agent takes calls from your queue and transfers to your callers'],
+        ['Software built for your company', 'We use its API or database, or add an API if there is none'],
+        ['Leads in a spreadsheet', 'Calls run from the sheet, and answers are written back to it'],
+      ] } },
       { h: 'Hindi and regional languages', p: [
         'Our AI calling covers approved workflows in five languages, including Hindi. Language support is decided per workflow: a script that works well in Hindi is tested with real callers before it goes live, and we do not switch on a language we have not tested on that flow.',
         'We built this for Calling 24o7, a 700-person BPO whose operation serves callers in 14 regional languages, where AI calling handles approved workflows and hands over to agents.',
@@ -101,6 +110,7 @@ export const landingDepth: Record<string, LandingDepth> = {
       ] },
     ],
     faqs: [
+      { q: 'Do we need to buy another platform subscription?', a: 'No. We can build AI calling on the CRM and dialer you already use. You pay for the build and for usage: call minutes, the voice and the language model.' },
       { q: 'Will customers know they are talking to AI?', a: 'We recommend the agent says so at the start. It builds trust, and customers who want a person can ask for one at any point.' },
       { q: 'How long does a voice agent take to build?', a: 'A first working flow can be tested within days. Going live depends on testing with real callers in each language, which we do before scaling up.' },
       { q: 'What does a voice agent cost to run?', a: 'Our calling rates start from ₹2 a minute. The rate depends on call minutes, the voice and language models used and telephony. We quote the build after scoping and state running costs separately.' },

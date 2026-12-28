@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
+import { changedOn, longDate } from '@/lib/page-dates';
 import Crumbs, { crumbSchema, type Crumb } from '@/components/Crumbs';
 import TalkCard from '@/components/TalkCard';
 import ChatButton from '@/components/ChatButton';
@@ -27,12 +28,13 @@ export default function ResourcePage(p: {
   faqs: Faq[]; related: RelLink[]; sources?: RelLink[]; topic: string; app?: boolean; children: React.ReactNode;
 }) {
   const url = abs(p.path);
+  const updated = changedOn(p.path);
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
       p.app
         ? { '@type': 'WebApplication', '@id': `${url}#app`, name: p.h1, description: p.description, url, applicationCategory: 'BusinessApplication', operatingSystem: 'Any', isAccessibleForFree: true, inLanguage: 'en-IN', publisher: { '@id': `${SITE_URL}/#organization` } }
-        : { '@type': 'WebPage', '@id': `${url}#webpage`, name: p.title, description: p.description, url, inLanguage: 'en-IN', publisher: { '@id': `${SITE_URL}/#organization` } },
+        : { '@type': 'WebPage', '@id': `${url}#webpage`, name: p.title, description: p.description, url, inLanguage: 'en-IN', ...(updated ? { dateModified: updated } : {}), publisher: { '@id': `${SITE_URL}/#organization` } },
       { '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: p.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       crumbSchema(p.trail),
     ],
@@ -46,7 +48,7 @@ export default function ResourcePage(p: {
         <p className="doc-sub">{p.answer}</p>
         <div className="doc-meta">
           <img src={APERTURE.author.photo} alt={APERTURE.author.name} width={44} height={44} />
-          <p><Link href="/team/atharva-singh"><b>{APERTURE.author.name}</b></Link>, {APERTURE.author.role} · <a href={COMPANY_LINKEDIN} target="_blank" rel="noopener">Aperture Studio on LinkedIn</a><br />Last checked {p.checked}.</p>
+          <p><Link href="/team/atharva-singh"><b>{APERTURE.author.name}</b></Link>, {APERTURE.author.role} · <a href={COMPANY_LINKEDIN} target="_blank" rel="noopener">Aperture Studio on LinkedIn</a><br />{updated ? <>Updated <time dateTime={updated}>{longDate(updated)}</time>.</> : <>Last checked {p.checked}.</>}</p>
         </div>
       </header>
       <div className="doc-grid">

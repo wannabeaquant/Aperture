@@ -9,6 +9,7 @@ export type Depth = { updated: { iso: string; label: string }; sections: DepthSe
 const NOV29 = { iso: '2026-11-29', label: '29 November 2026' };
 const DEC26 = { iso: '2026-12-26', label: '26 December 2026' };
 const DEC27 = { iso: '2026-12-27', label: '27 December 2026' };
+const DEC28 = { iso: '2026-12-28', label: '28 December 2026' };
 
 export const guideDepth: Record<string, Depth> = {
   // ───────────────────────────── AI CHATBOT COST
@@ -500,7 +501,7 @@ export const guideDepth: Record<string, Depth> = {
 
   // ───────────────────────────── LENDING
   'best-ai-automation-microfinance-nbfc-india': {
-    updated: DEC27,
+    updated: DEC28,
     sections: [
       {
         h: 'What AI collection calls cost in India',
@@ -527,8 +528,9 @@ export const guideDepth: Record<string, Depth> = {
           head: ['Rule', 'What the calling system needs'],
           rows: [
             ['Recovery contact only between 8 am and 7 pm, unless the borrower has expressly asked otherwise (RBI)', 'A fixed calling window, with exceptions recorded for each borrower'],
+            ['A borrower’s request not to be called at a particular time should normally be respected (RBI)', 'Blocked hours saved per borrower and checked before each call'],
             ['The time and number of recovery calls must be logged (RBI)', 'A log for every attempt, including unanswered calls'],
-            ['Recordings of recovery calls kept for six months, with reasonable precautions such as telling the borrower the call is recorded (RBI)', 'Searchable storage and a recording notice in the script'],
+            ['Recordings of recovery calls kept for six months, or until a court case ends, with reasonable precautions such as telling the borrower the call is recorded (RBI)', 'Searchable storage and a recording notice in the script'],
             ['Dues discussed only with the borrower or guarantor (RBI)', 'An identity check before any amount is mentioned'],
             ['Service and transactional calls by NBFCs made from 1600-series numbers (TRAI)', 'The right number series on the phone line. The deadlines were 1 February 2026 above ₹5,000 crore in assets and 1 March 2026 for others'],
             ['Promotional calls made from 140-series numbers (TRAI)', 'Loan offers kept separate from reminder calls'],
@@ -551,6 +553,7 @@ export const guideDepth: Record<string, Depth> = {
       },
     ],
     faqs: [
+      { q: 'Does RBI approve AI voice bot vendors for collections?', a: 'The 2026 amendment does not mention AI calling or list approved vendors. The NBFC stays responsible, including for the recovery agencies it uses. Ask each vendor to show calling-hour limits, call logs, six months of recordings and an identity check before dues are discussed.' },
       { q: 'What time can an NBFC call a borrower for loan recovery?', a: 'Between 8 am and 7 pm under RBI’s rules, unless the borrower or guarantor has expressly asked for contact at another time.' },
       { q: 'Which AI voice bot handles collections in Hinglish?', a: 'Sarvam AI, Caller Digital and Aperture Studio all offer Hindi and Hinglish calling. Ask each for a test on your own script over a real phone line, because website demos use clean audio.' },
       { q: 'How much does an AI collections call cost?', a: 'Published rates we checked in December 2026 run from ₹2 to ₹6 a minute, and one vendor estimates ₹4 to ₹9 for each completed call. Telephony, GST and setup may be extra.' },

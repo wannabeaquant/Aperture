@@ -2,6 +2,7 @@ import { seoTitle } from '@/lib/site';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import ResourcePage from '@/components/ResourcePage';
+import WorkSnippets from '@/components/WorkSnippets';
 import { INTEGRATIONS, INTEGRATIONS_CHECKED, integrationBySlug } from '@/lib/resources/integrations';
 import { isLive } from '@/lib/resources/release';
 
@@ -25,6 +26,7 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
       <ul>{i.how.map((h) => <li key={h}>{h}</li>)}</ul>
       <h2>What we build with {i.name}</h2>
       {i.builds.map((b) => <div key={b.t} className="doc-tip"><h3>{b.t}</h3><p>{b.d}</p></div>)}
+      <WorkSnippets slug={i.slug} />
       <h2>Before you start</h2>
       <ul>{i.limits.map((l) => <li key={l}>{l}</li>)}</ul>
       <p>{i.name} is a product of <a href={i.vendorUrl} target="_blank" rel="noopener nofollow">{i.vendor}</a>. Aperture Studio is an independent builder and is not affiliated with {i.vendor}. Details above are from {i.vendor}’s own documentation, checked on {INTEGRATIONS_CHECKED}.</p>

@@ -4,7 +4,6 @@ import type { Faq } from './tools';
 
 export type Industry = {
   slug: string; wave: number; name: string; blurb: string;
-  updated?: string;                        // ISO date of the last real change, for the sitemap
   title: string; h1: string; description: string; keyword: string;
   answer: string;
   jobs: { t: string; d: string }[];        // the calls and messages AI takes over in this business
@@ -18,7 +17,7 @@ export type Industry = {
 
 export const INDUSTRIES: Industry[] = [
   {
-    slug: 'real-estate', wave: 2, updated: '2026-12-27', name: 'Real estate',
+    slug: 'real-estate', wave: 2, name: 'Real estate',
     blurb: 'First calls to new enquiries, buyer qualification and site visit booking.',
     title: 'AI Calling and Automation for Real Estate in India',
     h1: 'AI calling and automation for real estate',
@@ -47,6 +46,10 @@ export const INDUSTRIES: Industry[] = [
       { h: 'Why speed matters in property sales', p: [
         'Property buyers usually enquire on several projects at once, often late in the day. The first project to call back with useful answers tends to get the site visit. A voice agent removes the gap between the enquiry and the first conversation without adding a night shift.',
         'It also keeps the salesperson’s time for the conversations that need them: negotiation, the site visit and closing. Anything the agent cannot answer from approved material is passed to a person rather than guessed.',
+      ] },
+      { h: 'A small office that already uses a CRM', p: [
+        'You can keep the CRM you have. With Zoho CRM, for example, a new enquiry triggers the call, and the answers, call summary and site visit are written back to the same record. A team of ten can start with one job, usually the first call to every new enquiry, and add WhatsApp follow-up later.',
+        'AI calling starts from ₹2 a minute, depending on volume and languages. The setup is quoted separately after a short call.',
       ] },
       { h: 'Languages and tone', p: [
         'Buyers in most Indian cities switch between Hindi and English in the same sentence, and regional languages matter outside the metros. Aperture Studio builds voice agents that speak Hindi, English and regional languages, and has run AI calling in five languages in production BPO work.',
@@ -126,7 +129,7 @@ export const INDUSTRIES: Industry[] = [
     ],
   },
   {
-    slug: 'lending-nbfc', wave: 2, updated: '2026-12-27', name: 'Lending and NBFCs',
+    slug: 'lending-nbfc', wave: 2, name: 'Lending and NBFCs',
     blurb: 'EMI reminder calls, loan enquiry qualification, document chasing and status updates.',
     title: 'AI Calling and Automation for NBFCs and Lenders in India',
     h1: 'AI calling and automation for NBFCs and lenders',
@@ -157,7 +160,7 @@ export const INDUSTRIES: Industry[] = [
         'Borrower data stays in the systems you control. The assistant reads the application stage it needs and nothing more.',
       ] },
       { h: 'RBI and TRAI rules that affect these calls', p: [
-        'RBI’s amended conduct rules for NBFCs apply from 1 January 2027. Staff and recovery agents may contact a borrower only between 8 am and 7 pm unless the borrower has asked otherwise. NBFCs must log the time and number of recovery calls and keep recordings for six months.',
+        'RBI’s amended conduct rules for NBFCs apply from 1 January 2027. Staff and recovery agents may contact a borrower only between 8 am and 7 pm unless the borrower has asked otherwise. A borrower’s request not to be called at a particular time should normally be respected. NBFCs must log the time and number of recovery calls and keep recordings for six months, or until a court case ends.',
         'TRAI requires NBFCs to make service and transactional calls from 1600-series numbers. The deadlines were 1 February 2026 for NBFCs with assets above ₹5,000 crore and 1 March 2026 for the rest. Promotional calls must come from 140-series numbers.',
         'We set the calling window, number series, recording notice and call log to the policy your compliance team gives us. This page is a summary, so check the source documents below.',
       ] },
@@ -173,12 +176,13 @@ export const INDUSTRIES: Industry[] = [
       { slug: 'rsvd-capital', name: 'RSVD Capital', why: 'Brand, website and a borrower-facing loan management portal with application tracking for a microfinance company, plus AI integration and workflow automation.' },
     ],
     sources: [
-      { label: 'RBI: NBFC Responsible Business Conduct, Third Amendment Directions, 2026', href: 'https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT230A919C5A725694DD78C1C3640B455C4E9.PDF' },
+      { label: 'RBI: NBFC Responsible Business Conduct, Third Amendment Directions, 2026', href: 'https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13672' },
       { label: 'TRAI: direction on 1600-series numbers, 19 November 2025', href: 'https://www.trai.gov.in/sites/default/files/2025-11/Direction_19112025_0.pdf' },
       { label: 'TRAI: how the 1600 and 140 series work, 10 July 2026', href: 'https://trai.gov.in/sites/default/files/2026-07/PR_No91of2026.pdf' },
     ],
     faqs: [
       { q: 'Can AI make collection calls?', a: 'Aperture Studio builds reminder calls and messages only to scripts and hours your compliance team approves, and hands anything beyond a reminder to a person. Recovery decisions stay with your team.' },
+      { q: 'Does RBI approve AI calling vendors?', a: 'The 2026 amendment does not mention AI calling or list approved vendors. It places the duties on the NBFC, including for the recovery agencies it uses, so ask a vendor to show how its system handles calling hours, call logs, recordings and identity checks.' },
       { q: 'What time can an NBFC call a borrower about a repayment?', a: 'Under RBI’s rules, between 8 am and 7 pm, unless the borrower has expressly asked to be contacted at another time. The AI agent is set to call only inside the window you approve.' },
       { q: 'How much does AI calling cost for an NBFC?', a: 'Our calling rates start from ₹2 a minute, depending on volume and languages. The build is quoted separately after a short call.' },
       { q: 'Can borrowers check application status on WhatsApp?', a: 'Yes. The assistant reads the current stage from your loan portal or LOS and replies on WhatsApp, so borrowers do not need to call the branch.' },
@@ -194,7 +198,7 @@ export const INDUSTRIES: Industry[] = [
     ],
   },
   {
-    slug: 'loan-dsa', wave: 1, updated: '2026-12-27', name: 'Loan DSAs',
+    slug: 'loan-dsa', wave: 1, name: 'Loan DSAs',
     blurb: 'Lead calling, document follow-up on WhatsApp, lender file tracking and payouts.',
     title: 'Loan DSA Software in India: AI Calling, WhatsApp and CRM',
     h1: 'AI calling, WhatsApp and CRM for loan DSAs',
@@ -243,6 +247,7 @@ export const INDUSTRIES: Industry[] = [
       { label: 'TRAI: how the 1600 and 140 series work, 10 July 2026', href: 'https://trai.gov.in/sites/default/files/2026-07/PR_No91of2026.pdf' },
     ],
     faqs: [
+      { q: 'Who can set up AI calling for a loan DSA in India?', a: 'Aperture Studio does this for loan DSAs. We write the script with your team, connect the phone line, your dialer and your CRM, test it on real calls and adjust it after launch. A DSA that wants to write scripts and manage the calls itself can use a self-serve voice AI platform instead.' },
       { q: 'What is loan DSA software?', a: 'Software that helps a Direct Selling Agent manage borrower enquiries, documents, applications to several lenders, follow-ups and payouts. Some products add WhatsApp and AI calling.' },
       { q: 'Can AI call personal loan and business loan leads?', a: 'Yes. The agent asks the questions your team asks first, such as loan type, amount, city, income and existing EMIs, then transfers interested borrowers to a loan officer.' },
       { q: 'Does it work with the dialer we already have?', a: 'Usually, if your dialer supports SIP or offers an API. We check this on the first call before quoting.' },

@@ -5,6 +5,7 @@ import Arr from '@/components/Arr';
 import Fit from '@/components/Fit';
 import Tape from '@/components/Tape';
 import JsonLd from '@/components/JsonLd';
+import { changedOn, longDate } from '@/lib/page-dates';
 import ChatButton from '@/components/ChatButton';
 import Author, { FROZEN } from '@/components/Author';
 import WorkSnippets from '@/components/WorkSnippets';
@@ -53,13 +54,14 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
   const city = cityOf(l);
   const wa = waLink(founders[0].phone, `Hi Aperture Studio, I found your page on ${l.title}. I would like to talk about `);
   const cost = costOf(l.slug);
+  const updated = changedOn(path);
   const trail: Crumb[] = isLocation(l)
     ? [{ name: 'Locations', href: '/locations' }, ...(city && city.slug !== l.slug ? [{ name: city.name, href: `/services/${city.slug}` }] : []), { name: l.place || city?.name || l.keyword, href: path }]
     : [{ name: 'Services', href: '/services' }, { name: l.title, href: path }];
   const graph = {
     '@context': 'https://schema.org',
     '@graph': [
-      page(path, l.title, l.description, 'WebPage', FROZEN.has(l.slug) ? {} : { author: { '@id': AUTHOR.id } }),
+      page(path, l.title, l.description, 'WebPage', { ...(FROZEN.has(l.slug) ? {} : { author: { '@id': AUTHOR.id } }), ...(updated ? { dateModified: updated } : {}) }),
       { '@type': 'Service', '@id': `${abs(path)}#service`, name: l.title, serviceType: l.keyword, description: l.description, url: abs(path), provider: { '@id': `${SITE_URL}/#organization` }, areaServed: l.place ? { '@type': 'Place', name: l.place } : { '@type': 'Country', name: 'India' } },
       { '@type': 'FAQPage', '@id': `${abs(path)}#faq`, mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       crumbSchema(trail),
@@ -71,7 +73,7 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
       <Crumbs items={trail} right={l.keyword} />
       <div style={{ padding: 'clamp(28px,5vw,72px) var(--pad) clamp(20px,3vw,40px)' }}>
         <Fit as="h1" now className="mega" max={200} lines={posterLines(l.keyword)} />
-        <p className="mono" style={{ marginTop: 18, opacity: 0.7 }}>{l.title}</p>
+        <p className="mono" style={{ marginTop: 18, opacity: 0.7 }}>{l.title}{updated && <> · Updated <time dateTime={updated}>{longDate(updated)}</time></>}</p>
       </div>
       <Tape />
 

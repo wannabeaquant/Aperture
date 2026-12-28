@@ -21,11 +21,11 @@ export const INTEGRATIONS: Integration[] = [
   {
     slug: 'zoho-crm', wave: 3, name: 'Zoho CRM', vendor: 'Zoho', vendorUrl: 'https://www.zoho.com/crm/',
     blurb: 'Call new Zoho leads within minutes and write the outcome back to the record.',
-    title: 'Zoho CRM Integration for AI Calling, WhatsApp and Automation',
-    h1: 'Zoho CRM integration for AI calling and automation',
+    title: 'AI Calling for Zoho CRM: Call Leads and Update Records',
+    h1: 'AI calling for Zoho CRM',
     keyword: 'zoho crm ai calling integration',
-    description: 'Connect AI voice agents, WhatsApp assistants and automations to Zoho CRM: call new leads within minutes, write call outcomes back to the record and book meetings. How the integration works and what Aperture Studio builds.',
-    answer: 'An AI agent connects to Zoho CRM in two directions. Zoho’s workflow rules send a webhook when a lead is created or changes, which starts a call or WhatsApp message, and Zoho’s REST API lets the agent read the full record and write back the outcome, a call summary and the next step.',
+    description: 'An AI agent that calls new Zoho CRM leads within minutes, saves the answers and call summary to the record and books the meeting. Calling from ₹2 a minute. Set up by Aperture Studio in India.',
+    answer: 'Aperture Studio sets up AI agents that call every new lead in Zoho CRM and save the answers, a call summary and the next step to the same record. You keep your Zoho setup. Calling starts from ₹2 a minute, depending on volume and languages, and the setup is quoted separately. Zoho’s workflow rules send a webhook when a lead is created or changes, which starts a call or WhatsApp message, and Zoho’s REST API lets the agent read the full record and write back the outcome, a call summary and the next step.',
     how: [
       'Zoho CRM workflow rules can trigger a webhook when a record is created, edited or meets a condition. The webhook carries selected fields from the record to a URL you choose.',
       'Zoho documents a limit of 6 webhooks per workflow rule (1 instant and 5 time-based) and up to 10 CRM fields per webhook, so the agent usually receives the record ID and fetches the rest through the API.',
@@ -46,6 +46,8 @@ export const INTEGRATIONS: Integration[] = [
       { label: 'FactoryJet: AI automation with Tally and Zoho', url: 'https://factoryjet.com/ai-automation' },
     ],
     faqs: [
+      { q: 'Who can set up AI calling with Zoho CRM in India?', a: 'Aperture Studio does. We write the call script with you, connect the phone line and Zoho CRM, test in the languages your customers speak and adjust the script after the first real calls.' },
+      { q: 'Does this suit a small team?', a: 'Yes. A small sales team can start with one job, such as calling every new lead once and creating a follow-up task, and add WhatsApp or more call types later.' },
       { q: 'Can an AI agent call leads as soon as they enter Zoho CRM?', a: 'Yes. A Zoho workflow rule sends a webhook when the lead is created, which starts the call or message within minutes.' },
       { q: 'Does it need a paid Zoho plan?', a: 'Workflow rules and webhooks depend on your Zoho CRM edition. Check your edition’s automation features, or ask us to check during scoping.' },
       { q: 'Can call recordings go into Zoho?', a: 'A summary and the outcome are written to the record. A link to the recording can be stored too, with the recording kept where your policy says.' },
