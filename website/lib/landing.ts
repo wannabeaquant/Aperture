@@ -119,6 +119,7 @@ export const landings: Landing[] = [
     ],
     timeline: fast,
     faqs: [
+      { q: 'Do you build WhatsApp chatbots for businesses in Faridabad and Delhi NCR?', a: 'Yes. We are based in Gurugram and work with businesses in Faridabad, Delhi, Noida and the rest of the NCR. Scoping can happen on a call or in person.' },
       { q: 'Do I need the WhatsApp Business API?', a: 'For an automated bot, yes. We help set it up through a provider and build the bot on top.' },
       { q: 'Will the bot make things up?', a: 'Our bots answer only from facts you approve and hand anything else to your team.' },
       { q: 'How long does it take?', a: fast },
@@ -248,6 +249,7 @@ export const landings: Landing[] = [
     timeline: fast,
     faqs: [
       { q: 'Can it answer phone calls?', a: 'Yes. It answers calls, handles common questions and transfers to a person when needed.' },
+      { q: 'Our enquiries come through phone calls, our website, WhatsApp and Instagram. Can one system handle all of them?', a: 'Yes. For LiveDelite Interiors we built one AI system that answers Instagram DMs, WhatsApp and inbound calls, keeps every lead in one list and hands over to a person when needed. Website enquiries can feed the same list.' },
       { q: 'What about after hours?', a: 'It answers at any hour and leaves your team a list of enquiries to follow up.' },
       { q: 'How long does it take?', a: fast },
       { q: 'What does it cost?', a: 'It depends on channels and volume. We keep pricing affordable, and a founder quotes after a short call.' },
@@ -301,6 +303,7 @@ export const landings: Landing[] = [
     faqs: [
       { q: 'Where is Aperture based?', a: 'In Gurugram, Haryana. We work with businesses across India; projects include a Pune interior studio and a Hyderabad interiors firm.' },
       { q: 'Is Aperture affordable for a small business?', a: 'Yes. We keep pricing affordable and scope the smallest system that solves the problem. We do not publish a rate card; a founder quotes after a short call.' },
+      { q: 'I am a real estate broker in Gurugram. Can you automate my lead follow-up on WhatsApp?', a: 'Yes. We can bring enquiries from your ads, website, WhatsApp and calls into one list, reply from facts you approve, ask about budget, area and timing, and hand serious buyers to your team. We are based in Gurugram, and a founder scopes it with you.' },
       { q: 'What can you build?', a: 'Automations and AI workflows, AI agents and multi-agent systems, voice agents, WhatsApp and website assistants, CRMs and internal tools, websites and web or mobile apps.' },
       { q: 'How fast can you deliver?', a: fast },
     ],

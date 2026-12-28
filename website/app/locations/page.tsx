@@ -3,7 +3,6 @@ import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
 import Crumbs, { crumbSchema } from '@/components/Crumbs';
 import { CITIES, areasOf } from '@/lib/locations';
-import { landings } from '@/lib/landing';
 import { abs } from '@/lib/site';
 
 const TITLE = 'Where Aperture Studio Works: Gurugram and Cities Across India';
@@ -13,7 +12,6 @@ const trail = [{ name: 'Locations', href: '/locations' }];
 export const metadata: Metadata = { title: TITLE, description: DESC, alternates: { canonical: '/locations' } };
 
 export default function Locations() {
-  const lead = (slug: string) => landings.find((l) => l.slug === slug)?.description;
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -34,7 +32,6 @@ export default function Locations() {
         {CITIES.map((c) => (
           <section key={c.slug}>
             <h2><Link href={`/services/${c.slug}`}>{c.label}</Link></h2>
-            {lead(c.slug) && <p>{lead(c.slug)}</p>}
             <ul>
               {areasOf(c).map((a) => <li key={a.slug}><Link href={`/services/${a.slug}`}>{a.place}</Link></li>)}
             </ul>
