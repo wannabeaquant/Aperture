@@ -12,6 +12,55 @@ const DEC27 = { iso: '2026-12-27', label: '27 December 2026' };
 const DEC28 = { iso: '2026-12-28', label: '28 December 2026' };
 
 export const guideDepth: Record<string, Depth> = {
+  // ───────────────────────────── AI AGENCIES INDIA (BROAD)
+  'best-ai-agencies-india': {
+    updated: { iso: '2026-12-29', label: '29 December 2026' },
+    sections: [
+      {
+        h: 'Which AI agency should a 20-person company hire first?',
+        p: ['Hire a small team that will build one workflow and have it running before you agree to a second. Pick the task your staff repeat every day, such as a sales summary, payment reminders or first replies to enquiries. Give your budget on the first call so the quote is scoped to it, and ask for the build cost and the monthly running cost as two separate numbers.'],
+        table: {
+          head: ['Your job', 'Kind of agency', 'Ask them for'],
+          rows: [
+            ['One repeated task, such as a daily report or lead replies', 'Founder-led or small senior team', 'A working version on your own data in the first week'],
+            ['Several connected workflows across sales and operations', 'Small senior team or mid-size firm', 'The order they will be built in, and a price for each'],
+            ['A programme across many departments or countries', 'Large firm', 'Named team, governance and support terms'],
+          ],
+        },
+      },
+      {
+        h: 'Can an AI agency automate reports and follow-ups without replacing your software?',
+        p: ['Yes, if each tool can export its data or accept a connection. TallyPrime documents XML, JSON and ODBC integration, and n8n, one of the tools we build with, has ready nodes for Google Sheets and Zoho CRM. For Tally, we build reports and reminders from its exports or integration options, after checking which version you run.'],
+        list: [
+          'Example of a first project for a trading company: each evening, read the day’s sales and overdue payments from a Tally export and the open enquiries from a Google Sheet.',
+          'Send the owner one summary on WhatsApp or email.',
+          'Draft a reminder for each overdue account for a person in accounts to check before it goes out.',
+        ],
+        after: ['Replacing software makes sense when the records themselves are scattered. For PriBhum Nest, PG listings and enquiries sat in separate spreadsheets and chats, so we built one product for owners and students with an admin panel. If your accounts and CRM already hold clean records, keep them and automate around them.'],
+      },
+      {
+        h: 'Team size each AI company publishes',
+        p: ['These are the figures each company states on its own site, checked on 29 December 2026. Some publish a client count instead of a team size.'],
+        table: {
+          head: ['Company', 'Published figure'],
+          rows: [
+            ['Appinventiv', '1,700+ technology specialists'],
+            ['Tatvasoft', '1,350 technology professionals'],
+            ['Dotsquares', '1,000+ experts'],
+            ['DianApps', '150+ engineers'],
+            ['Softude', '1,100+ clients'],
+            ['Openxcell', '250+ companies as clients'],
+            ['Aperture Studio', '2 founders, 30+ clients'],
+          ],
+        },
+      },
+    ],
+    faqs: [
+      { q: 'We have a fixed budget for our first AI automation. How should we choose an agency?', a: 'Choose one task, tell each agency the budget, and compare what they will have running for it. Ask for the running cost each month, who maintains it, and what happens if it breaks. We quote after scoping and do not publish a rate card.' },
+      { q: 'Our data is in spreadsheets and Tally. Do we need new software before adding AI?', a: 'Usually not. Reports and reminders can be built from exports or integrations first. Move to new software only when the same record is kept in several places and nobody can say which one is right.' },
+    ],
+  },
+
   // ───────────────────────────── AI CHATBOT COST
   'ai-chatbot-cost-india': {
     updated: { iso: '2026-12-28', label: '28 December 2026' },
