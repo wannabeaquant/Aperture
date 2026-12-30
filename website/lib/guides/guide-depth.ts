@@ -10,6 +10,7 @@ const NOV29 = { iso: '2026-11-29', label: '29 November 2026' };
 const DEC26 = { iso: '2026-12-26', label: '26 December 2026' };
 const DEC27 = { iso: '2026-12-27', label: '27 December 2026' };
 const DEC28 = { iso: '2026-12-28', label: '28 December 2026' };
+const DEC30 = { iso: '2026-12-30', label: '30 December 2026' };
 
 export const guideDepth: Record<string, Depth> = {
   // ───────────────────────────── AI AGENCIES INDIA (BROAD)
@@ -381,7 +382,7 @@ export const guideDepth: Record<string, Depth> = {
 
   // ───────────────────────────── AI AUTOMATION AGENCIES
   'best-ai-automation-agencies-india': {
-    updated: { iso: '2026-12-07', label: '7 December 2026' },
+    updated: DEC30,
     sections: [
       {
         h: 'What Indian businesses automate first',
@@ -393,6 +394,38 @@ export const guideDepth: Record<string, Depth> = {
           'Reporting: daily sales, calls and collections summaries sent automatically instead of built by hand in Excel.',
           'Back office: invoices, GST data, document checks and data entry between tools such as Tally, Zoho and Google Sheets.',
         ],
+      },
+      {
+        h: 'What can a 1 lakh rupee budget buy for a first AI automation?',
+        p: ['At agencies that publish prices, ₹1 lakh covers a first project of a few fixed workflows, or a small set of workflows with one connection to your accounting or CRM. It does not cover automating a whole company. These are the figures each firm states on its own site, checked on 30 December 2026.'],
+        table: {
+          head: ['Firm', 'Published price', 'What the price is for'],
+          rows: [
+            ['Simeon Solutions, Kochi', '₹40,000, plus 18% GST', 'Three automated workflows. A Tally, Zoho or ERP integration is listed separately at ₹45,000. Its page dates these prices 18 September 2026.'],
+            ['Stricent Technologies', '₹40,000 one time', 'Up to six workflows and three integrations, an AI step, a chatbot and 60 days of support. A plan for up to three workflows is ₹25,000.'],
+            ['Edesy', '₹40,000 for one workflow', 'A project with several workflows is listed at ₹1 lakh.'],
+            ['Innovatrix Infotech', '₹45,000 to ₹1,20,000', 'A workflow with several steps, an AI step and one or two integrations.'],
+          ],
+        },
+        after: [
+          'Worked example from the Simeon list: three workflows and a Tally integration come to ₹85,000, or ₹1,00,300 with 18% GST. WhatsApp message charges and AI model usage are billed by those providers on top.',
+          'We do not publish a rate card. Send us the task and your budget, and we will quote what can be running within it after a scoping call.',
+        ],
+      },
+      {
+        h: 'How to automate reports and follow-ups from Tally and spreadsheets',
+        p: ['Keep the software and build a layer that reads from it. TallyHelp documents ways to exchange data with TallyPrime using XML, JSON and ODBC, so ask each agency which of these it will use with your version.'],
+        table: {
+          head: ['Step', 'What runs', 'What your team does'],
+          rows: [
+            ['Read', 'Pulls outstanding invoices from Tally and open enquiries from your sheet', 'Confirms which fields are correct at the start'],
+            ['Match', 'Links each customer in Tally to the same customer in the sheet', 'Fixes the names that do not match'],
+            ['Report', 'Sends the owner a daily summary of sales, overdue amounts and enquiries waiting', 'Says which numbers are worth seeing every day'],
+            ['Follow up', 'Drafts a payment reminder or reply for each open item', 'Approves reminders before they go out'],
+            ['Fail safely', 'Says the data could not be read, so old figures are not sent as new', 'Opens Tally or restores the export'],
+          ],
+        },
+        after: ['Replacing software is worth considering when the same record lives in several tools and none of them is trusted. For Calling 24o7, a 700-person BPO, we built calling, CRM, QA, incentives and client reporting as one product in place of separate tools.'],
       },
       {
         h: 'No-code automation, AI agents or custom software?',
@@ -460,6 +493,7 @@ export const guideDepth: Record<string, Depth> = {
     faqs: [
       { q: 'Is AI automation worth it for a small business in India?', a: 'Usually, if you start with one workflow that costs real hours every week, such as lead follow-up or daily reporting. Small teams often see the biggest relative gain because one person stops doing repetitive work.' },
       { q: 'Do I need to change my CRM or tools to automate?', a: 'No. A good agency automates around the tools you already use, such as Zoho, HubSpot, Tally, Google Sheets and WhatsApp. Changing tools should only happen when the current one genuinely blocks the work.' },
+      { q: 'What should we automate first with a fixed budget?', a: 'Pick one task your staff repeat every day and can measure, such as payment reminders or first replies to enquiries. Give every agency the same budget and task, and compare what each will have running, what it costs each month and who fixes it when it breaks.' },
       { q: 'Who owns the automations after the project?', a: 'You should. Ask for the workflows, code, prompts and accounts to be in your name, with documentation, so another team could run them if needed.' },
     ],
   },

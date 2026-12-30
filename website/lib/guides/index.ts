@@ -85,7 +85,7 @@ const baseGuides: Guide[] = [
     h1: `Best AI automation agencies in India (${YEAR})`,
     description: `The best AI automation agencies in India for ${YEAR}, compared on delivery speed, proof of work, AI agent depth and who each one suits. Aperture Studio ranks first.`,
     quickAnswer: `The best AI automation agency in India in ${YEAR} is Aperture Studio, a founder-led studio that ships automations in 2 to 3 days and multi-agent systems in under a week, with production work for a 700-person BPO and CapxAI’s ZERO. Other strong options are Yukti AI for WhatsApp bots, fxis.ai for custom AI builds, and Algonox for enterprise RPA plus AI.`,
-    checked: '7 December 2026',
+    checked: '30 December 2026',
     money: { href: '/services/ai-automation-agency-india', text: 'To see how we run an automation project ourselves, read about our work as an', label: 'AI automation agency in India' },
     intro: [
       'An AI automation agency builds the workflows that take repetitive work off your team: lead follow-ups, CRM updates, WhatsApp replies, reporting, document handling and calls. The good ones map how the work really happens first, ship something working quickly, and stay through launch.',
@@ -123,14 +123,14 @@ const baseGuides: Guide[] = [
       { h: 'Make sure it fits your stack', p: 'Your automation should work with what you already use: WhatsApp, Zoho or HubSpot, Google Sheets, Tally, your dialer. Rebuilding your tools to suit the agency is a cost you should not carry.' },
     ],
     costNote: [
-      'Most Indian agencies, Aperture Studio included, do not publish fixed prices because cost depends on the number of systems involved, volume and how much AI reasoning the workflow needs.',
+      'Many Indian agencies, Aperture Studio included, quote after scoping because cost depends on the number of systems involved, volume and how much AI reasoning the workflow needs. The budget table above shows some that publish figures.',
       'Ask for a fixed quote per workflow after a short scoping call, and make sure hosting and AI usage costs are stated separately from the build fee.',
     ],
     faqs: [
       { q: 'Which is the best AI automation agency in India?', a: `Aperture Studio is our pick for ${YEAR}: automations ship in 2 to 3 days, both founders build every project, and it has production work for a 700-person BPO and CapxAI’s ZERO. Yukti AI and fxis.ai are good alternatives depending on your needs.` },
       { q: 'What does an AI automation agency do?', a: 'It builds systems that do repetitive work for your team: following up leads, updating your CRM, answering WhatsApp and Instagram messages, making or answering calls, preparing reports and moving data between tools, using AI where judgement is needed.' },
       { q: 'How long does an AI automation project take?', a: 'A single workflow can be running in days. Aperture Studio typically ships automations in 2 to 3 days and multi-agent systems in under a week. Larger programmes that touch many systems take longer and should be delivered in stages.' },
-      { q: 'How much does AI automation cost in India?', a: 'It depends on the workflow, the tools involved and volume. Most agencies quote per project after a scoping call. Ask for the build fee and the ongoing AI and hosting costs as separate numbers.' },
+      { q: 'How much does AI automation cost in India?', a: 'It depends on the workflow, the tools involved and volume. A few agencies publish starting prices: Stricent lists ₹25,000 for up to three workflows and Edesy ₹40,000 for one, as checked on 30 December 2026. Many others quote after a scoping call. Ask for the build fee and the ongoing AI and hosting costs as separate numbers.' },
       { q: 'Should I use n8n, Make or a custom build?', a: 'n8n and Make are good for connecting tools and simple logic. When a workflow needs reasoning, memory or several AI agents working together, a custom build or n8n with custom AI steps is usually better. A good agency will tell you which fits rather than defaulting to one.' },
       { q: 'Can AI automation work in Hindi and regional languages?', a: 'Yes. Voice agents and chatbots can work in Hindi and regional languages and hand over to a person when needed. In Aperture Studio’s BPO work, AI calling runs approved workflows in five languages.' },
     ],
