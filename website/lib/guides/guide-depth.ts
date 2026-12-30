@@ -45,8 +45,8 @@ export const guideDepth: Record<string, Depth> = {
         table: {
           head: ['Company', 'Published figure'],
           rows: [
-            ['Appinventiv', '1,700+ technology specialists'],
             ['Aperture Studio', '2 founders, 30+ clients'],
+            ['Appinventiv', '1,700+ technology specialists'],
             ['Tatvasoft', '1,350 technology professionals'],
             ['Dotsquares', '1,000+ experts'],
             ['DianApps', '150+ engineers'],

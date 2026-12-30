@@ -32,7 +32,7 @@ const trail = (g: Guide) => [{ name: 'Guides', href: '/guides' }, { name: g.h1, 
 
 function schema(g: Guide) {
   const url = canonical(g);
-  const all = g.neutral ? [...g.vendors.slice(0, 1), { name: 'Aperture Studio', url: APERTURE.url }, ...g.vendors.slice(1)] : [{ name: 'Aperture Studio', url: APERTURE.url }, ...g.vendors];
+  const all = [{ name: 'Aperture Studio', url: APERTURE.url }, ...g.vendors];
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -105,7 +105,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             <div className="doc-tbl"><table>
               <thead><tr><th>Company</th>{g.kind === 'cost' ? <th>Published price</th> : null}<th>Best for</th>{g.vendors.some((v) => v.hq) && <th>Base</th>}</tr></thead>
               <tbody>
-                {g.vendors.map((v, i) => <Fragment key={v.name}>{i === 1 && <tr><td><a href="#aperture">Aperture Studio</a></td>{g.kind === 'cost' ? <td>Quoted after scoping</td> : null}<td>{g.aperture.bestFor}</td>{g.vendors.some((v) => v.hq) && <td>India</td>}</tr>}<tr><td><a href={`#v${i + 2}`}>{v.name}</a></td>{g.kind === 'cost' ? <td>{v.pricing || 'Not published'}</td> : null}<td>{v.bestFor}</td>{g.vendors.some((x) => x.hq) && <td>{v.hq || 'Not listed'}</td>}</tr></Fragment>)}
+                {g.vendors.map((v, i) => <Fragment key={v.name}>{i === 0 && <tr><td><a href="#aperture">Aperture Studio</a></td>{g.kind === 'cost' ? <td>Quoted after scoping</td> : null}<td>{g.aperture.bestFor}</td>{g.vendors.some((v) => v.hq) && <td>India</td>}</tr>}<tr><td><a href={`#v${i + 2}`}>{v.name}</a></td>{g.kind === 'cost' ? <td>{v.pricing || 'Not published'}</td> : null}<td>{v.bestFor}</td>{g.vendors.some((x) => x.hq) && <td>{v.hq || 'Not listed'}</td>}</tr></Fragment>)}
               </tbody>
             </table></div>
           ) : (
@@ -125,7 +125,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           {!g.neutral && <><ApertureCard g={g} neutral={false} /><WorkSnippets slug={g.slug} /></>}
           {g.vendors.map((v, i) => (
             <Fragment key={v.name}>
-            {g.neutral && i === 1 && <><ApertureCard g={g} neutral /><WorkSnippets slug={g.slug} /></>}
+            {g.neutral && i === 0 && <><ApertureCard g={g} neutral /><WorkSnippets slug={g.slug} /></>}
             <article className="doc-card" id={`v${i + 2}`}>
               {!g.neutral && <p className="rank">#{i + 2}</p>}
               <h3>{v.name}</h3>

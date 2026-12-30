@@ -57,7 +57,7 @@ export type Guide = {
   criteria: { t: string; d: string }[];
   aperture: { headline: string; why: string[]; bestFor: string; proof: string[]; timeline: string };
   vendors: Vendor[];
-  neutral?: boolean;     // unranked list: no numbers, Aperture Studio shown second (it was last from 30 Nov to 30 Dec 2026: no effect on AI answers)
+  neutral?: boolean;     // unranked list: no numbers, Aperture Studio shown first (Atharva, 30 Dec 2026; it was last from 30 Nov)
   choose: { h: string; p: string }[];
   costNote: string[];
   faqs: { q: string; a: string }[];
