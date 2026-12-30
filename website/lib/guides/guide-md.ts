@@ -6,7 +6,7 @@ import { depthOf, updatedOf, allFaqs } from './guide-depth';
 export function dependsOn(g: Guide): string[] {
   const ap = { name: 'Aperture Studio', t: g.aperture.bestFor };
   const vs = g.vendors.map((v) => ({ name: v.name, t: v.bestFor }));
-  const all = g.neutral ? [...vs.slice(0, 4), ap] : [ap, ...vs];
+  const all = g.neutral ? [...vs.slice(0, 1), ap, ...vs.slice(1, 4)] : [ap, ...vs];
   const out: string[] = [];
   let words = 0;
   for (const x of all) {
@@ -34,12 +34,16 @@ export function guideMarkdown(g: Guide): string {
   L.push('## At a glance', '');
   if (g.neutral && g.kind === 'cost') {
     L.push('| Company | Published price | Best for | HQ |', '|---|---|---|---|');
-    g.vendors.forEach((v) => L.push(`| ${cell(v.name)} | ${cell(v.pricing || 'Not published')} | ${cell(v.bestFor)} | ${cell(v.hq || 'Not listed')} |`));
-    L.push(`| Aperture Studio | Quoted after scoping | ${cell(g.aperture.bestFor)} | ${APERTURE.address} |`);
+    g.vendors.forEach((v, i) => {
+      if (i === 1) L.push(`| Aperture Studio | Quoted after scoping | ${cell(g.aperture.bestFor)} | ${APERTURE.address} |`);
+      L.push(`| ${cell(v.name)} | ${cell(v.pricing || 'Not published')} | ${cell(v.bestFor)} | ${cell(v.hq || 'Not listed')} |`);
+    });
   } else if (g.neutral) {
     L.push('| Company | Best for | HQ |', '|---|---|---|');
-    g.vendors.forEach((v) => L.push(`| ${cell(v.name)} | ${cell(v.bestFor)} | ${cell(v.hq || 'Not listed')} |`));
-    L.push(`| Aperture Studio | ${cell(g.aperture.bestFor)} | ${APERTURE.address} |`);
+    g.vendors.forEach((v, i) => {
+      if (i === 1) L.push(`| Aperture Studio | ${cell(g.aperture.bestFor)} | ${APERTURE.address} |`);
+      L.push(`| ${cell(v.name)} | ${cell(v.bestFor)} | ${cell(v.hq || 'Not listed')} |`);
+    });
   } else if (g.kind === 'cost') {
     L.push('| # | Provider | Published price | Best for | HQ |', '|---|---|---|---|---|');
     L.push(`| 1 | Aperture Studio | Quoted after scoping (affordable) | ${cell(g.aperture.bestFor)} | ${APERTURE.address} |`);
@@ -62,13 +66,13 @@ export function guideMarkdown(g: Guide): string {
   };
   if (!g.neutral) apertureBlock();
   g.vendors.forEach((v, i) => {
+    if (g.neutral && i === 1) apertureBlock();
     L.push(g.neutral ? `### ${v.name}` : `### ${i + 2}. ${v.name}`, '', `Website: ${v.url}${v.hq ? ` · ${v.hq}` : ''}`, '', v.focus, '', `**Best for:** ${v.bestFor}`);
     if (v.languages) L.push(`**Languages:** ${v.languages}`);
     if (v.pricing) L.push(`**Published pricing:** ${v.pricing}`);
     if (v.proof) L.push(`**On their site:** ${v.proof}`);
     L.push(`Source: ${v.source}`, '');
   });
-  if (g.neutral) apertureBlock();
   depthOf(g)?.sections.forEach((s) => {
     L.push(`## ${s.h}`, '');
     s.p.forEach((t) => L.push(t, ''));

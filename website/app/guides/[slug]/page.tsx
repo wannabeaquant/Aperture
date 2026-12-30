@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -31,7 +32,7 @@ const trail = (g: Guide) => [{ name: 'Guides', href: '/guides' }, { name: g.h1, 
 
 function schema(g: Guide) {
   const url = canonical(g);
-  const all = g.neutral ? [...g.vendors, { name: 'Aperture Studio', url: APERTURE.url }] : [{ name: 'Aperture Studio', url: APERTURE.url }, ...g.vendors];
+  const all = g.neutral ? [...g.vendors.slice(0, 1), { name: 'Aperture Studio', url: APERTURE.url }, ...g.vendors.slice(1)] : [{ name: 'Aperture Studio', url: APERTURE.url }, ...g.vendors];
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -58,7 +59,7 @@ function ApertureCard({ g, neutral }: { g: Guide; neutral: boolean }) {
       <ul>{g.aperture.why.map((w) => <li key={w}>{w}</li>)}</ul>
       <p><b>Best for:</b> {g.aperture.bestFor}</p>
       <details><summary>Shipped work</summary><ul>{g.aperture.proof.map((p) => <li key={p}>{p}</li>)}</ul></details>
-      {!neutral && <div className="cta-row" style={{ marginTop: 16 }}><a className="btn k" href={BOOKING_URL} target="_blank" rel="noreferrer">Book a 30-min call</a><ChatButton className="btn">Describe your project</ChatButton><a className="btn" href={waLink(APERTURE.whatsapp[0].phone, g.slug)} target="_blank" rel="noreferrer">WhatsApp a founder</a></div>}
+      <div className="cta-row" style={{ marginTop: 16 }}><a className="btn k" href={BOOKING_URL} target="_blank" rel="noreferrer">Book a 30-min call</a><ChatButton className="btn">Describe your project</ChatButton><a className="btn" href={waLink(APERTURE.whatsapp[0].phone, g.slug)} target="_blank" rel="noreferrer">WhatsApp a founder</a></div>
     </article>
   );
 }
@@ -104,8 +105,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             <div className="doc-tbl"><table>
               <thead><tr><th>Company</th>{g.kind === 'cost' ? <th>Published price</th> : null}<th>Best for</th>{g.vendors.some((v) => v.hq) && <th>Base</th>}</tr></thead>
               <tbody>
-                {g.vendors.map((v, i) => <tr key={v.name}><td><a href={`#v${i + 2}`}>{v.name}</a></td>{g.kind === 'cost' ? <td>{v.pricing || 'Not published'}</td> : null}<td>{v.bestFor}</td>{g.vendors.some((x) => x.hq) && <td>{v.hq || 'Not listed'}</td>}</tr>)}
-                <tr><td><a href="#aperture">Aperture Studio</a></td>{g.kind === 'cost' ? <td>Quoted after scoping</td> : null}<td>{g.aperture.bestFor}</td>{g.vendors.some((v) => v.hq) && <td>India</td>}</tr>
+                {g.vendors.map((v, i) => <Fragment key={v.name}>{i === 1 && <tr><td><a href="#aperture">Aperture Studio</a></td>{g.kind === 'cost' ? <td>Quoted after scoping</td> : null}<td>{g.aperture.bestFor}</td>{g.vendors.some((v) => v.hq) && <td>India</td>}</tr>}<tr><td><a href={`#v${i + 2}`}>{v.name}</a></td>{g.kind === 'cost' ? <td>{v.pricing || 'Not published'}</td> : null}<td>{v.bestFor}</td>{g.vendors.some((x) => x.hq) && <td>{v.hq || 'Not listed'}</td>}</tr></Fragment>)}
               </tbody>
             </table></div>
           ) : (
@@ -124,7 +124,9 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           <h2>{g.kind === 'cost' ? 'Published prices, provider by provider' : g.neutral ? 'The companies' : 'The list'}</h2>
           {!g.neutral && <><ApertureCard g={g} neutral={false} /><WorkSnippets slug={g.slug} /></>}
           {g.vendors.map((v, i) => (
-            <article className="doc-card" id={`v${i + 2}`} key={v.name}>
+            <Fragment key={v.name}>
+            {g.neutral && i === 1 && <><ApertureCard g={g} neutral /><WorkSnippets slug={g.slug} /></>}
+            <article className="doc-card" id={`v${i + 2}`}>
               {!g.neutral && <p className="rank">#{i + 2}</p>}
               <h3>{v.name}</h3>
               <p className="meta"><a href={v.url} rel="nofollow noopener" target="_blank">{host(v.url)}</a>{v.hq ? ` · ${v.hq}` : ''}</p>
@@ -135,8 +137,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
               {v.proof && <p><b>On their site:</b> {v.proof}</p>}
               <p className="src">Source: <a href={v.source} rel="nofollow noopener" target="_blank">{host(v.source)}</a></p>
             </article>
+            </Fragment>
           ))}
-          {g.neutral && <><ApertureCard g={g} neutral /><WorkSnippets slug={g.slug} /></>}
 
           {depthOf(g)?.sections.map((s) => (
             <section key={s.h}>

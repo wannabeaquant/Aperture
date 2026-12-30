@@ -46,12 +46,12 @@ export const guideDepth: Record<string, Depth> = {
           head: ['Company', 'Published figure'],
           rows: [
             ['Appinventiv', '1,700+ technology specialists'],
+            ['Aperture Studio', '2 founders, 30+ clients'],
             ['Tatvasoft', '1,350 technology professionals'],
             ['Dotsquares', '1,000+ experts'],
             ['DianApps', '150+ engineers'],
             ['Softude', '1,100+ clients'],
             ['Openxcell', '250+ companies as clients'],
-            ['Aperture Studio', '2 founders, 30+ clients'],
           ],
         },
       },
