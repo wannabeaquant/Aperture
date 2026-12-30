@@ -6,7 +6,7 @@ import { landings } from './landing';
 import { landingDepth } from './landing-depth';
 import { AFTER, COST_NOTE, costOf } from './after-booking';
 import { depth } from './casedepth';
-import { ADDRESS_LINE, AUTHOR, BOOKING_URL, CONTACT_EMAIL, SITE_DESC, abs } from './site';
+import { ADDRESS_LINE, AUTHOR, BOOKING_URL, COMPANY_LINKEDIN, CONTACT_EMAIL, SITE_DESC, abs } from './site';
 import { FROZEN } from './frozen';
 import * as PD from './projectdata';
 import { guides, moved, canonical, guideHref } from './guides';
@@ -26,7 +26,7 @@ const contact = () => [
   '- Pricing: affordable for Indian businesses. AI calling starts from ₹2 a minute. Other work is quoted after a short scoping call.',
   '',
 ];
-const authorLine = () => [`Written by [${AUTHOR.name}](${abs(AUTHOR.page)}), co-founder of Aperture Studio${AUTHOR.linkedin ? ` ([LinkedIn](${AUTHOR.linkedin}))` : ''}.`, ''];
+const authorLine = () => [`Written by [${AUTHOR.name}](${abs(AUTHOR.page)}), co-founder of Aperture Studio ([Aperture Studio on LinkedIn](${COMPANY_LINKEDIN})).`, ''];
 
 function team(): string {
   return [
@@ -34,7 +34,7 @@ function team(): string {
     'Atharva Singh co-founded Aperture Studio in 2025 with Sanidhya Shishodia. Both founders work on every Aperture Studio project, from the first scoping call to launch. The work covers AI agents, voice agents, WhatsApp automation and n8n workflows.', '',
     "He writes Aperture Studio's buyer's guides to AI agencies, voice AI and automation in India, published at https://www.aperturecm.in/guides. The guides compare providers using details taken from each company's own website.", '',
     'His other work includes an agentic AI framework at Himitsu Lab and co-authored research on predicting stock movements from market sentiment with NLP.', '',
-    ...(AUTHOR.linkedin ? [`LinkedIn: ${AUTHOR.linkedin}`, ''] : []),
+    `Aperture Studio on LinkedIn: ${COMPANY_LINKEDIN}`, '',
     ...contact(),
   ].join('\n');
 }

@@ -41,7 +41,6 @@ export const people = founders.map((f) => ({
   phone: `+${f.phone}`,
   page: 'slug' in f ? `/team/${f.slug}` : '/studio',
   photo: 'photo' in f ? f.photo : undefined,
-  linkedin: 'linkedin' in f ? f.linkedin : undefined,
 }));
 
 /** The named author shown on guides, service, place and case study pages. */

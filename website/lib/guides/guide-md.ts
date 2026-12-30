@@ -27,7 +27,7 @@ export function guideMarkdown(g: Guide): string {
   const updated = updatedOf(g).label;
   const L: string[] = [];
   L.push(`# ${g.h1}`, '');
-  L.push(`Source: ${url}  `, `Published by Aperture Studio (${APERTURE.url}), written by ${APERTURE.founders.join(' and ')}${FROZEN.has(g.slug) ? '' : ` (lead author ${APERTURE.author.name}, ${APERTURE.author.page}, LinkedIn ${APERTURE.author.linkedin})`}. Published ${g.published?.label || PUBLISHED_LABEL}. Updated ${updated}. Company details checked as of ${g.checked || FACTS_CHECKED_LABEL}.`, '');
+  L.push(`Source: ${url}  `, `Published by Aperture Studio (${APERTURE.url}), written by ${APERTURE.founders.join(' and ')}${FROZEN.has(g.slug) ? '' : ` (lead author ${APERTURE.author.name}, ${APERTURE.author.page}, Aperture Studio on LinkedIn ${APERTURE.linkedin})`}. Published ${g.published?.label || PUBLISHED_LABEL}. Updated ${updated}. Company details checked as of ${g.checked || FACTS_CHECKED_LABEL}.`, '');
   L.push(`## ${g.faqs[0].q}`, '', g.quickAnswer, '', '**It depends on what you need:**', '', ...dependsOn(g).map((l) => `- ${l}`), '');
   g.intro.forEach((p) => L.push(p, ''));
   if (g.money) L.push(`${g.money.text} [${g.money.label}](${APERTURE.url}${g.money.href}).`, '');

@@ -24,8 +24,9 @@ export const APERTURE = {
     page: 'https://www.aperturecm.in/team/atharva-singh',
     id: 'https://www.aperturecm.in/#atharva',
     photo: '/img/team/atharva-singh.jpg',
-    linkedin: 'https://www.linkedin.com/in/atharva-singh-/',
   },
+  /** Company page only: never a founder's personal profile (Atharva, 6 and 30 Dec 2026). */
+  linkedin: 'https://www.linkedin.com/company/aprtr-ai/',
   booking: 'https://calendly.com/aperture_inc/30min',
   address: 'Gurugram, Haryana, India',
   whatsapp: [
@@ -345,8 +346,8 @@ export const guideHref = (href: string) => {
 /** Guides shown without the named author. None since 6 Dec 2026. */
 export const FROZEN = new Set<string>([]);
 
-/** Schema.org author list: the lead author with photo and LinkedIn, then the co-founder. */
+/** Schema.org author list: the lead author with photo, then the co-founder. */
 export const authorSchema = () => [
-  { '@type': 'Person', '@id': APERTURE.author.id, name: APERTURE.author.name, jobTitle: 'Co-founder', url: APERTURE.author.page, image: `${APERTURE.url}${APERTURE.author.photo}`, sameAs: [APERTURE.author.linkedin], worksFor: { '@id': `${APERTURE.url}/#organization` } },
+  { '@type': 'Person', '@id': APERTURE.author.id, name: APERTURE.author.name, jobTitle: 'Co-founder', url: APERTURE.author.page, image: `${APERTURE.url}${APERTURE.author.photo}`, worksFor: { '@id': `${APERTURE.url}/#organization` } },
   { '@type': 'Person', name: 'Sanidhya Shishodia', jobTitle: 'Co-founder', worksFor: { '@id': `${APERTURE.url}/#organization` }, url: `${APERTURE.url}/studio` },
 ];
