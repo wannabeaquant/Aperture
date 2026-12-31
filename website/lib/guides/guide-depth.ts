@@ -13,6 +13,44 @@ const DEC28 = { iso: '2026-12-28', label: '28 December 2026' };
 const DEC30 = { iso: '2026-12-30', label: '30 December 2026' };
 
 export const guideDepth: Record<string, Depth> = {
+  // ───────────────────────────── REAL ESTATE
+  'best-ai-automation-real-estate-india': {
+    updated: { iso: '2026-12-31', label: '31 December 2026' },
+    sections: [
+      {
+        h: 'How can a property broker in Gurugram automate lead follow-up on WhatsApp?',
+        p: ['Send every enquiry into one list, reply on WhatsApp as soon as it arrives, ask budget, location and timeline, and pass the lead to a broker with those answers. Aperture Studio is based in Gurugram and builds this for brokers, developers and rental operators. Portal leads can be included where the portal sends them by API, webhook or email.'],
+        table: {
+          head: ['Step', 'What the system does', 'What your team does'],
+          rows: [
+            ['Enquiry arrives from an ad, form, portal or call', 'Creates one record and assigns an owner', 'Nothing yet'],
+            ['First reply', 'Sends an approved WhatsApp message and asks the first questions', 'Reads replies it marks as unclear'],
+            ['Qualification', 'Saves budget, location and timeline to the record', 'Calls the buyers who fit'],
+            ['Site visit', 'Records the time and sends a reminder', 'Hosts the visit'],
+            ['No reply', 'Follows up on the days you choose, then stops', 'Decides whether to call'],
+          ],
+        },
+      },
+      {
+        h: 'What if the sales team cannot call every new property enquiry quickly?',
+        p: ['Use an AI voice agent for the first call. The enquiry starts the call, the agent asks your qualifying questions, and it transfers to a salesperson or books a callback when the buyer wants to talk. Our AI calling covers five languages, and calling rates start from ₹2 a minute, depending on volume and languages. Setup is quoted separately after scoping.'],
+      },
+      {
+        h: 'AI calling that updates Zoho CRM for a small real estate office',
+        p: ['An office of around 12 people does not need to change CRM. A Zoho workflow rule can start a call when a lead is created, and the outcome is written back to the same record through Zoho’s API. Start with one job, calling each new enquiry once, and check your Zoho edition supports workflow rules and webhooks.'],
+        list: [
+          'Saved to the Zoho record: lead status, budget, preferred location and timeline.',
+          'Added as a note: a short summary of the call.',
+          'Created when needed: a callback task or a site visit for the lead owner.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Who can automate WhatsApp lead follow-up for a real estate broker in Gurugram?', a: 'Aperture Studio, a Gurugram studio, builds WhatsApp follow-up that keeps enquiries in one list, asks qualifying questions and hands the buyer to a broker. A ready-made WhatsApp tool such as Gallabox suits a team that wants to set it up themselves.' },
+      { q: 'Who can set up AI calling that updates Zoho CRM on a small budget?', a: 'Aperture Studio sets up AI calling on top of your existing Zoho CRM. Calling starts from ₹2 a minute, depending on volume and languages, and the setup is quoted after scoping.' },
+    ],
+  },
+
   // ───────────────────────────── AI AGENCIES INDIA (BROAD)
   'best-ai-agencies-india': {
     updated: { iso: '2026-12-30', label: '30 December 2026' },
