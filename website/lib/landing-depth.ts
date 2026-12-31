@@ -52,6 +52,24 @@ export const landingDepth: Record<string, LandingDepth> = {
   },
   'n8n-automation-services': {
     sections: [
+      { h: 'n8n workflows we can build for you', p: [
+        'These are examples of how a first workflow is usually laid out. Yours is scoped from the steps your team follows today.',
+      ], table: { head: ['Workflow', 'What starts it', 'What n8n does', 'What stays with a person'], rows: [
+        ['Lead follow-up', 'A website form or ad lead arrives', 'Saves it to the CRM, assigns an owner, sends the first WhatsApp message and schedules a reminder', 'The sales conversation and the quote'],
+        ['Payment reminders', 'An invoice passes its due date', 'Checks the payment status, sends the approved reminder and records it', 'Disputes and requests for more time'],
+        ['Weekly report', 'A set time every Monday', 'Pulls numbers from the CRM and sheets and sends one summary', 'Reading the summary and deciding what to change'],
+        ['Order updates', 'An order changes status in your store', 'Messages the customer and updates the tracking sheet', 'Returns, refunds and complaints'],
+        ['Enquiry sorting', 'An email or message reaches a shared inbox', 'An AI step labels it, pulls out the details and routes it', 'Anything the AI step marks as unclear'],
+      ] } },
+      { h: 'What n8n costs to run', p: [
+        'This is what n8n itself charges, separate from the cost of building the workflows. The figures are from n8n.io/pricing, checked on 31 December 2026, and are billed annually.',
+        'One execution is one complete run of a workflow, however many steps it has. For example, a lead workflow that runs once per enquiry, at 100 enquiries a day, makes about 3,000 executions in a 30-day month. That is above the Starter limit of 2,500 and within the Pro limit of 10,000.',
+      ], table: { head: ['Plan', 'Price', 'Executions a month', 'Where it runs'], rows: [
+        ['Starter', '€20 a month', '2,500', 'Hosted by n8n'],
+        ['Pro', '€50 a month', '10,000', 'Hosted by n8n'],
+        ['Business', '€667 a month', '40,000', 'Your own server'],
+        ['Community Edition', 'No licence fee', 'No plan limit', 'Your own server, which you pay for and maintain'],
+      ] } },
       { h: 'When n8n is the right tool', p: [
         'n8n suits workflows that connect several apps, need branching logic, and benefit from AI steps in the middle: qualifying a lead, summarising a call, drafting a reply. It is open source, can run on n8n Cloud or on your own server, and charges by workflow runs rather than per step, which keeps busy automations affordable.',
         'It is less suited to products your customers log into, or to logic so large it becomes hard to maintain in a visual editor. In those cases we build custom software, sometimes with n8n still handling the integrations.',
@@ -79,6 +97,8 @@ export const landingDepth: Record<string, LandingDepth> = {
       ] },
     ],
     faqs: [
+      { q: 'What do your n8n automation services include?', a: 'Scoping the steps you follow today, building the workflow, connecting your CRM, WhatsApp, email or sheets, adding error alerts and logs, testing on real examples and handing over notes. A typical automation is ready in 2 to 3 days.' },
+      { q: 'Should we hire an n8n agency or one n8n developer?', a: 'One developer is enough for a small, self-contained workflow that someone on your team can look after. A studio or agency makes sense when several systems are involved, when AI replies to your customers, or when someone has to be responsible if a workflow stops.' },
       { q: 'Should we self-host n8n?', a: 'Self-hosting is cheaper at high volume and keeps data on your infrastructure, but someone has to own updates and monitoring. n8n Cloud is faster to start. We recommend one after looking at your volume and data needs.' },
       { q: 'Can n8n run AI agents?', a: 'Yes. n8n has AI agent and LLM steps, and we use them for tasks like lead qualification, classification and drafting. For multi-agent systems that need more control, we build those as custom software and connect them to n8n.' },
       { q: 'Who maintains the workflows after launch?', a: 'You own them. We hand over documentation and stay through the early fixes, and we can keep maintaining them if you prefer.' },
