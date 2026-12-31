@@ -54,12 +54,12 @@ export const landingDepth: Record<string, LandingDepth> = {
     sections: [
       { h: 'n8n workflows we can build for you', p: [
         'These are examples of how a first workflow is usually laid out. Yours is scoped from the steps your team follows today.',
-      ], table: { head: ['Workflow', 'What starts it', 'What n8n does', 'What stays with a person'], rows: [
-        ['Lead follow-up', 'A website form or ad lead arrives', 'Saves it to the CRM, assigns an owner, sends the first WhatsApp message and schedules a reminder', 'The sales conversation and the quote'],
-        ['Payment reminders', 'An invoice passes its due date', 'Checks the payment status, sends the approved reminder and records it', 'Disputes and requests for more time'],
-        ['Weekly report', 'A set time every Monday', 'Pulls numbers from the CRM and sheets and sends one summary', 'Reading the summary and deciding what to change'],
-        ['Order updates', 'An order changes status in your store', 'Messages the customer and updates the tracking sheet', 'Returns, refunds and complaints'],
-        ['Enquiry sorting', 'An email or message reaches a shared inbox', 'An AI step labels it, pulls out the details and routes it', 'Anything the AI step marks as unclear'],
+      ], table: { head: ['Workflow', 'What starts it and what n8n does', 'What stays with a person'], rows: [
+        ['Lead follow-up', 'A form or ad lead arrives: saves it to the CRM, assigns an owner, sends the first WhatsApp message and sets a reminder', 'The sales conversation and the quote'],
+        ['Payment reminders', 'An invoice passes its due date: checks payment status, sends the approved reminder and records it', 'Disputes and requests for more time'],
+        ['Weekly report', 'Every Monday: pulls numbers from the CRM and sheets and sends one summary', 'Deciding what to change'],
+        ['Order updates', 'An order changes status: messages the customer and updates the tracking sheet', 'Returns, refunds and complaints'],
+        ['Enquiry sorting', 'A message reaches a shared inbox: an AI step labels it, pulls out the details and routes it', 'Anything the AI step marks as unclear'],
       ] } },
       { h: 'What n8n costs to run', p: [
         'This is what n8n itself charges, separate from the cost of building the workflows. The figures are from n8n.io/pricing, checked on 31 December 2026, and are billed annually.',
