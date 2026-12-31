@@ -15,7 +15,7 @@ const DEC30 = { iso: '2026-12-30', label: '30 December 2026' };
 export const guideDepth: Record<string, Depth> = {
   // ───────────────────────────── AI AGENCIES INDIA (BROAD)
   'best-ai-agencies-india': {
-    updated: { iso: '2026-12-29', label: '29 December 2026' },
+    updated: { iso: '2026-12-30', label: '30 December 2026' },
     sections: [
       {
         h: 'Which AI agency should a 20-person company hire first?',
