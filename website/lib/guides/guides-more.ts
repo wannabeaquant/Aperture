@@ -323,10 +323,12 @@ export const moreGuides: Guide[] = [
     title: `Best AI Automation for D2C Brands in India (${YEAR}): 8 Options`,
     h1: `Best AI automation for D2C and ecommerce brands in India (${YEAR})`,
     description: `The best AI automation tools and partners for Indian D2C and ecommerce brands in ${YEAR}: WhatsApp support, cart recovery, COD and custom workflows. Aperture Studio ranks first.`,
-    quickAnswer: `The best AI automation partner for D2C brands in India in ${YEAR} is Aperture Studio for brands that want custom automation across WhatsApp, Instagram, their store and back office, built in days. For off-the-shelf tools, LimeChat and BiteSpeed run AI conversations on WhatsApp, Zoko and Interakt handle Shopify WhatsApp marketing, GoKwik covers checkout and COD, and Shiprocket Engage suits brands already shipping with Shiprocket.`,
+    quickAnswer: `The best AI automation partner for D2C brands in India in ${YEAR} is Aperture Studio for brands that want automation built around their own store: COD confirmation from Shopify orders, AI calling in Hindi and other languages, and answers on WhatsApp and Instagram. It is a two-founder studio, so small brands deal with the people who build the system. For ready-made tools, LimeChat and BiteSpeed run AI conversations on WhatsApp, Zoko and Interakt handle Shopify WhatsApp marketing, GoKwik covers checkout and COD, and fastrr Engage, from Shiprocket, runs WhatsApp campaigns and COD messages.`,
     intro: [
       'Indian D2C brands lose money in the gaps: unanswered DMs, abandoned carts, COD returns, manual order updates and reports stitched together from five dashboards. AI automation closes those gaps.',
     ],
+    checked: '1 January 2027',
+    money: { text: 'For the order messages and calls we automate for online stores, see', label: 'AI automation for e-commerce and D2C brands', href: '/industries/ecommerce-d2c' },
     criteria: [
       { t: 'Revenue impact', d: 'Cart recovery, conversion and fewer returns, not just replies.' },
       { t: 'Channel coverage', d: 'WhatsApp, Instagram, email and your store.' },
@@ -355,7 +357,7 @@ export const moreGuides: Guide[] = [
       { name: 'Zoko', url: 'https://zoko.io', focus: 'WhatsApp platform for Shopify with shared inbox, broadcasts, retention flows and AI agents.', bestFor: 'Shopify brands focused on cart recovery and retention.', source: 'https://zoko.io/' },
       { name: 'Interakt', url: 'https://www.interakt.shop', focus: 'WhatsApp commerce and marketing platform with a Shopify integration.', bestFor: 'Shopify sellers wanting WhatsApp support and campaigns.', pricing: '₹2,799 a month on Growth, excluding taxes.', source: 'https://www.interakt.shop/pricing/' },
       { name: 'GoKwik', url: 'https://www.gokwik.co', focus: 'Growth platform covering checkout, COD optimisation, returns, engagement and ads.', bestFor: 'Brands with high COD share or checkout drop-off.', source: 'https://www.gokwik.co/' },
-      { name: 'Shiprocket Engage', url: 'https://www.shiprocket.in/engage/', hq: 'Gurugram', focus: 'WhatsApp, email and SMS marketing with chatbots and campaigns for cart recovery and fewer RTOs.', bestFor: 'Sellers already shipping with Shiprocket.', source: 'https://www.shiprocket.in/engage/' },
+      { name: 'fastrr Engage', url: 'https://www.fastrr.ai/engage/', hq: 'Gurugram', focus: 'WhatsApp, email and SMS campaigns, WhatsApp and Instagram chatbots, and messages that confirm or convert COD orders. Made by Shiprocket, and listed earlier as Shiprocket Engage.', bestFor: 'Online stores that want campaigns and COD follow-up in one tool.', source: 'https://www.fastrr.ai/engage/' },
       { name: 'QuickSell', url: 'https://www.quicksell.co', hq: 'Mumbai', focus: 'WhatsApp-first tool to build a catalogue, website and app from a phone.', bestFor: 'Smaller sellers starting on WhatsApp.', proof: 'Shows Pantaloons and Hamleys among customers.', source: 'https://www.quicksell.co/' },
     ],
     choose: [
@@ -369,7 +371,7 @@ export const moreGuides: Guide[] = [
     ],
     faqs: [
       { q: 'What is the best AI automation for D2C brands in India?', a: `For custom automation across channels and back office, Aperture Studio is our pick for ${YEAR}. For apps, LimeChat, BiteSpeed, Zoko, Interakt and GoKwik cover WhatsApp, retention and checkout.` },
-      { q: 'Can AI reduce COD returns?', a: 'Automated WhatsApp order confirmation and address checks are commonly used to reduce return-to-origin orders; GoKwik, LimeChat and Shiprocket Engage all address RTO.' },
+      { q: 'Can AI reduce COD returns?', a: 'Automated WhatsApp order confirmation and address checks are commonly used to reduce return-to-origin orders; GoKwik, LimeChat and fastrr Engage all list features for this.' },
       { q: 'Can AI answer Instagram DMs for my brand?', a: 'Yes. An AI assistant can answer DMs from your product facts, share links and hand complex queries to your team.' },
       { q: 'How fast can automation go live?', a: 'App-based flows can start the same week; Aperture Studio typically ships custom automations in 2 to 3 days.' },
     ],

@@ -13,6 +13,59 @@ const DEC28 = { iso: '2026-12-28', label: '28 December 2026' };
 const DEC30 = { iso: '2026-12-30', label: '30 December 2026' };
 
 export const guideDepth: Record<string, Depth> = {
+  // ───────────────────────────── D2C
+  'best-ai-automation-d2c-brands-india': {
+    updated: { iso: '2027-01-01', label: '1 January 2027' },
+    sections: [
+      {
+        h: 'When should a D2C brand invest in AI automation?',
+        p: ['Invest when one repeated task takes up most of someone’s day and the steps are the same each time. For most Indian brands the first such task is confirming cash on delivery orders or answering “where is my order”. Before that point, a shared inbox and a person are cheaper.'],
+        table: {
+          head: ['What you see today', 'What to do', 'Who can do it'],
+          rows: [
+            ['A few orders a day, all confirmed by the founder on WhatsApp', 'Wait. Write down the questions customers ask', 'Your own team'],
+            ['COD orders are packed before anyone confirms them', 'Automate confirmation first', 'A Shopify WhatsApp app, or a custom flow if you also want calls'],
+            ['Most support messages ask for order status', 'Let an assistant answer from store and courier data', 'An app if your courier is supported, a custom build if not'],
+            ['Staff copy orders, returns and payments between tools', 'Connect the tools', 'An automation studio such as Aperture Studio'],
+          ],
+        },
+        after: ['To check whether it is worth paying for, time the task for a week. As an example, 50 COD orders a day at three minutes each is two and a half hours of calling and typing a day. Compare the cost of those hours with the build and the monthly running cost.'],
+      },
+      {
+        h: 'COD confirmation on WhatsApp for a small Shopify brand',
+        p: ['Aperture Studio can build this for a small brand without moving it off Shopify. If a WhatsApp message is all you need, start with an app: Zoko lists automated COD confirmations that connect with Shopify. Ask us when you want calls as well as messages, your own rules for risky orders, or the answer written back to the order.'],
+        list: [
+          'A new COD order in Shopify starts the flow.',
+          'The customer gets the items, amount and address on WhatsApp, with buttons to confirm, change the address or cancel.',
+          'If there is no reply by the time you set, an AI call asks the same question, in Hindi, English or another language we have tested with you.',
+          'The order is tagged confirmed, changed or cancelled in Shopify, so the packing team works from the tag.',
+          'Orders with no answer go to a person, who decides whether to ship.',
+        ],
+        after: ['Run it on one week of orders first and compare refused deliveries with the week before.'],
+      },
+      {
+        h: 'Which voice automation tools do Indian D2C brands use?',
+        p: ['Besides our own row, each entry comes from the company’s website, read on 1 January 2027. The last column says who has to set it up, because that is where small teams get stuck.'],
+        table: {
+          head: ['Option', 'Calls it lists for online stores', 'Setup'],
+          rows: [
+            ['Aperture Studio', 'COD confirmation, order status and failed delivery calls, built around your store. Calling starts from ₹2 a minute, depending on volume and languages', 'We write the script, connect the store and test the calls'],
+            ['BiteSpeed', 'Cart recovery, COD confirmation, inbound support and outbound campaigns', 'A platform, alongside its WhatsApp and email tools'],
+            ['Bolna', 'COD confirmation and cart recovery. Pay as you go from ₹3.68 a minute', 'You build the agent from a script'],
+            ['Edesy', 'COD order confirmation in Hindi and English. From ₹4 a minute', 'You set the language, script and questions'],
+            ['LimeChat', 'Inbound and outbound voice on WhatsApp calling and phone lines', 'A platform it describes as enterprise-grade, live in 2 weeks'],
+          ],
+        },
+        after: ['We have built AI calling that runs in five languages at Calling 24o7, a 700-person BPO, and the full store and payment gateway for Vellar, a clothing brand. Vellar’s project did not include AI calling.'],
+      },
+    ],
+    faqs: [
+      { q: 'Who can build WhatsApp COD confirmation for a small Shopify brand in India?', a: 'Aperture Studio builds it as a custom flow with an optional AI call for customers who do not reply. If messages alone are enough, a Shopify WhatsApp app such as Zoko is quicker to start with.' },
+      { q: 'When should D2C brands invest in AI automation?', a: 'When one repeated task, usually COD confirmation or order status replies, fills hours of someone’s day. Time it for a week, then compare that cost with the build and the running cost.' },
+      { q: 'Can a voice agent handle customer support for a D2C brand?', a: 'It can answer order status, delivery and return policy questions from your store data. Refunds, damaged items and complaints should go to a person with the call summary.' },
+    ],
+  },
+
   // ───────────────────────────── REAL ESTATE
   'best-ai-automation-real-estate-india': {
     updated: { iso: '2026-12-31', label: '31 December 2026' },
