@@ -170,7 +170,7 @@ function industry(slug: string): string | null {
     '## What AI takes over', '', ...i.jobs.map((j) => `- **${j.t}.** ${j.d}`), '',
     `## ${i.flow.h}`, '', ...i.flow.steps.map((s, n) => `${n + 1}. ${s}`), '',
     ...mediaMarkdown(i.slug, abs),
-    ...i.sections.flatMap((x) => [`## ${x.h}`, '', ...x.p.flatMap((t) => [t, ''])]),
+    ...i.sections.flatMap((x) => [`## ${x.h}`, '', ...x.p.flatMap((t) => [t, '']), ...(x.table ? [`| ${x.table.head.join(' | ')} |`, `|${x.table.head.map(() => '---').join('|')}|`, ...x.table.rows.map((r) => `| ${r.join(' | ')} |`), ''] : [])]),
     ...(i.sources ? ['## Sources', '', ...i.sources.map((x) => `- [${x.label}](${x.href})`), ''] : []),
     ...(i.proof ? ['## Related client work', '', ...i.proof.map((c) => `- [${c.name}](${abs(`/work/${c.slug}`)}): ${c.why}`), ''] : []),
     '## Frequently asked questions', '', ...i.faqs.flatMap((f) => [`### ${f.q}`, '', f.a, '']),

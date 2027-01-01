@@ -27,7 +27,9 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
       <h2>{i.flow.h}</h2>
       <ol className="doc-steps">{i.flow.steps.map((s) => <li key={s}>{s}</li>)}</ol>
       <WorkSnippets slug={i.slug} />
-      {i.sections.map((s) => (<section key={s.h}><h2>{s.h}</h2>{s.p.map((x) => <p key={x}>{x}</p>)}</section>))}
+      {i.sections.map((s) => (<section key={s.h}><h2>{s.h}</h2>{s.p.map((x) => <p key={x}>{x}</p>)}
+        {s.table && <div className="doc-tbl"><table><thead><tr>{s.table.head.map((h) => <th key={h}>{h}</th>)}</tr></thead><tbody>{s.table.rows.map((r) => <tr key={r[0]}>{r.map((c, n) => n === 0 ? <th key={n} scope="row">{c}</th> : <td key={n}>{c}</td>)}</tr>)}</tbody></table></div>}
+      </section>))}
       {i.proof && (<>
         <h2>Related client work</h2>
         {i.proof.map((c) => <article key={c.slug} className="doc-card"><h3><Link href={`/work/${c.slug}`}>{c.name}</Link></h3><p>{c.why}</p></article>)}

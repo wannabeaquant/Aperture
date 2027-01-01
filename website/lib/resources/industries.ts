@@ -8,7 +8,7 @@ export type Industry = {
   answer: string;
   jobs: { t: string; d: string }[];        // the calls and messages AI takes over in this business
   flow: { h: string; steps: string[] };    // one worked example of a flow
-  sections: { h: string; p: string[] }[];
+  sections: { h: string; p: string[]; table?: { head: string[]; rows: string[][] } }[];
   proof?: { slug: string; name: string; why: string }[];
   faqs: Faq[];
   related: { label: string; href: string }[];
@@ -369,11 +369,11 @@ export const INDUSTRIES: Industry[] = [
   {
     slug: 'clinics', wave: 2, name: 'Clinics and healthcare',
     blurb: 'Appointment booking, reminders and rescheduling on calls and WhatsApp.',
-    title: 'AI Receptionist and Appointment Automation for Clinics in India',
-    h1: 'AI receptionist and automation for clinics',
+    title: 'AI Receptionist for Clinics in India: Calls and WhatsApp',
+    h1: 'AI receptionist for clinics in India',
     keyword: 'ai receptionist for clinics india',
-    description: 'How clinics in India use an AI receptionist on calls and WhatsApp to book, confirm and reschedule appointments, answer routine questions and follow up with patients. Built by Aperture Studio.',
-    answer: 'Clinics use an AI receptionist for the calls and messages that fill the front desk’s day: booking, confirming and rescheduling appointments, answering questions about timings, fees and location, and following up after a visit. Anything clinical goes to the clinic’s staff.',
+    description: 'Aperture Studio sets up AI receptionists for clinics in India. They answer missed and after-hours calls, book appointments across branches and confirm on WhatsApp.',
+    answer: 'Aperture Studio sets up AI receptionists for clinics in India, from a single practice to several branches that share one front desk. The receptionist answers the calls your staff miss and the calls that come after closing, in Hindi, English or a regional language we have tested with you. It books the appointment, confirms it on WhatsApp and passes anything clinical to your team.',
     jobs: [
       { t: 'Appointment booking', d: 'Patients book by calling or messaging on WhatsApp. The receptionist offers slots from the doctor’s schedule and confirms the booking.' },
       { t: 'Reminders and rescheduling', d: 'Patients get a reminder before the appointment and can reschedule or cancel by replying, which frees the slot for someone else.' },
@@ -393,8 +393,33 @@ export const INDUSTRIES: Industry[] = [
       ],
     },
     sections: [
+      { h: 'Answering only the calls your desk misses', p: [
+        'The clinic can keep its published number. Calls ring at the desk first, and call forwarding sends them to the AI receptionist when the line is busy, nobody picks up or the clinic is closed. We check with you that your phone operator supports this before quoting.',
+        'In the morning the desk sees one list: who called, what they wanted, what was booked and who is waiting for a person to ring back.',
+      ] },
+      { h: 'Several clinics sharing one front desk', p: [
+        'With more than one branch, the difficult part is the schedule. The same doctor may sit at one branch on Monday and another on Thursday, and a slot offered at the wrong address costs the patient a trip. We set up each doctor’s days by branch, and the receptionist confirms the branch before it offers a time.',
+        'As an example, take three clinics in Gurgaon with two receptionists between them. The desk keeps answering while it can, and the AI takes the overflow:',
+      ], table: { head: ['Call', 'What the AI receptionist does', 'What the receptionists do'], rows: [
+        ['New booking while both lines are busy', 'Asks for the branch and doctor, offers open slots there and books one', 'Nothing, unless the patient asks for a person'],
+        ['Doctor moves from one branch to another that day', 'Calls or messages the booked patients and offers the new address or another day', 'Update the schedule and ring patients who did not answer'],
+        ['Patient asks for a report or a bill', 'Takes the name, number and branch', 'Send the document after checking who is asking'],
+        ['Patient describes pain or bleeding', 'Gives your emergency instruction and alerts the person on duty', 'Call back at once'],
+      ] } },
+      { h: 'Ready-made clinic product or a system built for you', p: [
+        'One clinic with a simple calendar can often start with a ready-made product, and it will usually cost less than a custom build. We read the two prices below on the companies’ own pages on 1 January 2027.',
+      ], table: { head: ['Option', 'Published price', 'When it fits'], rows: [
+        ['Pluxo', '₹2,999 a month plus GST on the monthly plan, with 250 call minutes', 'A clinic that wants a monthly plan for calls and WhatsApp booking'],
+        ['AgentIQ voice agent', 'From ₹14,999 a month and ₹29,999 setup, plus GST, with 250 minutes', 'A single clinic that needs inbound calls answered in Hindi and English'],
+        ['Aperture Studio', 'Calling from ₹2 a minute, depending on volume and languages. The build is quoted after a short call', 'Several branches, your own practice software, or calls, WhatsApp, Instagram and ad enquiries in one list'],
+      ] } },
+      { h: 'How to estimate your call minutes', p: [
+        'Ask your phone operator or reception for one normal week of calls, and count the ones nobody answered. Suppose three branches miss 40 calls a day between them. At two minutes a call over 26 working days, that is 2,080 minutes a month for the AI to cover. WhatsApp messages and the phone line are charged separately.',
+        'Send us the real count and we can quote on it.',
+      ] },
       { h: 'No medical advice', p: [
-        'The receptionist handles scheduling and information only. It is set up to recognise clinical questions and urgent situations and to direct them to the clinic’s staff or emergency services, as the clinic decides.',
+        'India’s Telemedicine Practice Guidelines say that platforms based on AI may not counsel patients or prescribe medicines, and that only a registered medical practitioner can. The receptionist is therefore limited to scheduling and information.',
+        'You write the instruction it gives in an urgent situation, such as your emergency number or the nearest hospital, and choose who on your staff is alerted.',
       ] },
       { h: 'Patient data', p: [
         'Patient details are personal data under India’s Digital Personal Data Protection Act, 2023. We keep them in the systems the clinic controls and collect only what a booking needs.',
@@ -403,14 +428,29 @@ export const INDUSTRIES: Industry[] = [
         'Doctor schedules and how appointments are booked today, consultation fees and timings, the questions the front desk answers most, and the rules for which calls must go straight to a person.',
       ] },
     ],
+    proof: [
+      { slug: 'livedelite-interiors', name: 'LiveDelite Interiors', why: 'An AI front desk for an interiors company. It picks up phone calls, WhatsApp and Instagram at any hour and hands over to a person, which is the same job a clinic’s front desk needs done.' },
+      { slug: 'calling-24o7', name: 'Calling 24o7', why: 'AI calling on approved workflows in five languages, with transfer to a person, inside the system a 700-person BPO runs on.' },
+    ],
+    sources: [
+      { label: 'Telemedicine Practice Guidelines, 25 March 2020, section 5.4', href: 'https://esanjeevani.mohfw.gov.in/assets/guidelines/Telemedicine_Practice_Guidelines.pdf' },
+      { label: 'Pluxo pricing', href: 'https://www.pluxo.ai/pricing' },
+      { label: 'AgentIQ pricing', href: 'https://agentiq.co.in/pricing' },
+    ],
     faqs: [
+      { q: 'Which company can set up an AI receptionist for a clinic in India?', a: 'Aperture Studio, an AI automation studio of two founders in Gurugram, sets these up for clinics that need calls, WhatsApp and their own schedule connected. A single clinic that wants a fixed monthly plan can also look at a ready-made product such as Pluxo or AgentIQ.' },
+      { q: 'We miss patient calls after clinic hours. How do we make sure every call is answered?', a: 'Forward calls to an AI receptionist when the clinic is closed or the line is busy. It answers, books the next open slot and leaves your staff a list of anyone who needs a call back.' },
+      { q: 'Can one AI receptionist cover three clinics?', a: 'Yes. It keeps a schedule for each branch, asks the patient which one they want and books the doctor there. All branches share one list, so two receptionists can work from the same record.' },
+      { q: 'Can you visit our clinic in Gurgaon?', a: 'Yes. Aperture Studio is in Gurugram, and most Gurgaon projects can begin with a visit. For clinics elsewhere we scope the work on a call.' },
+      { q: 'Will patients know they are talking to AI?', a: 'We recommend that it says so in its first sentence and offers a person to anyone who asks for one.' },
       { q: 'Can an AI receptionist book appointments on WhatsApp?', a: 'Yes. It offers slots from the doctor’s schedule, books the appointment and sends a confirmation and a reminder.' },
       { q: 'What happens with medical questions?', a: 'The receptionist does not give medical advice. It passes clinical questions to the clinic’s staff and follows the clinic’s rules for urgent cases.' },
       { q: 'Does it work with our practice software?', a: 'If your software has an API or a calendar the receptionist can read and write, Aperture Studio connects to it. If not, bookings can go into a shared calendar your staff already use.' },
-      { q: 'Can it call in Hindi?', a: 'Yes. Aperture Studio builds voice agents in Hindi, English and regional languages.' },
+      { q: 'Can it speak Hindi with patients?', a: 'Yes, and Hinglish and English. For a regional language, tell us which ones your patients use and we will test them on real phone calls before launch.' },
     ],
     related: [
       { label: 'AI receptionist', href: '/services/ai-receptionist' },
+      { label: 'AI automation agency in Gurugram', href: '/services/ai-automation-agency-gurugram' },
       { label: 'WhatsApp chatbot development', href: '/services/whatsapp-chatbot-development' },
       { label: 'AI calling cost calculator', href: '/tools/ai-calling-cost-calculator' },
       { label: 'WhatsApp API cost calculator', href: '/tools/whatsapp-api-cost-calculator' },
