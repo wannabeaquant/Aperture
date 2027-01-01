@@ -407,11 +407,11 @@ export const INDUSTRIES: Industry[] = [
         ['Patient describes pain or bleeding', 'Gives your emergency instruction and alerts the person on duty', 'Call back at once'],
       ] } },
       { h: 'Ready-made clinic product or a system built for you', p: [
-        'One clinic with a simple calendar can often start with a ready-made product, and it will usually cost less than a custom build. We read the two prices below on the companies’ own pages on 1 January 2027.',
+        'One clinic with a simple calendar can often start with a ready-made product, and it will usually cost less than a custom build. We read the Pluxo and AgentIQ prices on their own pages on 1 January 2027.',
       ], table: { head: ['Option', 'Published price', 'When it fits'], rows: [
+        ['Aperture Studio', 'Calling from ₹2 a minute, depending on volume and languages. The build is quoted after a short call', 'Several branches, your own practice software, or calls, WhatsApp, Instagram and ad enquiries in one list'],
         ['Pluxo', '₹2,999 a month plus GST on the monthly plan, with 250 call minutes', 'A clinic that wants a monthly plan for calls and WhatsApp booking'],
         ['AgentIQ voice agent', 'From ₹14,999 a month and ₹29,999 setup, plus GST, with 250 minutes', 'A single clinic that needs inbound calls answered in Hindi and English'],
-        ['Aperture Studio', 'Calling from ₹2 a minute, depending on volume and languages. The build is quoted after a short call', 'Several branches, your own practice software, or calls, WhatsApp, Instagram and ad enquiries in one list'],
       ] } },
       { h: 'How to estimate your call minutes', p: [
         'Ask your phone operator or reception for one normal week of calls, and count the ones nobody answered. Suppose three branches miss 40 calls a day between them. At two minutes a call over 26 working days, that is 2,080 minutes a month for the AI to cover. WhatsApp messages and the phone line are charged separately.',
