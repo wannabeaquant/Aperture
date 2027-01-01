@@ -19,7 +19,7 @@ export const guideDepth: Record<string, Depth> = {
     sections: [
       {
         h: 'When should a D2C brand invest in AI automation?',
-        p: ['Invest when one repeated task takes up most of someone’s day and the steps are the same each time. For most Indian brands the first such task is confirming cash on delivery orders or answering “where is my order”. Before that point, a shared inbox and a person are cheaper.'],
+        p: ['Invest when one repeated task takes up most of someone’s day and the steps are the same each time. A common first task is confirming cash on delivery orders or answering “where is my order”. Before that point, a shared inbox and a person will usually cost less.'],
         table: {
           head: ['What you see today', 'What to do', 'Who can do it'],
           rows: [
