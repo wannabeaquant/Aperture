@@ -65,7 +65,7 @@ export default function Home() {
           <Poster c={featured[3]} span="span-4" />
           <Poster c={featured[4]} span="span-4" />
         </div>
-        <Link href="/work" className="allwork" data-cur="ALL">SEE MORE <span><Arr d="ne" /></span></Link>
+        <Link href="/work" className="allwork" data-cur="ALL">SEE ALL WORK <span><Arr d="ne" /></span></Link>
       </section>
 
       <section style={{ background: 'var(--k)', color: 'var(--w)', position: 'relative', overflow: 'hidden' }}>

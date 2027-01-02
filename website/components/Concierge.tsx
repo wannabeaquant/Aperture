@@ -78,7 +78,7 @@ export default function Concierge() {
   return (
     <>
       <button className={`ask-fab ${open ? 'hide' : ''}`} onClick={() => setOpen(true)} aria-label="Chat with Aperture Studio"><span className="dot" />Chat with us</button>
-      <section className={`ask ${open ? 'open' : ''}`} aria-label="Chat with Aperture Studio" aria-hidden={!open} data-lenis-prevent>
+      <section className={`ask ${open ? 'open' : ''}`} aria-label="Chat with Aperture Studio" aria-hidden={!open} inert={!open} data-lenis-prevent>
         <header>
           <div><p className="mono">Aperture Studio</p><p className="mono ask-sub">Usually replies instantly. Founders reply the same day.</p></div>
           <button onClick={() => setOpen(false)} aria-label="Close"><Arr d="x" /></button>
