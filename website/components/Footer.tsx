@@ -16,7 +16,7 @@ export default function Footer() {
     <footer className="foot">
       <div style={{ background: 'var(--w)' }}><Tape rev /></div>
       <div className="foot-body">
-        <Fit className="big" max={120} lines={['"BRING US THE MESSY BIT"']} now />
+        <Fit className="big" max={120} lines={['"BRING US THE MESSY BIT"']} />
         <div className="foot-people">
           {founders.map((f) => (
             <div key={f.name}>

@@ -1,9 +1,12 @@
+/* The rupee sign on its own, cut from Archivo (SIL Open Font License). Google's split of the font keeps it in a second 32 KB
+   file, and its late arrival made phones lay out the whole page again. Inline, it is there from the start. */
+@font-face { font-family: 'Archivo Rupee'; font-style: normal; font-weight: 400 900; unicode-range: U+20B9; src: url(data:font/woff2;base64,d09GMgABAAAAAARgABIAAAAACeAAAAP9AAIAQgAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcKj9IVkFSRAZgP1NUQVSBTicuADQvfhEIClxuMIEuATYCJAMICwYABCAFiFAHIBuxCBHVox3S/EywHaPsQYap5C+0SZn+Hjke/r+/eve5Va33QTkCR3GvjAgFwOCcDpSpHLCcY/x1kIvx7/NcTpvPzw5bvzYdYiJj45iUjmmdjVkB9RIMaEybOKaWSJZoQgFw8Gw5PolquUGIEBF5w+cQcfoPFcjUVV8MHT52qmJ5+B8QyDTXUgLDlV+7aOt6NdmnEKAq+ofPLStQV0ilSsFAA0lIiL+atf0HKcin5WmmAtLD6TScYYaLd3X2FwUS2oRx40cpbfjA9YNz6/+fyI+NyxCQyqe70FBOCMVyqKoM2ko7lm5dGcGOFSu3BrFq66K1UVtSXWPt9TbcdIutt9vx8wIpaliKEERyyHmCaj7aspWZoiDOIT2cFgvjF4eiNJPOYoSSXEOILHeUmpOkqMNrCBBKSpV65tknbnrzslce/2z5R5f83OWHDVBtWrmvWt/e+ImBBkKi/QE5garyGiIvL2j4wP8+yvtHAZMqSkJVJbKR/kJLSTPJHYUQCUuJMpHDE0TZyBNtiXJRQJxDlI9C4heiQhSRZhIVo5j0MFEpSsg1JCpHRu4oUUWI/1UACeQRqI8mgDwg6pebHmVOf75O2Sh32XNZFhVkl15Zq4zsmldeybJpff74ecNLzRuf3XV6t7Mrt3xpQ63p+1/6rte86QuW95ywoPXQOj//DAQC1JZAbTD6YFLRoINKyaiBNOhcvXrd7qNHHuTI8QOa2P377yff//X7ij/+LKje8MYn/HXoYNmWX6l92ZYtU6o3gHaobPPmjcqnFOTbtmkp9KMNXvrvv5++ee+dk3z73a9+smvcuG7z7t1X9OzVo9fgKW00O3SwzleVxb4kpW+++eydlpRq1qz0tyul9PcPX8lTjxJIBl9+4uf5Cyr0/bU4l/sC3v637r3wTs8Blf6//r/VBU3yQ1EogeBPSRSMzFX3DxD0lSmdYWxabrBAslSBEZIAAEmgToyWE/kS3MIhNHQLkvKesJTX1WseQdnIELKojqQ4GiKnarREXhZ9UaC8J1CobAxHkYoxGcWKYzFKVI7VyGSxF2U0juMoq33cgnKaxmsor2X8hQqap8aoqHUaiUoap82orG26AFU0TaWooWz6RF1b/8NhdWTpH0N855soGM+zxewtZN9ITQ5bRcRF6bJndJKgHBBFbnQx7dfjee7Tcjpl4vlWBZwgZ6YPYwUs0vjbeDLd2btf4bIPMWLtNH4TVmgQ94fuQkIhIbzPEZMU16bqIqvRvr/+kxF8ziBwHlzrhN3VeQRXxrLvvBEsClMtuqK/YGXBuoOQ6rfo7Qyw4wIiiWA1kVw64o4pFrJ7i1y8g4ikESK5rUTMnrd6dzGp6lNu+gXiqa560yMAAA==) format('woff2'); }
 :root {
   --w: #ffffff; --g1: #ededed; --g2: #cfcfcf; --g3: #8d8d8d; --k: #0a0a0a;
   --or: #ff5a00; --yl: #f4e000; --bl: #1c3dff;
   --pad: clamp(16px, 2.6vw, 40px);
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
-  --sans: var(--font-sans), 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --sans: 'Archivo Rupee', var(--font-sans), 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --mono: var(--font-mono), ui-monospace, monospace;
   --hz: repeating-linear-gradient(-45deg, var(--yl) 0 14px, var(--k) 14px 28px);
 }
@@ -691,3 +694,12 @@ html:has(dialog[open]) { overflow: hidden; }
 /* On wide screens the heading sits left and the cards right, like every other section. */
 @media (min-width: 901px) { .lp > .snips { display: contents; } .lp > .snips > .lp-h2 { grid-column: 1; } .lp > .snips > .snip-grid { grid-column: 2; margin-top: 0; } }
 .doc-main .snips { margin: 28px 0; }
+
+/* Phones skip the layout of sections far below the screen until they come near it. Laying out a whole guide at once
+   was the main cause of the slow start. The text stays in the page for search engines and find-in-page. */
+@media (max-width: 980px) {
+  .foot, .lp, .doc-side, .doc-main > section:not(.doc-answer), .doc-main > .doc-card, .doc-main > .lp-faq, .doc-main > .doc-tip, .doc-main > .doc-tbl {
+    content-visibility: auto; contain-intrinsic-height: auto 500px; /* height only: a width here pushes the grid wider than the phone */
+  }
+  .foot { contain-intrinsic-height: auto 1600px; }
+}

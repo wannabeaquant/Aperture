@@ -26,13 +26,13 @@ export default function Fit({ lines, max = 240, min = 14, as: Tag = 'p', classNa
       el.style.fontSize = `${size.toFixed(2)}px`;
       el.classList.add('fitted');
     };
-    fit();
+    // Measuring forces a layout of the page, so lines further down are measured only when they come near the screen.
     const ro = new ResizeObserver(fit);
-    ro.observe(el);
-    document.fonts?.ready.then(fit);
+    const start = () => { fit(); ro.observe(el); document.fonts?.ready.then(fit); };
+    const near = new IntersectionObserver(([e]) => { if (e.isIntersecting) { near.disconnect(); start(); } }, { rootMargin: '600px 0px' });
     const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { el.classList.add('in'); io.disconnect(); } }, { threshold: 0.15 });
-    if (now) requestAnimationFrame(() => el.classList.add('in')); else io.observe(el);
-    return () => { ro.disconnect(); io.disconnect(); };
+    if (now) { start(); requestAnimationFrame(() => el.classList.add('in')); } else { near.observe(el); io.observe(el); }
+    return () => { ro.disconnect(); near.disconnect(); io.disconnect(); };
   }, [max, min, now, lines.join('|')]);
 
   return (
